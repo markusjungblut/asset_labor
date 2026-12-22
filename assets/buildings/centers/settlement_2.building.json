@@ -9,5 +9,12 @@
     51
   ],
   "shadow": {},
-  "parts": []
+  "parts": [
+    {
+      "kind": "realmFlag",
+      "x": 0.53,
+      "y": 0.1,
+      "size": 0.16
+    }
+  ]
 }
