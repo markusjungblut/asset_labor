@@ -6,7 +6,7 @@ Sämtlicher ausführbarer Code — **WebGL2 Asset-Studio**, **Geografie-Labor**,
 
 ## Zentren und Hauptstädte
 
-Die [acht Ortsbilder](assets/buildings/centers/) sind gemeinsam mit [browsergame #390](https://github.com/markusjungblut/browsergame/pull/390) im Studio verwendbar. Für die Sichtung vor dem Merge in beiden Repositories den jeweiligen PR-Stand verwenden. Nach Aktualisierung das Studio über `START_WINDOWS.bat` oder `START_MAC_LINUX.sh` neu starten. Im bereits geöffneten Labor **WebP-Atlanten bauen** und neu laden. Unter **Gebäude → Geladene Gebäudedaten** müssen **8/8 Zentrumsbilder mit Profil und Schatten** stehen.
+Für die [acht Ortsbilder](assets/buildings/centers/) und den Größenvergleich bis 300 WE beide Repositories aktualisieren. Für die Sichtung vor dem Merge in beiden Repositories den Branch `fix/u3b-zentren-reichsflaggen` verwenden. Nach Aktualisierung das Studio über `START_WINDOWS.bat` oder `START_MAC_LINUX.sh` neu starten. Im bereits geöffneten Labor **WebP-Atlanten bauen** und neu laden. Unter **Gebäude → Geladene Gebäudedaten** müssen **8/8 Zentrumsbilder mit Profil und Schatten** sowie **8/8 Zentren mit Reichsflagge** stehen.
 
 **Gebäude → Zentrum** oder **Hauptstadt** wählen, ein Bild anklicken und auf ein freies Landhex ohne angrenzende Mauer setzen. Für **Ganze Reihe setzen** das fünfte von acht freien Feldern von links anklicken. Ein gesetztes Zentrum erneut anklicken, Rang 1–40 wählen und **Übernehmen** drücken.
 
@@ -17,7 +17,7 @@ Die [acht Ortsbilder](assets/buildings/centers/) sind gemeinsam mit [browsergame
 | Stadt | [21–25](assets/buildings/centers/city.png) | [26–30](assets/buildings/centers/city_2.png) |
 | Großstadt | [31–35](assets/buildings/centers/metropolis.png) | [36–40](assets/buildings/centers/metropolis_2.png) |
 
-Zu jeder freigestellten PNG gehört das gleichnamige `.building.json` für Breite, Anker und automatischen Schatten. Die Häuser rücken nach hinten zusammen. Vorn bleibt der Kartenboden in den Gassen sichtbar. Keine Bodenplatte oder gesonderte Hauptstadtgrafik hinterlegen. Die acht Bilder wurden für Vedras mit Bildgenerierung erstellt. Der erste Außenposten stammt aus der [Referenzstudie](https://github.com/markusjungblut/browsergame/blob/7c6ad2f28dbe23b207525c0d02ba4dc630b84c1f/docs/graphics/u3b/settlement.md), die übrigen sieben Motive ergänzen die Reihe. Die Profile enthalten noch keine eigenen Lichtpunkte, Fahnen oder Schneeauflagen.
+Zu jeder freigestellten PNG gehört das gleichnamige `.building.json` für Breite, Anker und automatischen Schatten. Die Häuser rücken nach hinten zusammen. Vorn bleibt der Kartenboden in den Gassen sichtbar. Keine Bodenplatte oder gesonderte Hauptstadtgrafik hinterlegen. Die acht Bilder wurden für Vedras mit Bildgenerierung erstellt. Der erste Außenposten stammt aus der [Referenzstudie](https://github.com/markusjungblut/browsergame/blob/7c6ad2f28dbe23b207525c0d02ba4dc630b84c1f/docs/graphics/u3b/settlement.md), die übrigen sieben Motive ergänzen die Reihe. Das Blockhaus von Außenposten II hat wie das erste vier Balkenlagen beiderseits der Tür. Jedes Profil setzt genau eine `realmFlag` auf das Dach oder die Turmspitze. Auf der Detailkarte übernimmt die Fahne das Reichszeichen und weht nach links. Beim Bearbeiten **Wappen** aktivieren. Die Miniatur und die PNG zeigen das Gebäude ohne Anbauteile. Eigene Lichtpunkte und Schneeauflagen bleiben offen.
 
 ## Licht und Anbauteile für Gebäudestufen
 
