@@ -4,9 +4,24 @@ Dieses Repository ist seit der **P4b-/Option-1-Konsolidierung** das schlanke, re
 
 Sämtlicher ausführbarer Code — **WebGL2 Asset-Studio**, **Geografie-Labor**, **WebP-Export-Pipeline** und **ChatGPT-Inbox-Importer** — lebt ab sofort zentral im Haupt-Repository **`browsergame/tools/asset-studio/`**, damit es nur noch **ein** Entwicklungs-Repo ohne Doppel-PRs gibt und `browsergame/.git` dauerhaft bei ~21 MB bleibt.
 
+## Zentren und Hauptstädte
+
+Die [acht Ortsbilder](assets/buildings/centers/) sind gemeinsam mit [browsergame #390](https://github.com/markusjungblut/browsergame/pull/390) im Studio verwendbar. Für die Sichtung vor dem Merge in beiden Repositories den jeweiligen PR-Stand verwenden. Nach Aktualisierung das Studio über `START_WINDOWS.bat` oder `START_MAC_LINUX.sh` neu starten. Im bereits geöffneten Labor **WebP-Atlanten bauen** und neu laden. Unter **Gebäude → Geladene Gebäudedaten** müssen **8/8 Zentrumsbilder mit Profil und Schatten** stehen.
+
+**Gebäude → Zentrum** oder **Hauptstadt** wählen, ein Bild anklicken und auf ein freies Landhex ohne angrenzende Mauer setzen. Für **Ganze Reihe setzen** das fünfte von acht freien Feldern von links anklicken. Ein gesetztes Zentrum erneut anklicken, Rang 1–40 wählen und **Übernehmen** drücken.
+
+| Ort | Lokales Level 1–5 | Lokales Level 6–10 |
+| --- | --- | --- |
+| Außenposten | [Rang 1–5](assets/buildings/centers/outpost.png) | [6–10](assets/buildings/centers/outpost_2.png) |
+| Siedlung | [11–15](assets/buildings/centers/settlement.png) | [16–20](assets/buildings/centers/settlement_2.png) |
+| Stadt | [21–25](assets/buildings/centers/city.png) | [26–30](assets/buildings/centers/city_2.png) |
+| Großstadt | [31–35](assets/buildings/centers/metropolis.png) | [36–40](assets/buildings/centers/metropolis_2.png) |
+
+Zu jeder freigestellten PNG gehört das gleichnamige `.building.json` für Breite, Anker und automatischen Schatten. Die Häuser rücken nach hinten zusammen. Vorn bleibt der Kartenboden in den Gassen sichtbar. Keine Bodenplatte oder gesonderte Hauptstadtgrafik hinterlegen. Die acht Bilder wurden für Vedras mit Bildgenerierung erstellt. Der erste Außenposten stammt aus der [Referenzstudie](https://github.com/markusjungblut/browsergame/blob/7c6ad2f28dbe23b207525c0d02ba4dc630b84c1f/docs/graphics/u3b/settlement.md), die übrigen sieben Motive ergänzen die Reihe. Die Profile enthalten noch keine eigenen Lichtpunkte, Fahnen oder Schneeauflagen.
+
 ## Licht und Anbauteile für Gebäudestufen
 
-Die 51 Dateien `*.building.json` enthalten unter `parts` die Anker der Leuchten, Fenster, Deko und Textilien. Die Hauptbilder, Maße, Anker, Freiflächen und Schattenprofile bleiben erhalten. Die leere Liste am Steinbruch I lässt den offenen Fels dunkel. In allen fünf Stufen der Allianzhalle sind zwei Dachflaggen vorgesehen. Die Farben und Motive gehören zum sichtbaren Gebäude bzw. zur lokalen Laborprobe.
+Die 51 bisherigen Gebäudeprofile `*.building.json` enthalten unter `parts` die Anker der Leuchten, Fenster, Deko und Textilien. Die Hauptbilder, Maße, Anker, Freiflächen und Schattenprofile bleiben erhalten. Die leere Liste am Steinbruch I lässt den offenen Fels dunkel. In allen fünf Stufen der Allianzhalle sind zwei Dachflaggen vorgesehen. Die Farben und Motive gehören zum sichtbaren Gebäude bzw. zur lokalen Laborprobe.
 
 Auf den Stufen IV und V von neun Familien bezeichnet `fabric` den Bereich des gemalten Stoffs. X und Y sind die Mitte im zugeschnittenen Bild. Breite und Höhe beziehen sich beide auf die Bildbreite. `tone` setzt den Weißpunkt für die hellen Falten. Die 18 Bereiche verwenden die Reichsfarbe. Für andersfarbige neue Vorlagen mit wenig Kontrast zum Hintergrund eine separate neutrale Farbmaske vorsehen.
 
@@ -31,9 +46,9 @@ Beide Repositories aktualisieren und das Studio neu starten. Unter **Gebäude �
 
 ## Gebäude im gemeinsamen Kartenatlas
 
-[Gebäudebestand](assets/buildings/) für [Spiel und Studio](https://github.com/markusjungblut/browsergame/tree/main/tools/asset-studio) mit 51 Hauptbildern. Holzwerk, Bauernhof, Steinbruch, Eisenmine, Verwaltungssitz, Akademie, Handelskontor, Wachturm, Festung und die geschlossene Allianzhalle haben je fünf Bildstufen. Das restaurierte Wohnhaus hat ein Motiv. Hafen und Zentren sind ausgenommen. Die zehn früheren Platzhalter bleiben nur in der Git-Historie.
+[Gebäudebestand](assets/buildings/) für [Spiel und Studio](https://github.com/markusjungblut/browsergame/tree/main/tools/asset-studio) mit 51 Gebäudebildern und acht Ortsbildern. Holzwerk, Bauernhof, Steinbruch, Eisenmine, Verwaltungssitz, Akademie, Handelskontor, Wachturm, Festung und die geschlossene Allianzhalle haben je fünf Bildstufen. Das restaurierte Wohnhaus hat ein Motiv. Der Hafen bleibt ausgenommen. Die zehn früheren Platzhalter bleiben nur in der Git-Historie.
 
-Die [fünf Holzwerkstufen](https://github.com/markusjungblut/asset_labor/pull/207) liegen in `tier1` bis `tier5` als `lumber_camp.png`. Der offizielle Name ist Holzwerk, der frühere Uploadname Holzfällerlager bleibt gültig. Die übrigen Bilder behalten die Namen aus den Familienordnern. Jedes Motiv hat genau eine aktive Quelle. Alle 51 Motive haben ein gleichnamiges Profil für Bildbreite, Bodenanker und Freihaltung. Bei 256 Welteinheiten Hexbreite bleiben mindestens 10 % je Seite frei. Die vier Produktionsreihen nutzen in Stufe V die maximalen 204,8 Einheiten. Die anderen sieben Reihen orientieren sich an der Personentür des Bauernhofs V. Für die früheren Stufen bleibt das Größenverhältnis innerhalb der Familie bestehen. Die [Kartenprobe](https://github.com/markusjungblut/browsergame/blob/main/docs/graphics/u3b/produktion/EINBINDUNG.md) enthält alle Maße. Das Spielrepo erzeugt die Bodenschatten automatisch aus den vorhandenen PNGs.
+Die [fünf Holzwerkstufen](https://github.com/markusjungblut/asset_labor/pull/207) liegen in `tier1` bis `tier5` als `lumber_camp.png`. Der offizielle Name ist Holzwerk, der frühere Uploadname Holzfällerlager bleibt gültig. Die übrigen Bilder behalten die Namen aus den Familienordnern. Jedes Motiv hat genau eine aktive Quelle. Die 51 gewöhnlichen Motive haben ein gleichnamiges Profil für Bildbreite, Bodenanker und Freihaltung. Bei 256 Welteinheiten Hexbreite bleiben mindestens 10 % je Seite frei. Die vier Produktionsreihen nutzen in Stufe V die maximalen 204,8 Einheiten. Die anderen sieben Reihen orientieren sich an der Personentür des Bauernhofs V. Für die früheren Stufen bleibt das Größenverhältnis innerhalb der Familie bestehen. Die [Kartenprobe](https://github.com/markusjungblut/browsergame/blob/main/docs/graphics/u3b/produktion/EINBINDUNG.md) enthält alle Maße. Das Spielrepo erzeugt die Bodenschatten automatisch aus den vorhandenen PNGs.
 
 Beide Repositories aktualisieren und das Studio starten. Bei bereits geöffnetem Studio die WebP-Atlanten neu bauen. Links **Gebäude** auswählen, eine Stufe anklicken und auf der Karte platzieren. Für den direkten Vergleich **Ganze Reihe setzen** aktivieren und auf das mittlere der fünf freien Landhexe klicken. Ein gesetztes Gebäude direkt anklicken, Stufe oder Maße anpassen und **Übernehmen** wählen. Für Entwürfe steht **Neue Probe · A/B** bereit.
 
