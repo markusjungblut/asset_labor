@@ -6,7 +6,7 @@ Sämtlicher ausführbarer Code — **WebGL2 Asset-Studio**, **Geografie-Labor**,
 
 ## Inhalt dieses Archivs
 
-- **`assets/`** — alle originalen Roh-PNGs & Kataloge (100 % erhalten):
+- **`assets/`** — aktive Roh-PNGs und Kataloge:
   - `assets/terrain/` + `terrain_catalog.json` (31 Terrain-Typen)
   - `assets/nature/` + `nature_catalog.json` (Bäume, Büsche, Felsen, Berge, Boden-Decals)
   - `assets/shadows/` + `sprite_shadow_profiles.json` (278 Schattenprofile inkl. 155 handgemalter Polygone)
@@ -16,6 +16,14 @@ Sämtlicher ausführbarer Code — **WebGL2 Asset-Studio**, **Geografie-Labor**,
   - `assets/_inbox/` (Ablageordner für neue ChatGPT-/RigForge-PNGs)
 - **`plans/`** — Art-Planungs-JSONs (`terrain_asset_plan.json`, `sprite_catalog_plan.json` usw.)
 - **`docs/ICON_INVENTAR.md` & `docs/ICON_KATALOG.csv`** — Roh-Icon-Bestandsliste
+
+## Gebäude im gemeinsamen Kartenatlas
+
+[Gebäudebestand](assets/buildings/) für [Spiel und Studio](https://github.com/markusjungblut/browsergame/tree/main/tools/asset-studio) mit 51 Hauptbildern. Holzwerk, Bauernhof, Steinbruch, Eisenmine, Verwaltungssitz, Akademie, Handelskontor, Wachturm, Festung und die geschlossene Allianzhalle haben je fünf Bildstufen. Das restaurierte Wohnhaus hat ein Motiv. Hafen und Zentren sind ausgenommen. Die zehn früheren Platzhalter bleiben nur in der Git-Historie.
+
+Die [fünf Holzwerkstufen](https://github.com/markusjungblut/asset_labor/pull/207) liegen in `tier1` bis `tier5` als `lumber_camp.png`. Der offizielle Name ist Holzwerk, der frühere Uploadname Holzfällerlager bleibt gültig. Die übrigen Bilder behalten die Namen aus den Familienordnern. Jedes Motiv hat genau eine aktive Quelle. Alle 51 Motive haben ein gleichnamiges Profil für Bildbreite, Bodenanker und Freihaltung. Bei 256 Welteinheiten Hexbreite bleiben für Gebäude 10 % je Seite frei. Stufe V nutzt 204,8 Einheiten. Die kleineren Stufen orientieren sich an wiederkehrenden Bauteilen der letzten Stufe. Für den Export zuerst das Spielrepo mit der neuen Breitenprüfung aktualisieren.
+
+Beide Repositories aktualisieren und das Studio starten. Bei bereits geöffnetem Studio die WebP-Atlanten neu bauen. Links **Gebäude** auswählen, eine Stufe anklicken und auf der Karte platzieren. Für den direkten Vergleich **Ganze Reihe setzen** aktivieren und auf das mittlere der fünf freien Landhexe klicken. **Gebäude prüfen** öffnet die gesonderte A/B-Ansicht für einen Entwurf.
 
 ## Benutzung (gewohnter Doppelklick funktioniert weiter!)
 
