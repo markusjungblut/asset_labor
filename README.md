@@ -17,6 +17,10 @@ Sämtlicher ausführbarer Code — **WebGL2 Asset-Studio**, **Geografie-Labor**,
 - **`plans/`** — Art-Planungs-JSONs (`terrain_asset_plan.json`, `sprite_catalog_plan.json` usw.)
 - **`docs/ICON_INVENTAR.md` & `docs/ICON_KATALOG.csv`** — Roh-Icon-Bestandsliste
 
+## Holzfällerlager als Standard
+
+Die fünf Bildstufen aus [der U3b-Bildreihe](https://github.com/markusjungblut/asset_labor/pull/207) liegen direkt in den aktiven Ordnern `assets/buildings/tier1` bis `tier5`, jeweils als `lumber_camp.png`. Nach dem Aktualisieren im Asset-Studio die WebP-Atlanten neu bauen. In „Gebäude prüfen“ unter „A · Bestand“ die Level 1, 4, 7, 11 und 15 vergleichen. Die neue Stufe I ersetzt die frühere Einzelgrafik. Das gemeinsame WebP-Paket enthält die Reihe auch für Spielvorschauen.
+
 ## Benutzung (gewohnter Doppelklick funktioniert weiter!)
 
 Voraussetzung: `browsergame` und `asset_labor` liegen nebeneinander im selben Oberordner:
