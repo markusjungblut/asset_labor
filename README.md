@@ -19,9 +19,9 @@ Sämtlicher ausführbarer Code — **WebGL2 Asset-Studio**, **Geografie-Labor**,
 
 ## Gebäude im gemeinsamen Kartenatlas
 
-[Gebäudebestand](assets/buildings/) für [Spiel und Studio](https://github.com/markusjungblut/browsergame/pull/381) mit 51 Hauptbildern. Holzfällerlager, Bauernhof, Steinbruch, Eisenmine, Verwaltungssitz, Akademie, Handelskontor, Wachturm, Festung und die geschlossene Allianzhalle haben je fünf Bildstufen. Das restaurierte Wohnhaus hat ein Motiv. Hafen und Zentren sind ausgenommen. Die zehn früheren Platzhalter bleiben nur in der Git-Historie.
+[Gebäudebestand](assets/buildings/) für [Spiel und Studio](https://github.com/markusjungblut/browsergame/tree/main/tools/asset-studio) mit 51 Hauptbildern. Holzwerk, Bauernhof, Steinbruch, Eisenmine, Verwaltungssitz, Akademie, Handelskontor, Wachturm, Festung und die geschlossene Allianzhalle haben je fünf Bildstufen. Das restaurierte Wohnhaus hat ein Motiv. Hafen und Zentren sind ausgenommen. Die zehn früheren Platzhalter bleiben nur in der Git-Historie.
 
-Die [fünf Holzfällerlager](https://github.com/markusjungblut/asset_labor/pull/207) liegen in `tier1` bis `tier5` als `lumber_camp.png`. Die übrigen Bilder behalten die Namen aus den Familienordnern. Jedes Motiv hat genau eine aktive Quelle. Die fünf Profile neben dem Handelskontor halten Marktstand und Eingang im Wald frei.
+Die [fünf Holzwerkstufen](https://github.com/markusjungblut/asset_labor/pull/207) liegen in `tier1` bis `tier5` als `lumber_camp.png`. Der offizielle Name ist Holzwerk, der frühere Uploadname Holzfällerlager bleibt gültig. Die übrigen Bilder behalten die Namen aus den Familienordnern. Jedes Motiv hat genau eine aktive Quelle. Die 36 Profile neben ihren PNGs regeln Bildbreite, Bodenanker und freie Fläche für Spiel und Labor. Die übrigen Bilder verwenden die Einstellungen der Kartenengine.
 
 Beide Repositories aktualisieren und das Studio starten. Bei bereits geöffnetem Studio die WebP-Atlanten neu bauen. Links **Gebäude** auswählen, eine Stufe anklicken und auf der Karte platzieren. Für den direkten Vergleich **Ganze Reihe setzen** aktivieren und auf das mittlere der fünf freien Landhexe klicken. **Gebäude prüfen** öffnet die gesonderte A/B-Ansicht für einen Entwurf.
 
