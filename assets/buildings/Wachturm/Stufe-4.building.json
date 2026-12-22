@@ -1,1 +1,28 @@
-{"width": 77, "anchor": [0.5, 0.86], "footprint": [28, 33], "shadow": {}}
+{
+  "width": 77,
+  "anchor": [
+    0.5,
+    0.86
+  ],
+  "footprint": [
+    28,
+    33
+  ],
+  "shadow": {},
+  "parts": [
+    {
+      "kind": "brazier",
+      "x": 0.9261,
+      "y": 0.3192,
+      "size": 0.1688,
+      "ground": 0
+    },
+    {
+      "kind": "pennant",
+      "x": 0.2665,
+      "y": 0.4846,
+      "size": 0.1809,
+      "height": 0.3094
+    }
+  ]
+}

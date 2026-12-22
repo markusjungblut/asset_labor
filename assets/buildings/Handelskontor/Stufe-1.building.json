@@ -1,1 +1,20 @@
-{"width": 44.6, "anchor": [0.5, 0.72], "footprint": [47, 47], "shadow": {}}
+{
+  "width": 44.6,
+  "anchor": [
+    0.5,
+    0.72
+  ],
+  "footprint": [
+    47,
+    47
+  ],
+  "shadow": {},
+  "parts": [
+    {
+      "kind": "hanging",
+      "x": 0.541,
+      "y": 0.5731,
+      "size": 0.2242
+    }
+  ]
+}

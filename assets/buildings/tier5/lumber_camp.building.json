@@ -1,1 +1,54 @@
-{"width": 204.8, "anchor": [0.5, 0.72], "footprint": [93, 58], "shadow": {}}
+{
+  "width": 204.8,
+  "anchor": [
+    0.5,
+    0.72
+  ],
+  "footprint": [
+    93,
+    58
+  ],
+  "shadow": {},
+  "parts": [
+    {
+      "kind": "hanging",
+      "x": 0.2321,
+      "y": 0.5374,
+      "size": 0.0488,
+      "radius": 0.204,
+      "ground": 0.85,
+      "floor": 0.755
+    },
+    {
+      "kind": "lamp",
+      "x": 0.425,
+      "y": 0.5534,
+      "size": 0.0391,
+      "floor": 0.65,
+      "radius": 0.135
+    },
+    {
+      "kind": "axe",
+      "x": 0.5571,
+      "y": 0.9061,
+      "size": 0.083,
+      "jitter": 0.021,
+      "chance": 0.83
+    },
+    {
+      "kind": "logs",
+      "x": 0.8214,
+      "y": 0.9274,
+      "size": 0.1221,
+      "jitter": 0.017,
+      "chance": 0.84
+    },
+    {
+      "kind": "pennant",
+      "x": 0.2929,
+      "y": 0.5801,
+      "size": 0.0536,
+      "height": 0.1214
+    }
+  ]
+}

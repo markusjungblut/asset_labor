@@ -1,1 +1,47 @@
-{"width": 127, "anchor": [0.5, 0.79], "footprint": [46, 45], "shadow": {}}
+{
+  "width": 127,
+  "anchor": [
+    0.5,
+    0.79
+  ],
+  "footprint": [
+    46,
+    45
+  ],
+  "shadow": {},
+  "parts": [
+    {
+      "kind": "window",
+      "x": 0.4,
+      "y": 0.4329,
+      "size": 0.052
+    },
+    {
+      "kind": "window",
+      "x": 0.5179,
+      "y": 0.4526,
+      "size": 0.0504
+    },
+    {
+      "kind": "window",
+      "x": 0.5536,
+      "y": 0.658,
+      "size": 0.0457
+    },
+    {
+      "kind": "window",
+      "x": 0.1036,
+      "y": 0.6975,
+      "size": 0.0362
+    },
+    {
+      "kind": "lantern",
+      "x": 0.3357,
+      "y": 0.6659,
+      "size": 0.0787,
+      "radius": 0.315,
+      "floor": 0.86,
+      "ground": 0.94
+    }
+  ]
+}

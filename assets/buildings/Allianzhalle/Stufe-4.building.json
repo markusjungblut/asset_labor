@@ -1,1 +1,41 @@
-{"width": 176, "anchor": [0.5, 0.72], "footprint": [63, 37], "shadow": {}}
+{
+  "width": 176,
+  "anchor": [
+    0.5,
+    0.72
+  ],
+  "footprint": [
+    63,
+    37
+  ],
+  "shadow": {},
+  "parts": [
+    {
+      "kind": "realmFlag",
+      "x": 0.2464,
+      "y": 0.0764,
+      "size": 0.1932
+    },
+    {
+      "kind": "allianceFlag",
+      "x": 0.5036,
+      "y": 0.1988,
+      "size": 0.1932
+    },
+    {
+      "kind": "lantern",
+      "x": 0.425,
+      "y": 0.7259,
+      "size": 0.0568,
+      "radius": 0.17,
+      "ground": 0.58
+    },
+    {
+      "kind": "pennant",
+      "x": 0.6143,
+      "y": 0.7588,
+      "size": 0.0429,
+      "height": 0.1286
+    }
+  ]
+}

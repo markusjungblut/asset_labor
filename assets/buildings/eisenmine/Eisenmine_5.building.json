@@ -1,1 +1,62 @@
-{"width": 204.8, "anchor": [0.5, 0.72], "footprint": [74, 43], "shadow": {}}
+{
+  "width": 204.8,
+  "anchor": [
+    0.5,
+    0.72
+  ],
+  "footprint": [
+    74,
+    43
+  ],
+  "shadow": {},
+  "parts": [
+    {
+      "kind": "hanging",
+      "x": 0.1893,
+      "y": 0.5887,
+      "size": 0.0488,
+      "floor": 0.82,
+      "radius": 0.18
+    },
+    {
+      "kind": "hammer",
+      "x": 0.2964,
+      "y": 0.8689,
+      "size": 0.083,
+      "chance": 0.8,
+      "jitter": 0.02
+    },
+    {
+      "kind": "ore",
+      "x": 0.0786,
+      "y": 0.8783,
+      "size": 0.0586,
+      "jitter": 0.021,
+      "chance": 1
+    },
+    {
+      "kind": "ore",
+      "x": 0.1393,
+      "y": 0.911,
+      "size": 0.0488,
+      "jitter": 0.021,
+      "chance": 0.88
+    },
+    {
+      "kind": "ore",
+      "x": 0.1893,
+      "y": 0.8596,
+      "size": 0.0391,
+      "jitter": 0.021,
+      "chance": 0.7
+    },
+    {
+      "kind": "ore",
+      "x": 0.1107,
+      "y": 0.9623,
+      "size": 0.0293,
+      "jitter": 0.021,
+      "chance": 0.6
+    }
+  ]
+}

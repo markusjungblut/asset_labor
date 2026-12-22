@@ -4,6 +4,12 @@ Dieses Repository ist seit der **P4b-/Option-1-Konsolidierung** das schlanke, re
 
 Sämtlicher ausführbarer Code — **WebGL2 Asset-Studio**, **Geografie-Labor**, **WebP-Export-Pipeline** und **ChatGPT-Inbox-Importer** — lebt ab sofort zentral im Haupt-Repository **`browsergame/tools/asset-studio/`**, damit es nur noch **ein** Entwicklungs-Repo ohne Doppel-PRs gibt und `browsergame/.git` dauerhaft bei ~21 MB bleibt.
 
+## Licht und Anbauteile für Gebäudestufen
+
+Die 51 Dateien `*.building.json` enthalten unter `parts` die Anker der Leuchten, Fenster, Deko und Textilien. Die Hauptbilder, Maße, Anker, Freiflächen und Schattenprofile bleiben erhalten. Die leere Liste am Steinbruch I lässt den offenen Fels dunkel. In allen fünf Stufen der Allianzhalle sind zwei Dachflaggen vorgesehen. Die Farben und Motive gehören zum sichtbaren Gebäude bzw. zur lokalen Laborprobe.
+
+Beide Repositories aktualisieren und das Studio neu starten. Unter **Gebäude → Lichtprobe · drei Gebäude V** die Mitte dreier freier Landhexe wählen. Ein gesetztes Gebäude anklicken und **Licht & Anbauteile** aufklappen. Der [Leitfaden](https://github.com/markusjungblut/browsergame/blob/main/tools/asset-studio/README.md#licht-und-anbauteile) beschreibt Vorschau, Speicherung und Profilübernahme. Reichsfarben, Laternen und Werkzeugvarianten brauchen keine weiteren Hauptbilder.
+
 ## Inhalt dieses Archivs
 
 - **`assets/`** — aktive Roh-PNGs und Kataloge:

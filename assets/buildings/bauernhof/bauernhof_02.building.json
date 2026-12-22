@@ -1,1 +1,20 @@
-{"width": 121, "anchor": [0.5, 0.7], "footprint": [44, 25], "shadow": {}}
+{
+  "width": 121,
+  "anchor": [
+    0.5,
+    0.7
+  ],
+  "footprint": [
+    44,
+    25
+  ],
+  "shadow": {},
+  "parts": [
+    {
+      "kind": "window",
+      "x": 0.2464,
+      "y": 0.7064,
+      "size": 0.0496
+    }
+  ]
+}

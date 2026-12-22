@@ -1,1 +1,26 @@
-{"width": 204.8, "anchor": [0.5, 0.7], "footprint": [74, 43], "shadow": {}}
+{
+  "width": 204.8,
+  "anchor": [
+    0.5,
+    0.7
+  ],
+  "footprint": [
+    74,
+    43
+  ],
+  "shadow": {},
+  "parts": [
+    {
+      "kind": "lantern",
+      "x": 0.0571,
+      "y": 0.5745,
+      "size": 0.0488
+    },
+    {
+      "kind": "window",
+      "x": 0.2321,
+      "y": 0.4415,
+      "size": 0.0244
+    }
+  ]
+}
