@@ -1,1 +1,29 @@
-{"width": 77, "anchor": [0.5, 0.86], "footprint": [28, 33], "shadow": {}}
+{
+  "width": 77,
+  "anchor": [
+    0.5,
+    0.86
+  ],
+  "footprint": [
+    28,
+    33
+  ],
+  "shadow": {},
+  "parts": [
+    {
+      "kind": "brazier",
+      "x": 0.9261,
+      "y": 0.3192,
+      "size": 0.1688,
+      "ground": 0
+    },
+    {
+      "kind": "fabric",
+      "x": 0.26877,
+      "y": 0.49219,
+      "size": 0.18182,
+      "height": 0.27668,
+      "tone": 0.427
+    }
+  ]
+}

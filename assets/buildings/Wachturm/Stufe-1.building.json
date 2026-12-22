@@ -1,1 +1,21 @@
-{"width": 54.5, "anchor": [0.5, 0.86], "footprint": [26, 33], "shadow": {}}
+{
+  "width": 54.5,
+  "anchor": [
+    0.5,
+    0.86
+  ],
+  "footprint": [
+    26,
+    33
+  ],
+  "shadow": {},
+  "parts": [
+    {
+      "kind": "torch",
+      "x": 0.4837,
+      "y": 0.3154,
+      "size": 0.1835,
+      "ground": 0
+    }
+  ]
+}

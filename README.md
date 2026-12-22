@@ -4,6 +4,16 @@ Dieses Repository ist seit der **P4b-/Option-1-Konsolidierung** das schlanke, re
 
 Sämtlicher ausführbarer Code — **WebGL2 Asset-Studio**, **Geografie-Labor**, **WebP-Export-Pipeline** und **ChatGPT-Inbox-Importer** — lebt ab sofort zentral im Haupt-Repository **`browsergame/tools/asset-studio/`**, damit es nur noch **ein** Entwicklungs-Repo ohne Doppel-PRs gibt und `browsergame/.git` dauerhaft bei ~21 MB bleibt.
 
+## Licht und Anbauteile für Gebäudestufen
+
+Die 51 Dateien `*.building.json` enthalten unter `parts` die Anker der Leuchten, Fenster, Deko und Textilien. Die Hauptbilder, Maße, Anker, Freiflächen und Schattenprofile bleiben erhalten. Die leere Liste am Steinbruch I lässt den offenen Fels dunkel. In allen fünf Stufen der Allianzhalle sind zwei Dachflaggen vorgesehen. Die Farben und Motive gehören zum sichtbaren Gebäude bzw. zur lokalen Laborprobe.
+
+Auf den Stufen IV und V von neun Familien bezeichnet `fabric` den Bereich des gemalten Stoffs. X und Y sind die Mitte im zugeschnittenen Bild. Breite und Höhe beziehen sich beide auf die Bildbreite. `tone` setzt den Weißpunkt für die hellen Falten. Die 18 Bereiche verwenden die Reichsfarbe. Für andersfarbige neue Vorlagen mit wenig Kontrast zum Hintergrund eine separate neutrale Farbmaske vorsehen.
+
+Die Dachflaggen der Allianzhalle wehen nach links. IV und V übernehmen über `facade` ein Fenster derselben Fassade anstelle des unteren Wimpels. Im Original bleibt er sichtbar. Nach einem Bildwechsel die Anker, den blauen Quellrahmen und den goldenen Zielrahmen im Labor neu prüfen. Am Steinbruch II und IV sitzt das Bodenlicht dichter am Unterstand.
+
+Beide Repositories aktualisieren und das Studio neu starten. Unter **Gebäude → Lichtprobe · drei Gebäude V** die Mitte dreier freier Landhexe wählen. Ein gesetztes Gebäude anklicken und **Licht & Anbauteile** aufklappen. Der [Leitfaden](https://github.com/markusjungblut/browsergame/blob/main/tools/asset-studio/README.md#licht-und-anbauteile) beschreibt Vorschau, Speicherung und Profilübernahme. Reichsfarben, Laternen und Werkzeugvarianten brauchen keine weiteren Hauptbilder.
+
 ## Inhalt dieses Archivs
 
 - **`assets/`** — aktive Roh-PNGs und Kataloge:
