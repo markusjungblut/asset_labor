@@ -6,7 +6,7 @@ Sämtlicher ausführbarer Code — **WebGL2 Asset-Studio**, **Geografie-Labor**,
 
 ## Inhalt dieses Archivs
 
-- **`assets/`** — alle originalen Roh-PNGs & Kataloge (100 % erhalten):
+- **`assets/`** — aktive Roh-PNGs und Kataloge:
   - `assets/terrain/` + `terrain_catalog.json` (31 Terrain-Typen)
   - `assets/nature/` + `nature_catalog.json` (Bäume, Büsche, Felsen, Berge, Boden-Decals)
   - `assets/shadows/` + `sprite_shadow_profiles.json` (278 Schattenprofile inkl. 155 handgemalter Polygone)
@@ -17,9 +17,13 @@ Sämtlicher ausführbarer Code — **WebGL2 Asset-Studio**, **Geografie-Labor**,
 - **`plans/`** — Art-Planungs-JSONs (`terrain_asset_plan.json`, `sprite_catalog_plan.json` usw.)
 - **`docs/ICON_INVENTAR.md` & `docs/ICON_KATALOG.csv`** — Roh-Icon-Bestandsliste
 
-## Holzfällerlager als Standard
+## Gebäude im gemeinsamen Kartenatlas
 
-Die fünf Bildstufen aus [der U3b-Bildreihe](https://github.com/markusjungblut/asset_labor/pull/207) liegen direkt in den aktiven Ordnern `assets/buildings/tier1` bis `tier5`, jeweils als `lumber_camp.png`. Nach dem Aktualisieren im Asset-Studio die WebP-Atlanten neu bauen. In „Gebäude prüfen“ unter „A · Bestand“ die Level 1, 4, 7, 11 und 15 vergleichen. Die neue Stufe I ersetzt die frühere Einzelgrafik. Das gemeinsame WebP-Paket enthält die Reihe auch für Spielvorschauen.
+[Gebäudebestand](assets/buildings/) für [Spiel und Studio](https://github.com/markusjungblut/browsergame/pull/381) mit 51 Hauptbildern. Holzfällerlager, Bauernhof, Steinbruch, Eisenmine, Verwaltungssitz, Akademie, Handelskontor, Wachturm, Festung und die geschlossene Allianzhalle haben je fünf Bildstufen. Das restaurierte Wohnhaus hat ein Motiv. Hafen und Zentren sind ausgenommen. Die zehn früheren Platzhalter bleiben nur in der Git-Historie.
+
+Die [fünf Holzfällerlager](https://github.com/markusjungblut/asset_labor/pull/207) liegen in `tier1` bis `tier5` als `lumber_camp.png`. Die übrigen Bilder behalten die Namen aus den Familienordnern. Jedes Motiv hat genau eine aktive Quelle. Die fünf Profile neben dem Handelskontor halten Marktstand und Eingang im Wald frei.
+
+Beide Repositories aktualisieren und das Studio starten. Bei bereits geöffnetem Studio die WebP-Atlanten neu bauen. Links **Gebäude** auswählen, eine Stufe anklicken und auf der Karte platzieren. Für den direkten Vergleich **Ganze Reihe setzen** aktivieren und auf das mittlere der fünf freien Landhexe klicken. **Gebäude prüfen** öffnet die gesonderte A/B-Ansicht für einen Entwurf.
 
 ## Benutzung (gewohnter Doppelklick funktioniert weiter!)
 
