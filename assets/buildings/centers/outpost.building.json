@@ -20,8 +20,10 @@
       "kind": "window",
       "x": 0.456,
       "y": 0.478,
-      "size": 0.04,
-      "radius": 0.108
+      "size": 0.034,
+      "radius": 0.09,
+      "height": 0.02717,
+      "slope": -0.453
     },
     {
       "kind": "lantern",
