@@ -1,5 +1,5 @@
 {
-  "width": 239,
+  "width": 300,
   "anchor": [
     0.5,
     0.763
@@ -15,6 +15,142 @@
       "x": 0.205,
       "y": 0.03,
       "size": 0.14
+    },
+    {
+      "kind": "window",
+      "x": 0.234,
+      "y": 0.454,
+      "size": 0.03,
+      "radius": 0.081
+    },
+    {
+      "kind": "window",
+      "x": 0.384,
+      "y": 0.31,
+      "size": 0.028,
+      "radius": 0.076
+    },
+    {
+      "kind": "window",
+      "x": 0.458,
+      "y": 0.302,
+      "size": 0.028,
+      "radius": 0.076
+    },
+    {
+      "kind": "window",
+      "x": 0.58,
+      "y": 0.326,
+      "size": 0.022,
+      "radius": 0.059
+    },
+    {
+      "kind": "window",
+      "x": 0.71,
+      "y": 0.296,
+      "size": 0.024,
+      "radius": 0.065
+    },
+    {
+      "kind": "window",
+      "x": 0.766,
+      "y": 0.286,
+      "size": 0.03,
+      "radius": 0.081
+    },
+    {
+      "kind": "window",
+      "x": 0.488,
+      "y": 0.574,
+      "size": 0.026,
+      "radius": 0.07
+    },
+    {
+      "kind": "window",
+      "x": 0.588,
+      "y": 0.57,
+      "size": 0.026,
+      "radius": 0.07
+    },
+    {
+      "kind": "window",
+      "x": 0.722,
+      "y": 0.58,
+      "size": 0.026,
+      "radius": 0.07
+    },
+    {
+      "kind": "window",
+      "x": 0.942,
+      "y": 0.54,
+      "size": 0.036,
+      "radius": 0.097
+    },
+    {
+      "kind": "window",
+      "x": 0.126,
+      "y": 0.738,
+      "size": 0.026,
+      "radius": 0.07
+    },
+    {
+      "kind": "window",
+      "x": 0.266,
+      "y": 0.808,
+      "size": 0.034,
+      "radius": 0.092
+    },
+    {
+      "kind": "window",
+      "x": 0.35,
+      "y": 0.79,
+      "size": 0.034,
+      "radius": 0.092
+    },
+    {
+      "kind": "window",
+      "x": 0.14,
+      "y": 0.906,
+      "size": 0.024,
+      "radius": 0.065
+    },
+    {
+      "kind": "window",
+      "x": 0.822,
+      "y": 0.786,
+      "size": 0.032,
+      "radius": 0.086
+    },
+    {
+      "kind": "window",
+      "x": 0.898,
+      "y": 0.772,
+      "size": 0.032,
+      "radius": 0.086
+    },
+    {
+      "kind": "lantern",
+      "x": 0.516,
+      "y": 0.674,
+      "size": 0.046,
+      "floor": 0.75,
+      "radius": 0.092
+    },
+    {
+      "kind": "lantern",
+      "x": 0.274,
+      "y": 0.918,
+      "size": 0.044,
+      "floor": 0.984,
+      "radius": 0.088
+    },
+    {
+      "kind": "lantern",
+      "x": 0.784,
+      "y": 0.892,
+      "size": 0.046,
+      "floor": 0.97,
+      "radius": 0.092
     }
   ]
 }
