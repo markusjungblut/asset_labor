@@ -20,22 +20,28 @@
       "kind": "window",
       "x": 0.426,
       "y": 0.496,
-      "size": 0.04,
-      "radius": 0.108
+      "size": 0.036,
+      "radius": 0.095,
+      "height": 0.03035,
+      "slope": -0.484
     },
     {
       "kind": "window",
       "x": 0.636,
       "y": 0.44,
-      "size": 0.032,
-      "radius": 0.086
+      "size": 0.03,
+      "radius": 0.08,
+      "height": 0.03035,
+      "slope": 0.209
     },
     {
       "kind": "window",
       "x": 0.77,
       "y": 0.474,
       "size": 0.034,
-      "radius": 0.092
+      "radius": 0.09,
+      "height": 0.03035,
+      "slope": 0.218
     },
     {
       "kind": "lantern",

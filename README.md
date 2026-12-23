@@ -6,7 +6,7 @@ Sämtlicher ausführbarer Code — **WebGL2 Asset-Studio**, **Geografie-Labor**,
 
 ## Zentren und Hauptstädte
 
-Für die [acht Ortsbilder](assets/buildings/centers/) und den Größenvergleich bis 300 WE beide Repositories aktualisieren. Für die Sichtung vor dem Merge in beiden Repositories den Branch `fix/u3b-zentren-reichsflaggen` verwenden. Nach Aktualisierung das Studio über `START_WINDOWS.bat` oder `START_MAC_LINUX.sh` neu starten. Im bereits geöffneten Labor **WebP-Atlanten bauen** und neu laden. Unter **Gebäude → Geladene Gebäudedaten** müssen **8/8 Zentrumsbilder mit Profil und Schatten** sowie **8/8 Zentren mit Reichsflagge** stehen.
+Für die [acht Ortsbilder](assets/buildings/centers/) bis 350 WE zuerst das Studio und danach die Profile aktualisieren. Die Fenster benötigen den Exporter und den Renderer aus [browsergame #397](https://github.com/markusjungblut/browsergame/pull/397). Vor dem Merge im Spiel `fix/zentren-lichter` und hier `fix/zentren-fenster` verwenden. Nach Aktualisierung das Studio über `START_WINDOWS.bat` oder `START_MAC_LINUX.sh` neu starten. Im bereits geöffneten Labor **WebP-Atlanten bauen** und neu laden. Unter **Gebäude → Geladene Gebäudedaten** müssen **8/8 Zentrumsbilder mit Profil und Schatten** sowie **8/8 Zentren mit Reichsflagge** stehen.
 
 **Gebäude → Zentrum** oder **Hauptstadt** wählen, ein Bild anklicken und auf ein freies Landhex ohne angrenzende Mauer setzen. Für **Ganze Reihe setzen** das fünfte von acht freien Feldern von links anklicken. Ein gesetztes Zentrum erneut anklicken, Rang 1–40 wählen und **Übernehmen** drücken.
 
@@ -49,6 +49,8 @@ Beide Repositories aktualisieren und das Studio neu starten. Unter **Gebäude �
 [Gebäudebestand](assets/buildings/) für [Spiel und Studio](https://github.com/markusjungblut/browsergame/tree/main/tools/asset-studio) mit 51 Gebäudebildern und acht Ortsbildern. Holzwerk, Bauernhof, Steinbruch, Eisenmine, Verwaltungssitz, Akademie, Handelskontor, Wachturm, Festung und die geschlossene Allianzhalle haben je fünf Bildstufen. Das restaurierte Wohnhaus hat ein Motiv. Der Hafen bleibt ausgenommen. Die zehn früheren Platzhalter bleiben nur in der Git-Historie.
 
 Für Zentrum und Hauptstadt gelten vorerst dieselben Profilbreiten. Außenposten I und II verwenden 170 und 152 WE, Siedlung I und II 168 und 190 WE, Stadt I und II jeweils 250 WE und Großstadt I und II 300 und 350 WE. Für Großstadt II wird [browsergame #393](https://github.com/markusjungblut/browsergame/pull/393) benötigt. Gespeicherte eigene Breiten im Labor können die Profilwerte überlagern.
+
+Bei den 73 Fenstern der acht Zentren bezeichnen `size` und `height` die sichtbare Breite und Höhe des Glases, beide relativ zur Breite des zugeschnittenen Bildes. Die Mitte liegt bei `x` und `y`. `slope` gibt den Versatz nach unten je Einheit nach rechts an. Die Seiten bleiben senkrecht. 22 Fenster tragen mit `arch` einen Rundbogen. Die Marktlaterne von Stadt I sitzt am rechten Pfosten unterhalb der Markise. Gebäudemaße, Fahnen, Schatten und die übrigen 51 Gebäudeprofile bleiben unverändert.
 
 In den acht Ortsprofilen sitzen insgesamt 73 Fensterlichter und 17 Laternen. Im Labor ein Zentrum oder eine Hauptstadt öffnen und unter **Licht & Anbauteile** zwischen **Tag**, **Nacht** und **02 Uhr** wechseln. Die Laternen bleiben nachts an Türen und Durchgängen sichtbar. Wie viele Fenster nach Mitternacht hell bleiben, hängt vom Standort ab.
 
