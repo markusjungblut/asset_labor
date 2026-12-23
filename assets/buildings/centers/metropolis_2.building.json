@@ -15,6 +15,163 @@
       "x": 0.343,
       "y": 0.03,
       "size": 0.135
+    },
+    {
+      "kind": "window",
+      "x": 0.364,
+      "y": 0.408,
+      "size": 0.026,
+      "radius": 0.07
+    },
+    {
+      "kind": "window",
+      "x": 0.27,
+      "y": 0.546,
+      "size": 0.02,
+      "radius": 0.054
+    },
+    {
+      "kind": "window",
+      "x": 0.486,
+      "y": 0.432,
+      "size": 0.02,
+      "radius": 0.054
+    },
+    {
+      "kind": "window",
+      "x": 0.538,
+      "y": 0.422,
+      "size": 0.02,
+      "radius": 0.054
+    },
+    {
+      "kind": "window",
+      "x": 0.648,
+      "y": 0.426,
+      "size": 0.024,
+      "radius": 0.065
+    },
+    {
+      "kind": "window",
+      "x": 0.734,
+      "y": 0.416,
+      "size": 0.024,
+      "radius": 0.065
+    },
+    {
+      "kind": "window",
+      "x": 0.858,
+      "y": 0.442,
+      "size": 0.022,
+      "radius": 0.059
+    },
+    {
+      "kind": "window",
+      "x": 0.338,
+      "y": 0.71,
+      "size": 0.022,
+      "radius": 0.059
+    },
+    {
+      "kind": "window",
+      "x": 0.36,
+      "y": 0.784,
+      "size": 0.024,
+      "radius": 0.065
+    },
+    {
+      "kind": "window",
+      "x": 0.428,
+      "y": 0.726,
+      "size": 0.022,
+      "radius": 0.059
+    },
+    {
+      "kind": "window",
+      "x": 0.476,
+      "y": 0.72,
+      "size": 0.022,
+      "radius": 0.059
+    },
+    {
+      "kind": "window",
+      "x": 0.572,
+      "y": 0.726,
+      "size": 0.02,
+      "radius": 0.054
+    },
+    {
+      "kind": "window",
+      "x": 0.67,
+      "y": 0.672,
+      "size": 0.022,
+      "radius": 0.059
+    },
+    {
+      "kind": "window",
+      "x": 0.734,
+      "y": 0.664,
+      "size": 0.022,
+      "radius": 0.059
+    },
+    {
+      "kind": "window",
+      "x": 0.67,
+      "y": 0.76,
+      "size": 0.03,
+      "radius": 0.081
+    },
+    {
+      "kind": "window",
+      "x": 0.188,
+      "y": 0.848,
+      "size": 0.02,
+      "radius": 0.054
+    },
+    {
+      "kind": "window",
+      "x": 0.258,
+      "y": 0.836,
+      "size": 0.024,
+      "radius": 0.065
+    },
+    {
+      "kind": "window",
+      "x": 0.842,
+      "y": 0.814,
+      "size": 0.024,
+      "radius": 0.065
+    },
+    {
+      "kind": "window",
+      "x": 0.894,
+      "y": 0.802,
+      "size": 0.024,
+      "radius": 0.065
+    },
+    {
+      "kind": "lantern",
+      "x": 0.428,
+      "y": 0.806,
+      "size": 0.04,
+      "floor": 0.888,
+      "radius": 0.08
+    },
+    {
+      "kind": "lantern",
+      "x": 0.67,
+      "y": 0.892,
+      "size": 0.038,
+      "floor": 0.956,
+      "radius": 0.076
+    },
+    {
+      "kind": "lantern",
+      "x": 0.82,
+      "y": 0.882,
+      "size": 0.038,
+      "floor": 0.94,
+      "radius": 0.076
     }
   ]
 }

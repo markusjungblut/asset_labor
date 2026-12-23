@@ -15,6 +15,73 @@
       "x": 0.53,
       "y": 0.1,
       "size": 0.16
+    },
+    {
+      "kind": "window",
+      "x": 0.338,
+      "y": 0.362,
+      "size": 0.04,
+      "radius": 0.108
+    },
+    {
+      "kind": "window",
+      "x": 0.498,
+      "y": 0.398,
+      "size": 0.042,
+      "radius": 0.113
+    },
+    {
+      "kind": "window",
+      "x": 0.576,
+      "y": 0.386,
+      "size": 0.042,
+      "radius": 0.113
+    },
+    {
+      "kind": "window",
+      "x": 0.15,
+      "y": 0.636,
+      "size": 0.034,
+      "radius": 0.092
+    },
+    {
+      "kind": "window",
+      "x": 0.304,
+      "y": 0.598,
+      "size": 0.024,
+      "radius": 0.065
+    },
+    {
+      "kind": "window",
+      "x": 0.9,
+      "y": 0.636,
+      "size": 0.03,
+      "radius": 0.081
+    },
+    {
+      "kind": "window",
+      "x": 0.43,
+      "y": 0.862,
+      "size": 0.028,
+      "radius": 0.076
+    },
+    {
+      "kind": "lantern",
+      "x": 0.44,
+      "y": 0.552,
+      "size": 0.054,
+      "floor": 0.592,
+      "radius": 0.108,
+      "ground": 0.12
+    },
+    {
+      "kind": "lantern",
+      "x": 0.742,
+      "y": 0.612,
+      "size": 0.05,
+      "floor": 0.654,
+      "radius": 0.1,
+      "ground": 0.12
     }
   ]
 }
