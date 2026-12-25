@@ -2,6 +2,14 @@
 
 Dieses Repository ist seit der **P4b-/Option-1-Konsolidierung** das schlanke, reine **Roh-PNG- & Katalog-Archiv** von *Vedras Reiche*.
 
+## Schnee auf Bauernhof V und Großstadt II
+
+Diese beiden festen Auflagen benötigen [browsergame #398](https://github.com/markusjungblut/browsergame/pull/398). Zuerst das Studio aktualisieren, dann das Roharchiv. Im Labor **WebP-Atlanten bauen** und neu laden. Unter **Gebäude** den Bauernhof V und ein Zentrum oder eine Hauptstadt mit Rang 36–40 auf Schneefelder setzen. Die Grafik für Großstadt II wird von beiden Rollen verwendet.
+
+[Auflage Bauernhof V](assets/buildings/bauernhof/bauernhof_05_Schnee.png) · [Auflage Großstadt II](assets/buildings/centers/metropolis_2_Schnee.png) · [Kartenprobe](docs/Schneeprobe.webp)
+
+Der Bauernhof nutzt 38 Pixel zusätzlichen Rand je Seite, die Großstadt 32 Pixel. Beim Export bleibt der Schnee der Großstadt innerhalb des ursprünglichen Motivzuschnitts. Die WebGL-Probe mit dem Stand 6973f6e7 zeigte bei beiden Motiven Schnee auf Schneefeldern und gefrorener Tundra und freie Dächer auf Grasland. Die übrigen 57 Motive stehen noch aus.
+
 Sämtlicher ausführbarer Code — **WebGL2 Asset-Studio**, **Geografie-Labor**, **WebP-Export-Pipeline** und **ChatGPT-Inbox-Importer** — lebt ab sofort zentral im Haupt-Repository **`browsergame/tools/asset-studio/`**, damit es nur noch **ein** Entwicklungs-Repo ohne Doppel-PRs gibt und `browsergame/.git` dauerhaft bei ~21 MB bleibt.
 
 ## Zentren und Hauptstädte
