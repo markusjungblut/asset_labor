@@ -4,6 +4,8 @@ Dieses Repository ist seit der **P4b-/Option-1-Konsolidierung** das schlanke, re
 
 ## Schnee auf Bauernhof V und Großstadt II
 
+Die Schneeauflagen folgen den Dachflächen und lassen schmale Details wie Markisen, Zaunlatten und Treppen frei. Beim Bauernhof liegt eine zusammenhängende Schneehaube auf dem Schornsteinrand. Für weitere Motive kleine Auflagen in der Vergrößerung und im Kartenmaßstab prüfen. Die Konturprüfung allein erkennt keine schwebenden Striche innerhalb des Bildes.
+
 Diese beiden festen Auflagen benötigen [browsergame #398](https://github.com/markusjungblut/browsergame/pull/398). Zuerst das Studio aktualisieren, dann das Roharchiv. Im Labor **WebP-Atlanten bauen** und neu laden. Unter **Gebäude** den Bauernhof V und ein Zentrum oder eine Hauptstadt mit Rang 36–40 auf Schneefelder setzen. Die Grafik für Großstadt II wird von beiden Rollen verwendet.
 
 [Auflage Bauernhof V](assets/buildings/bauernhof/bauernhof_05_Schnee.png) · [Auflage Großstadt II](assets/buildings/centers/metropolis_2_Schnee.png) · [Kartenprobe](docs/Schneeprobe.webp)
