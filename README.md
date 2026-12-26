@@ -70,3 +70,9 @@ Voraussetzung: `browsergame` und `asset_labor` liegen nebeneinander im selben Ob
 
 - **WebGL2 Asset-Studio starten:** Doppelklick auf `START_WINDOWS.bat` (oder `browsergame\tools\asset-studio\START_STUDIO_WINDOWS.bat` bzw. `npm run studio` in `browsergame/`).
 - **Neue ChatGPT-PNGs importieren:** Bilder in `assets\_inbox\...` ablegen → Doppelklick auf `IMPORT_CHATGPT_INBOX.bat` (baut die WebP-Atlanten direkt nach `browsergame\public\game-assets\`).
+
+### Hafen I–V · Arbeitsprobe zu [browsergame #399](https://github.com/markusjungblut/browsergame/pull/399)
+
+Jede Stufe unter `assets/buildings/harbor/Hafen_1.png` bis `Hafen_5.png` ist **eine vollständige freigestellte Illustration** (Bildgenerierung mit Vedras-Kartenreferenz und jeweiliger Vorgängerstufe). Die Profile richten die Decks am Kartenanker aus. IV/V enthalten ein Stofffeld für die vorhandene Farbmaske.
+
+Nur der Weg zum Land ist separat. Unter `access/` teilen gegenüberliegende Richtungen die gemalte Perspektive, mit eigener Lage je Richtung. `accessRect` beschreibt links, oben, Breite und Höhe des zugeschnittenen Bildes relativ zum Hexzentrum in Welteinheiten. Voraussetzung ist der neue Exporter aus #399. Keine weiteren Gebäudestufen, kein SVG-Baukasten. Bilder und Anschlüsse stehen zur visuellen Prüfung.

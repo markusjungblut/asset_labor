@@ -1,0 +1,16 @@
+{
+  "width": 113,
+  "anchor": [
+    0.5,
+    0.44
+  ],
+  "footprint": [
+    68,
+    40
+  ],
+  "shadow": {
+    "length": 0.5,
+    "contact": 0.25
+  },
+  "parts": []
+}

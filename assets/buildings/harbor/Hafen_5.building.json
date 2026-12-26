@@ -1,0 +1,25 @@
+{
+  "width": 199,
+  "anchor": [
+    0.42,
+    0.59
+  ],
+  "footprint": [
+    68,
+    40
+  ],
+  "shadow": {
+    "length": 0.5,
+    "contact": 0.25
+  },
+  "parts": [
+    {
+      "kind": "fabric",
+      "x": 0.333,
+      "y": 0.106,
+      "size": 0.091,
+      "height": 0.045,
+      "tone": 0.38
+    }
+  ]
+}
