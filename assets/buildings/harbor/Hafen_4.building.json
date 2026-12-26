@@ -1,26 +1,32 @@
 {
-  "width": 177,
+  "width": 176,
   "anchor": [
     0.5,
-    0.43622
+    0.4505208
   ],
   "footprint": [
-    81,
-    82
+    88,
+    86.3716003
   ],
   "shadow": {
     "length": 0.5,
     "contact": 0.25
   },
+  "quayHeight": 19,
   "parts": [
     {
       "kind": "fabric",
-      "x": 0.634,
-      "y": 0.315,
-      "size": 0.048,
-      "height": 0.1,
-      "tone": 0.49
+      "x": 0.4076888,
+      "y": 0.3923639,
+      "size": 0.041074,
+      "height": 0.090515,
+      "tone": 0.43
+    },
+    {
+      "kind": "hanging",
+      "x": 0.1597232,
+      "y": 0.3289147,
+      "size": 0.0511364
     }
-  ],
-  "harborLighting": 4
+  ]
 }
