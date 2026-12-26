@@ -2,6 +2,22 @@
 
 Dieses Repository ist seit der **P4b-/Option-1-Konsolidierung** das schlanke, reine **Roh-PNG- & Katalog-Archiv** von *Vedras Reiche*.
 
+## Schnee auf 51 Gebäudebildern und acht Ortsbildern
+
+Für jede Grafik liegt daneben eine transparente `_Schnee.png` im Originalformat. Eine Winterfassung des jeweiligen Motivs diente als Vorlage. Nur die extrahierte Auflage kommt auf die Karte. Das Hauptbild bestimmt weiterhin Größe, Anker und Schatten. Zentrum und Hauptstadt teilen sich pro Ranggruppe eine Grafik.
+
+- [Bauernhof, Holzwerk, Eisenmine und Steinbruch](docs/Schnee-Wirtschaft.webp)
+- [Akademie, Allianzhalle, Handelskontor und Verwaltungssitz](docs/Schnee-Bauten.webp)
+- [Festung und Wachturm](docs/Schnee-Wehr.webp)
+- [Außenposten, Siedlung, restauriertes Wohnhaus, Stadt und Großstadt](docs/Schnee-Orte.webp)
+- [Kartenprobe](docs/Schneeprobe.webp)
+
+Zuerst [browsergame #398](https://github.com/markusjungblut/browsergame/pull/398) übernehmen und beide Repositories aktualisieren. Im Labor **WebP-Atlanten bauen** und neu laden. Unter **Gebäude** das Motiv auf einem Schneefeld oder gefrorener Tundra platzieren. Auf Grasland bleibt das Dach frei. Über **Schnee bearbeiten** lassen sich Original, Auflage und Zusammensetzung vergleichen.
+
+Die Dachflächen schließen Gauben und Anbauten ein. Beim Handelskontor I bildet die Stoffbahn das Dach. Ab II bleiben die Markisen frei. Beim offenen Wachturm I liegt der Schnee auf der Plattform, beim Steinbruch auch auf Felsvorsprüngen. Bei Änderungen zuerst auf dunklem Hintergrund nach losen Schneeresten suchen und anschließend am Original die Übergänge an Firsten, Kaminen, Fenstern und Werkzeugen prüfen. Die Konturprüfung allein erkennt keine schwebenden Striche innerhalb des Bildes.
+
+Technische Probe mit Studio `6973f6e7` und WebP-Paket `0f3537e031c1a876` (19,53 MB). Alle 59 Auflagen bestanden die Konturprüfung und wurden in Chromium auf Schneefeldern mit eigener Textur geprüft. Bauernhof V, Zentrum und Hauptstadt wechselten zusätzlich zwischen Schneefeld, gefrorener Tundra und Grasland. Der Exporter schätzt 388,5 MB Grafikspeicher am Desktop und 197,6 MB mobil, jeweils rund 39 MB mehr als mit den zwei Pilotauflagen. Eine Messung auf mobiler Hardware steht aus.
+
 Sämtlicher ausführbarer Code — **WebGL2 Asset-Studio**, **Geografie-Labor**, **WebP-Export-Pipeline** und **ChatGPT-Inbox-Importer** — lebt ab sofort zentral im Haupt-Repository **`browsergame/tools/asset-studio/`**, damit es nur noch **ein** Entwicklungs-Repo ohne Doppel-PRs gibt und `browsergame/.git` dauerhaft bei ~21 MB bleibt.
 
 ## Zentren und Hauptstädte
