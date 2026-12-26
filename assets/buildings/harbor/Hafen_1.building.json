@@ -1,12 +1,12 @@
 {
-  "width": 113,
+  "width": 90,
   "anchor": [
     0.5,
-    0.44
+    0.425
   ],
   "footprint": [
-    68,
-    40
+    41,
+    38
   ],
   "shadow": {
     "length": 0.5,
