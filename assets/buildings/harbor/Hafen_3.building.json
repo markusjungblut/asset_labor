@@ -1,8 +1,8 @@
 {
   "width": 165,
   "anchor": [
-    0.44264,
-    0.46922
+    0.446267,
+    0.471026
   ],
   "footprint": [
     69,
@@ -12,5 +12,6 @@
     "length": 0.5,
     "contact": 0.25
   },
-  "parts": []
+  "parts": [],
+  "harborLighting": 3
 }
