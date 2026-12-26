@@ -7,7 +7,7 @@ Die beiden Layouts platzieren gemalte Einzelmotive. Die Spielkarte verwendet die
 - Bei neuem Speicher die Positionen von Wandstoff und Lampe sowie die Dachflächen für Schnee prüfen. Bei neuen Kaibildern auch die Anschlüsse zwischen Pflaster und Wasserfront einmessen.
 - Einzelne Motivdateien samt Bildrand ersetzen. Der Modulbau berechnet die Schatten aus dem jeweiligen Alphakanal. Der äußere Wasserschatten entsteht beim Atlasexport.
 
-Im benachbarten browsergame-Checkout mit installierten Projektabhängigkeiten und Python 3 mit Pillow ausführen.
+Im benachbarten browsergame-Checkout mit installierten Projektabhängigkeiten ausführen. Der Atlasexport benötigt zusätzlich Python 3 mit Pillow.
 
 ```sh
 node tools/asset-studio/scripts/harbor-deck.mjs ../asset_labor/assets
@@ -15,3 +15,5 @@ npm run assets:sync -- --assets ../asset_labor/assets --out public/game-assets
 ```
 
 Der erste Befehl erzeugt für beide Stufen Hauptbild, Schnee und Profil neu. Für eine getrennte Probe ein vorhandenes Ausgabeverzeichnis als zweites Argument angeben. Beim normalen Laden der fertigen Grafiken genügt der Atlasexport.
+
+Beide Kais sind 176 WE breit mit 19 WE Mauerhöhe. Die neuen Kräne stehen auf Rahmen mit flacherer Ansicht. Unter den Dachauslegern bleiben die Ladeluken offen. Die Fußlinien für die Projektion liegen in `harbor-projection.mjs` im Spielrepo. Bei Motivwechsel auch diese Linien neu einmessen. Mit `HARBOR_PROOF` als Pfad zu einem bestehenden Ordner schreibt der Modulbau die beiden Deckschatten zusätzlich als separate PNGs.
