@@ -1,0 +1,17 @@
+{
+  "width": 165,
+  "anchor": [
+    0.446267,
+    0.471026
+  ],
+  "footprint": [
+    69,
+    70
+  ],
+  "shadow": {
+    "length": 0.5,
+    "contact": 0.25
+  },
+  "parts": [],
+  "harborLighting": 3
+}

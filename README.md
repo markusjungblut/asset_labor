@@ -62,7 +62,7 @@ Beide Repositories aktualisieren und das Studio neu starten. Unter **Gebäude �
 
 ## Gebäude im gemeinsamen Kartenatlas
 
-[Gebäudebestand](assets/buildings/) für [Spiel und Studio](https://github.com/markusjungblut/browsergame/tree/main/tools/asset-studio) mit 51 Gebäudebildern und acht Ortsbildern. Holzwerk, Bauernhof, Steinbruch, Eisenmine, Verwaltungssitz, Akademie, Handelskontor, Wachturm, Festung und die geschlossene Allianzhalle haben je fünf Bildstufen. Das restaurierte Wohnhaus hat ein Motiv. Der Hafen bleibt ausgenommen. Die zehn früheren Platzhalter bleiben nur in der Git-Historie.
+[Gebäudebestand](assets/buildings/) für [Spiel und Studio](https://github.com/markusjungblut/browsergame/tree/main/tools/asset-studio) mit 51 Gebäudebildern und acht Ortsbildern. Holzwerk, Bauernhof, Steinbruch, Eisenmine, Verwaltungssitz, Akademie, Handelskontor, Wachturm, Festung und die geschlossene Allianzhalle haben je fünf Bildstufen. Das restaurierte Wohnhaus hat ein Motiv. Die separate Hafenstudie folgt unten. Die zehn früheren Platzhalter bleiben nur in der Git-Historie.
 
 Für Zentrum und Hauptstadt gelten vorerst dieselben Profilbreiten. Außenposten I und II verwenden 170 und 152 WE, Siedlung I und II 168 und 190 WE, Stadt I und II jeweils 250 WE und Großstadt I und II 300 und 350 WE. Für Großstadt II wird [browsergame #393](https://github.com/markusjungblut/browsergame/pull/393) benötigt. Gespeicherte eigene Breiten im Labor können die Profilwerte überlagern.
 
@@ -86,3 +86,13 @@ Voraussetzung: `browsergame` und `asset_labor` liegen nebeneinander im selben Ob
 
 - **WebGL2 Asset-Studio starten:** Doppelklick auf `START_WINDOWS.bat` (oder `browsergame\tools\asset-studio\START_STUDIO_WINDOWS.bat` bzw. `npm run studio` in `browsergame/`).
 - **Neue ChatGPT-PNGs importieren:** Bilder in `assets\_inbox\...` ablegen → Doppelklick auf `IMPORT_CHATGPT_INBOX.bat` (baut die WebP-Atlanten direkt nach `browsergame\public\game-assets\`).
+
+### Hafen I–V · Arbeitsprobe zu [browsergame #399](https://github.com/markusjungblut/browsergame/pull/399)
+
+**Aktueller Stand.** [Hafen IV](assets/buildings/harbor/Hafen_4.png) und [Hafen V](assets/buildings/harbor/Hafen_5.png) entstehen aus [gemalten Einzelmotiven und zwei Layouts](assets/harbor-modules/README.md). Die fertigen PNGs samt Profilen und Dachschnee liegen im normalen Importpfad. Nach dem Aktualisieren beider Zweige die WebP-Atlanten neu bauen. [Vergleich und Prüfprotokoll](https://github.com/markusjungblut/browsergame/blob/fix/u3b-hafen-anleitung/docs/graphics/u3b/hafen/Module/README.md).
+
+I–III nutzen weiterhin den vorherigen Aufbau mit Schatten beim Export. Die Einzelprüfungen im Spielrepo zeigen auch frühere Bildstände.
+
+Nur der Weg zum Land ist separat. Unter `access/` teilen gegenüberliegende Richtungen die gemalte Perspektive, mit eigener Lage je Richtung. `accessRect` beschreibt links, oben, Breite und Höhe des zugeschnittenen Bildes relativ zum Hexzentrum in Welteinheiten. Die diagonalen Profile liefern zusätzlich die gemessene Quersteigung `plankSlope` nach Einpassung in `accessRect` (+0,730 für NO und SW, −0,965 für SO und NW). Der Renderer richtet die Bohlen damit parallel zur zugehörigen Hexkante aus. O und W bleiben unverändert. Voraussetzung ist der neue Exporter aus #399. Keine weiteren Gebäudestufen, kein SVG-Baukasten. Bilder und Anschlüsse stehen zur visuellen Prüfung.
+
+**Bildstudie Hexkai.** I–III wachsen von der Fischerhütte über den erweiterten offenen Unterstand zur Lagerhütte mit Handkran. IV erhält eine massive Kaimauer und V einen gepflasterten Kai. Die Bildbreiten betragen 94, 122, 165, 176 und 176 Welteinheiten. Anker am zugeschnittenen Bild messen. Bei III verschiebt der rechts überstehende Ausleger die Deckmitte auf 44,627 % der Bildbreite. Die diagonalen Deckkanten folgen der Rastersteigung 0,85 ÷ √3. Die kleinen Stoffbanner sitzen an der Wand. Die vorherige [Reihe mit Pfahlkreuz](https://github.com/markusjungblut/asset_labor/tree/0913f2a/assets/buildings/harbor) bleibt im Verlauf erhalten. Für die neuen Profile beide Entwürfe zusammen verwenden. Die Laufachsen der breiten Stege reichen vom Radius 32 bis 148 durch die jeweilige Kantenmitte bei 128. Der größere Kai verdeckt den inneren Abschnitt.
