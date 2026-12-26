@@ -1,7 +1,7 @@
 {
   "width": 176, "wall": 19,
   "objects": [
-    ["warehouse5", -73, 8, 100],
+    ["warehouse5", -75, 12, 106],
     ["hoist5", 9, 17, 74],
     ["barrels", -20, 12, 18],
     ["goods", -7, 22, 23],
