@@ -17,3 +17,9 @@ npm run assets:sync -- --assets ../asset_labor/assets --out public/game-assets
 Der erste Befehl erzeugt für beide Stufen Hauptbild, Schnee und Profil neu. Für eine getrennte Probe ein vorhandenes Ausgabeverzeichnis als zweites Argument angeben. Beim normalen Laden der fertigen Grafiken genügt der Atlasexport.
 
 Beide Kais sind 176 WE breit mit 19 WE Mauerhöhe. Die neuen Kräne stehen auf Rahmen mit flacherer Ansicht. Unter den Dachauslegern bleiben die Ladeluken offen. Die Fußlinien für die Projektion liegen in `harbor-projection.mjs` im Spielrepo. Bei Motivwechsel auch diese Linien neu einmessen. Mit `HARBOR_PROOF` als Pfad zu einem bestehenden Ordner schreibt der Modulbau die beiden Deckschatten zusätzlich als separate PNGs.
+
+## Holzkais I–III
+
+Die Originalbilder bleiben erhalten. Die drei Dateien `Hafen_N.deck.webp` neben den PNGs sind Graustufenmasken für den Schatten auf den Bohlen. Sie haben dieselbe Bildgröße wie das jeweilige unbeschnittene Motiv. Der Spiel-Exporter schneidet beide mit denselben Grenzen zu. Der Wasserschatten bleibt getrennt.
+
+Bei einem Motivwechsel zuerst die Flächen und Höhen in `tools/asset-studio/scripts/harbor-timber.mjs` im Spielrepo nachmessen. Referenzbreite 480 Pixel. Dann aus dem Spielrepo `node tools/asset-studio/scripts/harbor-timber.mjs ../asset_labor/assets` ausführen und die Atlanten neu bauen. Diese Masken enthalten weder Farbe noch Beleuchtung der Gebäudewände.
