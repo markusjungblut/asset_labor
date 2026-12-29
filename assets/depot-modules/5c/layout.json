@@ -1,0 +1,1989 @@
+{
+  "version": 1,
+  "t": 5,
+  "dense": false,
+  "type": "c",
+  "scale": 2,
+  "pads": [
+    {
+      "name": "north",
+      "x": 0,
+      "y": -157,
+      "width": 128,
+      "depth": 52,
+      "z": 6
+    },
+    {
+      "name": "south",
+      "x": 0,
+      "y": 166,
+      "width": 162,
+      "depth": 43,
+      "z": 3
+    },
+    {
+      "name": "west",
+      "x": -114,
+      "y": 0,
+      "width": 110,
+      "depth": 47,
+      "z": 3
+    },
+    {
+      "name": "east",
+      "x": 114,
+      "y": 0,
+      "width": 110,
+      "depth": 58,
+      "z": 2
+    },
+    {
+      "name": "hall",
+      "x": 0,
+      "y": 0,
+      "width": 120.9,
+      "depth": 83.2,
+      "z": 3
+    },
+    {
+      "name": "w",
+      "x": -52.9,
+      "y": 0,
+      "width": 20.200000000000003,
+      "depth": 31,
+      "z": 2
+    },
+    {
+      "name": "n",
+      "x": 0,
+      "y": -82.575,
+      "width": 31,
+      "depth": 106.85,
+      "z": 2
+    },
+    {
+      "name": "e",
+      "x": 52.9,
+      "y": 0,
+      "width": 20.200000000000003,
+      "depth": 31,
+      "z": 2
+    },
+    {
+      "name": "s",
+      "x": 0,
+      "y": 90.575,
+      "width": 31,
+      "depth": 122.85,
+      "z": 2
+    }
+  ],
+  "sockets": [
+    {
+      "id": "w",
+      "from": [
+        -42.8,
+        0
+      ],
+      "to": [
+        -63,
+        0
+      ],
+      "width": 31,
+      "foot": 0,
+      "eave": 23
+    },
+    {
+      "id": "n",
+      "from": [
+        0,
+        -29.15
+      ],
+      "to": [
+        0,
+        -136
+      ],
+      "width": 31,
+      "foot": 0,
+      "eave": 23
+    },
+    {
+      "id": "e",
+      "from": [
+        42.8,
+        0
+      ],
+      "to": [
+        63,
+        0
+      ],
+      "width": 31,
+      "foot": 0,
+      "eave": 23
+    },
+    {
+      "id": "s",
+      "from": [
+        0,
+        29.15
+      ],
+      "to": [
+        0,
+        152
+      ],
+      "width": 31,
+      "foot": 0,
+      "eave": 23
+    }
+  ],
+  "cargo": [
+    {
+      "id": "north-1",
+      "wing": "north",
+      "i": 1,
+      "x": -36,
+      "y": -137,
+      "z": 6,
+      "behind": "north-front",
+      "receiver": "north",
+      "requires": null
+    },
+    {
+      "id": "west-1",
+      "wing": "west",
+      "i": 1,
+      "x": -141.5,
+      "y": 13,
+      "z": 3,
+      "behind": "west-front",
+      "receiver": "west",
+      "requires": null
+    },
+    {
+      "id": "east-1",
+      "wing": "east",
+      "i": 1,
+      "x": 78.66666666666666,
+      "y": 20,
+      "z": 2,
+      "behind": "east-front",
+      "receiver": "east",
+      "requires": null
+    },
+    {
+      "id": "south-1",
+      "wing": "south",
+      "i": 1,
+      "x": -54,
+      "y": 179,
+      "z": 3,
+      "behind": "south-front",
+      "receiver": "south",
+      "requires": null
+    },
+    {
+      "id": "north-2",
+      "wing": "north",
+      "i": 2,
+      "x": 36,
+      "y": -137,
+      "z": 6,
+      "behind": "north-front",
+      "receiver": "north",
+      "requires": "north-1"
+    },
+    {
+      "id": "west-2",
+      "wing": "west",
+      "i": 2,
+      "x": -86.5,
+      "y": 13,
+      "z": 3,
+      "behind": "west-front",
+      "receiver": "west",
+      "requires": "west-1"
+    },
+    {
+      "id": "east-2",
+      "wing": "east",
+      "i": 2,
+      "x": 114,
+      "y": 20,
+      "z": 2,
+      "behind": "east-front",
+      "receiver": "east",
+      "requires": "east-1"
+    },
+    {
+      "id": "south-2",
+      "wing": "south",
+      "i": 2,
+      "x": 0,
+      "y": 179,
+      "z": 3,
+      "behind": "south-front",
+      "receiver": "south",
+      "requires": "south-1"
+    },
+    {
+      "id": "north-3",
+      "wing": "north",
+      "i": 3,
+      "x": -36,
+      "y": -147,
+      "z": 6,
+      "behind": "north-front",
+      "receiver": "north",
+      "requires": "north-2"
+    },
+    {
+      "id": "west-3",
+      "wing": "west",
+      "i": 3,
+      "x": -141.5,
+      "y": 13,
+      "z": 22,
+      "behind": "west-front",
+      "receiver": "west",
+      "requires": "west-2"
+    },
+    {
+      "id": "east-3",
+      "wing": "east",
+      "i": 3,
+      "x": 149.33333333333334,
+      "y": 20,
+      "z": 2,
+      "behind": "east-front",
+      "receiver": "east",
+      "requires": "east-2"
+    },
+    {
+      "id": "south-3",
+      "wing": "south",
+      "i": 3,
+      "x": 54,
+      "y": 179,
+      "z": 3,
+      "behind": "south-front",
+      "receiver": "south",
+      "requires": "south-2"
+    },
+    {
+      "id": "north-4",
+      "wing": "north",
+      "i": 4,
+      "x": 36,
+      "y": -147,
+      "z": 6,
+      "behind": "north-front",
+      "receiver": "north",
+      "requires": "north-3"
+    },
+    {
+      "id": "west-4",
+      "wing": "west",
+      "i": 4,
+      "x": -86.5,
+      "y": 13,
+      "z": 22,
+      "behind": "west-front",
+      "receiver": "west",
+      "requires": "west-3"
+    },
+    {
+      "id": "east-4",
+      "wing": "east",
+      "i": 4,
+      "x": 78.66666666666666,
+      "y": 6,
+      "z": 2,
+      "behind": "east-front",
+      "receiver": "east",
+      "requires": "east-3"
+    },
+    {
+      "id": "south-4",
+      "wing": "south",
+      "i": 4,
+      "x": -54,
+      "y": 169,
+      "z": 3,
+      "behind": "south-front",
+      "receiver": "south",
+      "requires": "south-3"
+    },
+    {
+      "id": "north-5",
+      "wing": "north",
+      "i": 5,
+      "x": -36,
+      "y": -157,
+      "z": 6,
+      "behind": "north-front",
+      "receiver": "north",
+      "requires": "north-4"
+    },
+    {
+      "id": "west-5",
+      "wing": "west",
+      "i": 5,
+      "x": -141.5,
+      "y": 13,
+      "z": 41,
+      "behind": "west-front",
+      "receiver": "west",
+      "requires": "west-4"
+    },
+    {
+      "id": "east-5",
+      "wing": "east",
+      "i": 5,
+      "x": 114,
+      "y": 6,
+      "z": 2,
+      "behind": "east-front",
+      "receiver": "east",
+      "requires": "east-4"
+    },
+    {
+      "id": "south-5",
+      "wing": "south",
+      "i": 5,
+      "x": 0,
+      "y": 169,
+      "z": 3,
+      "behind": "south-front",
+      "receiver": "south",
+      "requires": "south-4"
+    }
+  ],
+  "openings": [
+    [
+      [
+        141.83332000000001,
+        -94.64552,
+        0
+      ],
+      [
+        194.60268,
+        -65.37848,
+        0
+      ]
+    ],
+    [
+      [
+        -141.83332000000001,
+        94.9058,
+        0
+      ],
+      [
+        -194.60268,
+        66.0822,
+        0
+      ]
+    ]
+  ],
+  "fence": [
+    [
+      0,
+      -275.704
+    ],
+    [
+      106.03999999999999,
+      -220.756
+    ],
+    [
+      110.86,
+      -111.824
+    ],
+    [
+      225.576,
+      -48.199999999999996
+    ],
+    [
+      225.576,
+      49.164
+    ],
+    [
+      110.86,
+      111.824
+    ],
+    [
+      106.03999999999999,
+      220.756
+    ],
+    [
+      0,
+      275.704
+    ],
+    [
+      -106.03999999999999,
+      220.756
+    ],
+    [
+      -110.86,
+      111.824
+    ],
+    [
+      -225.576,
+      49.164
+    ],
+    [
+      -225.576,
+      -49.164
+    ],
+    [
+      -110.86,
+      -111.824
+    ],
+    [
+      -106.03999999999999,
+      -220.756
+    ]
+  ],
+  "R": 65,
+  "W": 114,
+  "n": -157,
+  "s": 166,
+  "grain": 128,
+  "span": 162,
+  "shed": 110,
+  "rack": 3,
+  "bays": 3,
+  "modules": [
+    {
+      "id": "north",
+      "x": 0,
+      "y": -157,
+      "depth": 10,
+      "crop": {
+        "left": -68,
+        "top": -81,
+        "width": 136,
+        "height": 133
+      },
+      "sourceAnchor": [
+        68,
+        81
+      ],
+      "foot": "north",
+      "front": false
+    },
+    {
+      "id": "north-front",
+      "x": 0,
+      "y": -157,
+      "depth": 19,
+      "crop": {
+        "left": -73,
+        "top": -152,
+        "width": 146,
+        "height": 180
+      },
+      "sourceAnchor": [
+        73,
+        152
+      ],
+      "foot": null,
+      "front": true
+    },
+    {
+      "id": "west",
+      "x": -114,
+      "y": 0,
+      "depth": 30,
+      "crop": {
+        "left": -59,
+        "top": -98,
+        "width": 118,
+        "height": 121
+      },
+      "sourceAnchor": [
+        59,
+        98
+      ],
+      "foot": "west",
+      "front": false
+    },
+    {
+      "id": "west-front",
+      "x": -114,
+      "y": 0,
+      "depth": 39,
+      "crop": {
+        "left": -75,
+        "top": -104,
+        "width": 137,
+        "height": 129
+      },
+      "sourceAnchor": [
+        75,
+        104
+      ],
+      "foot": null,
+      "front": true
+    },
+    {
+      "id": "east",
+      "x": 114,
+      "y": 0,
+      "depth": 30,
+      "crop": {
+        "left": -62,
+        "top": -62,
+        "width": 131,
+        "height": 92
+      },
+      "sourceAnchor": [
+        62,
+        62
+      ],
+      "foot": "east",
+      "front": false
+    },
+    {
+      "id": "east-front",
+      "x": 114,
+      "y": 0,
+      "depth": 39,
+      "crop": {
+        "left": -57,
+        "top": 15,
+        "width": 114,
+        "height": 15
+      },
+      "sourceAnchor": [
+        57,
+        -15
+      ],
+      "foot": null,
+      "front": true
+    },
+    {
+      "id": "south",
+      "x": 0,
+      "y": 166,
+      "depth": 60,
+      "crop": {
+        "left": -84,
+        "top": -52,
+        "width": 168,
+        "height": 73
+      },
+      "sourceAnchor": [
+        84,
+        52
+      ],
+      "foot": "south",
+      "front": false
+    },
+    {
+      "id": "south-front",
+      "x": 0,
+      "y": 166,
+      "depth": 69,
+      "crop": {
+        "left": -89,
+        "top": -61,
+        "width": 178,
+        "height": 84
+      },
+      "sourceAnchor": [
+        89,
+        61
+      ],
+      "foot": null,
+      "front": true
+    },
+    {
+      "id": "passage-w",
+      "x": -52.9,
+      "y": 0,
+      "depth": 32,
+      "crop": {
+        "left": -16,
+        "top": -46,
+        "width": 32,
+        "height": 65
+      },
+      "sourceAnchor": [
+        16,
+        46
+      ],
+      "foot": null,
+      "front": false
+    },
+    {
+      "id": "passage-n",
+      "x": 0,
+      "y": -82.575,
+      "depth": 22,
+      "crop": {
+        "left": -21,
+        "top": -95,
+        "width": 42,
+        "height": 151
+      },
+      "sourceAnchor": [
+        21,
+        95
+      ],
+      "foot": null,
+      "front": false
+    },
+    {
+      "id": "passage-e",
+      "x": 52.9,
+      "y": 0,
+      "depth": 32,
+      "crop": {
+        "left": -16,
+        "top": -46,
+        "width": 32,
+        "height": 65
+      },
+      "sourceAnchor": [
+        16,
+        46
+      ],
+      "foot": null,
+      "front": false
+    },
+    {
+      "id": "passage-s",
+      "x": 0,
+      "y": 90.575,
+      "depth": 47,
+      "crop": {
+        "left": -21,
+        "top": -103,
+        "width": 42,
+        "height": 167
+      },
+      "sourceAnchor": [
+        21,
+        103
+      ],
+      "foot": null,
+      "front": false
+    },
+    {
+      "id": "hall",
+      "x": 0,
+      "y": 0,
+      "depth": 50,
+      "crop": {
+        "left": -64,
+        "top": -134,
+        "width": 128,
+        "height": 177
+      },
+      "sourceAnchor": [
+        64,
+        134
+      ],
+      "foot": "hall",
+      "front": false
+    },
+    {
+      "id": "flag",
+      "x": 0,
+      "y": -125,
+      "depth": 53,
+      "cloth": true,
+      "crop": {
+        "left": -38,
+        "top": -4,
+        "width": 41,
+        "height": 24
+      },
+      "sourceAnchor": [
+        38,
+        4
+      ],
+      "foot": null,
+      "front": false
+    },
+    {
+      "id": "rear-fence",
+      "x": 0,
+      "y": 0,
+      "depth": 1,
+      "fence": true,
+      "crop": {
+        "left": -232,
+        "top": -295,
+        "width": 462,
+        "height": 350
+      },
+      "sourceAnchor": [
+        232,
+        295
+      ],
+      "foot": null,
+      "front": false
+    },
+    {
+      "id": "forecourt",
+      "x": 0,
+      "y": 0,
+      "depth": 90,
+      "fence": true,
+      "crop": {
+        "left": -230,
+        "top": -68,
+        "width": 462,
+        "height": 349
+      },
+      "sourceAnchor": [
+        230,
+        68
+      ],
+      "foot": null,
+      "front": false
+    },
+    {
+      "id": "north-1",
+      "x": -36,
+      "y": -137,
+      "depth": 11,
+      "cargo": "north",
+      "rank": 1,
+      "crop": {
+        "left": -12,
+        "top": -34,
+        "width": 24,
+        "height": 33
+      },
+      "sourceAnchor": [
+        12,
+        34
+      ],
+      "foot": "north",
+      "front": false
+    },
+    {
+      "id": "west-1",
+      "x": -141.5,
+      "y": 13,
+      "depth": 31,
+      "cargo": "west",
+      "rank": 1,
+      "crop": {
+        "left": -23,
+        "top": -20,
+        "width": 47,
+        "height": 25
+      },
+      "sourceAnchor": [
+        23,
+        20
+      ],
+      "foot": "west",
+      "front": false
+    },
+    {
+      "id": "east-1",
+      "x": 78.66666666666666,
+      "y": 20,
+      "depth": 31,
+      "cargo": "east",
+      "rank": 1,
+      "crop": {
+        "left": -14,
+        "top": -20,
+        "width": 28,
+        "height": 24
+      },
+      "sourceAnchor": [
+        14,
+        20
+      ],
+      "foot": "east",
+      "front": false
+    },
+    {
+      "id": "south-1",
+      "x": -54,
+      "y": 179,
+      "depth": 61,
+      "cargo": "south",
+      "rank": 1,
+      "crop": {
+        "left": -13,
+        "top": -21,
+        "width": 26,
+        "height": 25
+      },
+      "sourceAnchor": [
+        13,
+        21
+      ],
+      "foot": "south",
+      "front": false
+    },
+    {
+      "id": "north-2",
+      "x": 36,
+      "y": -137,
+      "depth": 12,
+      "cargo": "north",
+      "rank": 2,
+      "crop": {
+        "left": -12,
+        "top": -34,
+        "width": 24,
+        "height": 33
+      },
+      "sourceAnchor": [
+        12,
+        34
+      ],
+      "foot": "north",
+      "front": false
+    },
+    {
+      "id": "west-2",
+      "x": -86.5,
+      "y": 13,
+      "depth": 32,
+      "cargo": "west",
+      "rank": 2,
+      "crop": {
+        "left": -23,
+        "top": -20,
+        "width": 47,
+        "height": 25
+      },
+      "sourceAnchor": [
+        23,
+        20
+      ],
+      "foot": "west",
+      "front": false
+    },
+    {
+      "id": "east-2",
+      "x": 114,
+      "y": 20,
+      "depth": 32,
+      "cargo": "east",
+      "rank": 2,
+      "crop": {
+        "left": -14,
+        "top": -20,
+        "width": 28,
+        "height": 24
+      },
+      "sourceAnchor": [
+        14,
+        20
+      ],
+      "foot": "east",
+      "front": false
+    },
+    {
+      "id": "south-2",
+      "x": 0,
+      "y": 179,
+      "depth": 62,
+      "cargo": "south",
+      "rank": 2,
+      "crop": {
+        "left": -13,
+        "top": -21,
+        "width": 26,
+        "height": 25
+      },
+      "sourceAnchor": [
+        13,
+        21
+      ],
+      "foot": "south",
+      "front": false
+    },
+    {
+      "id": "north-3",
+      "x": -36,
+      "y": -147,
+      "depth": 13,
+      "cargo": "north",
+      "rank": 3,
+      "crop": {
+        "left": -12,
+        "top": -23,
+        "width": 24,
+        "height": 22
+      },
+      "sourceAnchor": [
+        12,
+        23
+      ],
+      "foot": "north",
+      "front": false
+    },
+    {
+      "id": "west-3",
+      "x": -141.5,
+      "y": 13,
+      "depth": 33,
+      "cargo": "west",
+      "rank": 3,
+      "crop": {
+        "left": -23,
+        "top": -39,
+        "width": 47,
+        "height": 25
+      },
+      "sourceAnchor": [
+        23,
+        39
+      ],
+      "foot": "west",
+      "front": false
+    },
+    {
+      "id": "east-3",
+      "x": 149.33333333333334,
+      "y": 20,
+      "depth": 33,
+      "cargo": "east",
+      "rank": 3,
+      "crop": {
+        "left": -14,
+        "top": -20,
+        "width": 28,
+        "height": 24
+      },
+      "sourceAnchor": [
+        14,
+        20
+      ],
+      "foot": "east",
+      "front": false
+    },
+    {
+      "id": "south-3",
+      "x": 54,
+      "y": 179,
+      "depth": 63,
+      "cargo": "south",
+      "rank": 3,
+      "crop": {
+        "left": -13,
+        "top": -21,
+        "width": 26,
+        "height": 25
+      },
+      "sourceAnchor": [
+        13,
+        21
+      ],
+      "foot": "south",
+      "front": false
+    },
+    {
+      "id": "north-4",
+      "x": 36,
+      "y": -147,
+      "depth": 14,
+      "cargo": "north",
+      "rank": 4,
+      "crop": {
+        "left": -12,
+        "top": -23,
+        "width": 24,
+        "height": 22
+      },
+      "sourceAnchor": [
+        12,
+        23
+      ],
+      "foot": "north",
+      "front": false
+    },
+    {
+      "id": "west-4",
+      "x": -86.5,
+      "y": 13,
+      "depth": 34,
+      "cargo": "west",
+      "rank": 4,
+      "crop": {
+        "left": -23,
+        "top": -39,
+        "width": 47,
+        "height": 25
+      },
+      "sourceAnchor": [
+        23,
+        39
+      ],
+      "foot": "west",
+      "front": false
+    },
+    {
+      "id": "east-4",
+      "x": 78.66666666666666,
+      "y": 6,
+      "depth": 34,
+      "cargo": "east",
+      "rank": 4,
+      "crop": {
+        "left": -14,
+        "top": -20,
+        "width": 28,
+        "height": 24
+      },
+      "sourceAnchor": [
+        14,
+        20
+      ],
+      "foot": "east",
+      "front": false
+    },
+    {
+      "id": "south-4",
+      "x": -54,
+      "y": 169,
+      "depth": 64,
+      "cargo": "south",
+      "rank": 4,
+      "crop": {
+        "left": -13,
+        "top": -21,
+        "width": 26,
+        "height": 25
+      },
+      "sourceAnchor": [
+        13,
+        21
+      ],
+      "foot": "south",
+      "front": false
+    },
+    {
+      "id": "north-5",
+      "x": -36,
+      "y": -157,
+      "depth": 15,
+      "cargo": "north",
+      "rank": 5,
+      "crop": {
+        "left": -12,
+        "top": -23,
+        "width": 24,
+        "height": 22
+      },
+      "sourceAnchor": [
+        12,
+        23
+      ],
+      "foot": "north",
+      "front": false
+    },
+    {
+      "id": "west-5",
+      "x": -141.5,
+      "y": 13,
+      "depth": 35,
+      "cargo": "west",
+      "rank": 5,
+      "crop": {
+        "left": -23,
+        "top": -58,
+        "width": 47,
+        "height": 25
+      },
+      "sourceAnchor": [
+        23,
+        58
+      ],
+      "foot": "west",
+      "front": false
+    },
+    {
+      "id": "east-5",
+      "x": 114,
+      "y": 6,
+      "depth": 35,
+      "cargo": "east",
+      "rank": 5,
+      "crop": {
+        "left": -14,
+        "top": -20,
+        "width": 28,
+        "height": 24
+      },
+      "sourceAnchor": [
+        14,
+        20
+      ],
+      "foot": "east",
+      "front": false
+    },
+    {
+      "id": "south-5",
+      "x": 0,
+      "y": 169,
+      "depth": 65,
+      "cargo": "south",
+      "rank": 5,
+      "crop": {
+        "left": -13,
+        "top": -21,
+        "width": 26,
+        "height": 25
+      },
+      "sourceAnchor": [
+        13,
+        21
+      ],
+      "foot": "south",
+      "front": false
+    }
+  ],
+  "common": {
+    "parts": [
+      {
+        "left": -235,
+        "top": -184,
+        "width": 418,
+        "height": 386,
+        "id": "ground",
+        "depth": 0,
+        "shade": true,
+        "rect": [
+          3,
+          3,
+          836,
+          772
+        ]
+      },
+      {
+        "left": -240,
+        "top": -281,
+        "width": 469,
+        "height": 341,
+        "depth": 0,
+        "id": "rear-fence-shade",
+        "shade": true,
+        "fence": true,
+        "rect": [
+          933,
+          781,
+          938,
+          682
+        ]
+      },
+      {
+        "left": -236,
+        "top": -54,
+        "width": 467,
+        "height": 340,
+        "depth": 0,
+        "id": "forecourt-shade",
+        "shade": true,
+        "fence": true,
+        "rect": [
+          3,
+          1485,
+          934,
+          680
+        ]
+      },
+      {
+        "id": "rear-fence",
+        "x": 0,
+        "y": 0,
+        "depth": 1,
+        "fence": true,
+        "left": -232,
+        "top": -295,
+        "width": 462,
+        "height": 350,
+        "rect": [
+          845,
+          3,
+          924,
+          700
+        ]
+      },
+      {
+        "id": "north-1",
+        "x": -36,
+        "y": -137,
+        "depth": 11,
+        "cargo": "north",
+        "rank": 1,
+        "left": -55,
+        "top": -171,
+        "width": 31,
+        "height": 43,
+        "rect": [
+          3,
+          2435,
+          62,
+          86
+        ]
+      },
+      {
+        "id": "north-2",
+        "x": 36,
+        "y": -137,
+        "depth": 12,
+        "cargo": "north",
+        "rank": 2,
+        "left": 17,
+        "top": -171,
+        "width": 31,
+        "height": 43,
+        "rect": [
+          71,
+          2435,
+          62,
+          86
+        ]
+      },
+      {
+        "id": "north-3",
+        "x": -36,
+        "y": -147,
+        "depth": 13,
+        "cargo": "north",
+        "rank": 3,
+        "left": -55,
+        "top": -170,
+        "width": 31,
+        "height": 32,
+        "rect": [
+          687,
+          2435,
+          62,
+          64
+        ]
+      },
+      {
+        "id": "north-4",
+        "x": 36,
+        "y": -147,
+        "depth": 14,
+        "cargo": "north",
+        "rank": 4,
+        "left": 17,
+        "top": -170,
+        "width": 31,
+        "height": 32,
+        "rect": [
+          755,
+          2435,
+          62,
+          64
+        ]
+      },
+      {
+        "id": "north-5",
+        "x": -36,
+        "y": -157,
+        "depth": 15,
+        "cargo": "north",
+        "rank": 5,
+        "left": -55,
+        "top": -180,
+        "width": 31,
+        "height": 32,
+        "rect": [
+          823,
+          2435,
+          62,
+          64
+        ]
+      },
+      {
+        "id": "north-front",
+        "x": 0,
+        "y": -157,
+        "depth": 19,
+        "left": -73,
+        "top": -309,
+        "width": 146,
+        "height": 180,
+        "rect": [
+          943,
+          1485,
+          292,
+          360
+        ]
+      },
+      {
+        "left": -73,
+        "top": -309,
+        "width": 146,
+        "height": 180,
+        "id": "north-front-snow",
+        "depth": 19.25,
+        "snow": true,
+        "rect": [
+          1241,
+          1485,
+          292,
+          360
+        ]
+      },
+      {
+        "left": -21,
+        "top": -177.575,
+        "width": 42,
+        "height": 151,
+        "id": "passage-n-snow",
+        "depth": 22.25,
+        "snow": true,
+        "rect": [
+          1891,
+          1485,
+          84,
+          302
+        ]
+      },
+      {
+        "left": 52,
+        "top": -62,
+        "width": 131,
+        "height": 92,
+        "id": "east-snow",
+        "depth": 30.25,
+        "snow": true,
+        "rect": [
+          563,
+          2171,
+          262,
+          184
+        ]
+      },
+      {
+        "id": "west-1",
+        "x": -141.5,
+        "y": 13,
+        "depth": 31,
+        "cargo": "west",
+        "rank": 1,
+        "left": -171,
+        "top": -7,
+        "width": 54,
+        "height": 32,
+        "rect": [
+          459,
+          2435,
+          108,
+          64
+        ]
+      },
+      {
+        "id": "east-1",
+        "x": 78.66666666666666,
+        "y": 20,
+        "depth": 31,
+        "cargo": "east",
+        "rank": 1,
+        "left": 58,
+        "top": 0,
+        "width": 35,
+        "height": 30,
+        "rect": [
+          891,
+          2435,
+          70,
+          60
+        ]
+      },
+      {
+        "id": "west-2",
+        "x": -86.5,
+        "y": 13,
+        "depth": 32,
+        "cargo": "west",
+        "rank": 2,
+        "left": -116,
+        "top": -7,
+        "width": 54,
+        "height": 32,
+        "rect": [
+          573,
+          2435,
+          108,
+          64
+        ]
+      },
+      {
+        "id": "east-2",
+        "x": 114,
+        "y": 20,
+        "depth": 32,
+        "cargo": "east",
+        "rank": 2,
+        "left": 94,
+        "top": 0,
+        "width": 35,
+        "height": 30,
+        "rect": [
+          967,
+          2435,
+          70,
+          60
+        ]
+      },
+      {
+        "left": -68.9,
+        "top": -46,
+        "width": 32,
+        "height": 65,
+        "id": "passage-w-snow",
+        "depth": 32.25,
+        "snow": true,
+        "rect": [
+          1669,
+          2171,
+          64,
+          130
+        ]
+      },
+      {
+        "left": 36.9,
+        "top": -46,
+        "width": 32,
+        "height": 65,
+        "id": "passage-e-snow",
+        "depth": 32.25,
+        "snow": true,
+        "rect": [
+          1739,
+          2171,
+          64,
+          130
+        ]
+      },
+      {
+        "id": "west-3",
+        "x": -141.5,
+        "y": 13,
+        "depth": 33,
+        "cargo": "west",
+        "rank": 3,
+        "left": -171,
+        "top": -26,
+        "width": 54,
+        "height": 50,
+        "rect": [
+          1809,
+          2171,
+          108,
+          100
+        ]
+      },
+      {
+        "id": "east-3",
+        "x": 149.33333333333334,
+        "y": 20,
+        "depth": 33,
+        "cargo": "east",
+        "rank": 3,
+        "left": 129,
+        "top": 0,
+        "width": 35,
+        "height": 30,
+        "rect": [
+          1043,
+          2435,
+          70,
+          60
+        ]
+      },
+      {
+        "id": "west-4",
+        "x": -86.5,
+        "y": 13,
+        "depth": 34,
+        "cargo": "west",
+        "rank": 4,
+        "left": -116,
+        "top": -26,
+        "width": 54,
+        "height": 50,
+        "rect": [
+          1923,
+          2171,
+          108,
+          100
+        ]
+      },
+      {
+        "id": "east-4",
+        "x": 78.66666666666666,
+        "y": 6,
+        "depth": 34,
+        "cargo": "east",
+        "rank": 4,
+        "left": 58,
+        "top": -14,
+        "width": 35,
+        "height": 30,
+        "rect": [
+          1119,
+          2435,
+          70,
+          60
+        ]
+      },
+      {
+        "id": "west-5",
+        "x": -141.5,
+        "y": 13,
+        "depth": 35,
+        "cargo": "west",
+        "rank": 5,
+        "left": -171,
+        "top": -45,
+        "width": 54,
+        "height": 69,
+        "rect": [
+          1555,
+          2171,
+          108,
+          138
+        ]
+      },
+      {
+        "id": "east-5",
+        "x": 114,
+        "y": 6,
+        "depth": 35,
+        "cargo": "east",
+        "rank": 5,
+        "left": 94,
+        "top": -14,
+        "width": 35,
+        "height": 30,
+        "rect": [
+          1195,
+          2435,
+          70,
+          60
+        ]
+      },
+      {
+        "id": "west-front",
+        "x": -114,
+        "y": 0,
+        "depth": 39,
+        "left": -189,
+        "top": -104,
+        "width": 137,
+        "height": 129,
+        "rect": [
+          3,
+          2171,
+          274,
+          258
+        ]
+      },
+      {
+        "id": "east-front",
+        "x": 114,
+        "y": 0,
+        "depth": 39,
+        "left": 57,
+        "top": 15,
+        "width": 114,
+        "height": 15,
+        "rect": [
+          1359,
+          2435,
+          228,
+          30
+        ]
+      },
+      {
+        "left": -189,
+        "top": -104,
+        "width": 137,
+        "height": 129,
+        "id": "west-front-snow",
+        "depth": 39.25,
+        "snow": true,
+        "rect": [
+          283,
+          2171,
+          274,
+          258
+        ]
+      },
+      {
+        "left": -21,
+        "top": -12.424999999999997,
+        "width": 42,
+        "height": 167,
+        "id": "passage-s-snow",
+        "depth": 47.25,
+        "snow": true,
+        "rect": [
+          1801,
+          1485,
+          84,
+          334
+        ]
+      },
+      {
+        "left": -64,
+        "top": -134,
+        "width": 128,
+        "height": 177,
+        "id": "hall-snow",
+        "depth": 50.25,
+        "snow": true,
+        "rect": [
+          1539,
+          1485,
+          256,
+          354
+        ]
+      },
+      {
+        "id": "flag",
+        "x": 0,
+        "y": -125,
+        "depth": 53,
+        "cloth": true,
+        "left": -38,
+        "top": -129,
+        "width": 41,
+        "height": 24,
+        "rect": [
+          1271,
+          2435,
+          82,
+          48
+        ]
+      },
+      {
+        "id": "south-1",
+        "x": -54,
+        "y": 179,
+        "depth": 61,
+        "cargo": "south",
+        "rank": 1,
+        "left": -70,
+        "top": 158,
+        "width": 29,
+        "height": 33,
+        "rect": [
+          139,
+          2435,
+          58,
+          66
+        ]
+      },
+      {
+        "id": "south-2",
+        "x": 0,
+        "y": 179,
+        "depth": 62,
+        "cargo": "south",
+        "rank": 2,
+        "left": -16,
+        "top": 158,
+        "width": 29,
+        "height": 33,
+        "rect": [
+          203,
+          2435,
+          58,
+          66
+        ]
+      },
+      {
+        "id": "south-3",
+        "x": 54,
+        "y": 179,
+        "depth": 63,
+        "cargo": "south",
+        "rank": 3,
+        "left": 38,
+        "top": 158,
+        "width": 29,
+        "height": 33,
+        "rect": [
+          267,
+          2435,
+          58,
+          66
+        ]
+      },
+      {
+        "id": "south-4",
+        "x": -54,
+        "y": 169,
+        "depth": 64,
+        "cargo": "south",
+        "rank": 4,
+        "left": -70,
+        "top": 148,
+        "width": 29,
+        "height": 33,
+        "rect": [
+          331,
+          2435,
+          58,
+          66
+        ]
+      },
+      {
+        "id": "south-5",
+        "x": 0,
+        "y": 169,
+        "depth": 65,
+        "cargo": "south",
+        "rank": 5,
+        "left": -16,
+        "top": 148,
+        "width": 29,
+        "height": 33,
+        "rect": [
+          395,
+          2435,
+          58,
+          66
+        ]
+      },
+      {
+        "id": "south-front",
+        "x": 0,
+        "y": 166,
+        "depth": 69,
+        "left": -89,
+        "top": 105,
+        "width": 178,
+        "height": 84,
+        "rect": [
+          831,
+          2171,
+          356,
+          168
+        ]
+      },
+      {
+        "left": -89,
+        "top": 105,
+        "width": 178,
+        "height": 84,
+        "id": "south-front-snow",
+        "depth": 69.25,
+        "snow": true,
+        "rect": [
+          1193,
+          2171,
+          356,
+          168
+        ]
+      },
+      {
+        "id": "forecourt",
+        "x": 0,
+        "y": 0,
+        "depth": 90,
+        "fence": true,
+        "left": -230,
+        "top": -68,
+        "width": 462,
+        "height": 349,
+        "rect": [
+          3,
+          781,
+          924,
+          698
+        ]
+      }
+    ],
+    "width": 2034,
+    "height": 2524,
+    "pixels": 5133816,
+    "bytes": 814652,
+    "hash": "97cacc43879a16f3"
+  },
+  "A": {
+    "parts": [
+      {
+        "left": -173,
+        "top": -238,
+        "width": 356,
+        "height": 425,
+        "id": "shell",
+        "depth": 5,
+        "rect": [
+          3,
+          3,
+          712,
+          850
+        ]
+      }
+    ],
+    "width": 718,
+    "height": 856,
+    "pixels": 614608,
+    "bytes": 344854,
+    "hash": "7ed10e007f1b764d"
+  },
+  "B": {
+    "parts": [
+      {
+        "id": "north",
+        "x": 0,
+        "y": -157,
+        "depth": 10,
+        "left": -68,
+        "top": -238,
+        "width": 136,
+        "height": 133,
+        "rect": [
+          445,
+          3,
+          272,
+          266
+        ]
+      },
+      {
+        "id": "passage-n",
+        "x": 0,
+        "y": -82.575,
+        "depth": 22,
+        "left": -21,
+        "top": -177.575,
+        "width": 42,
+        "height": 151,
+        "rect": [
+          355,
+          3,
+          84,
+          302
+        ]
+      },
+      {
+        "id": "west",
+        "x": -114,
+        "y": 0,
+        "depth": 30,
+        "left": -173,
+        "top": -98,
+        "width": 118,
+        "height": 121,
+        "rect": [
+          723,
+          3,
+          236,
+          242
+        ]
+      },
+      {
+        "id": "east",
+        "x": 114,
+        "y": 0,
+        "depth": 30,
+        "left": 52,
+        "top": -62,
+        "width": 131,
+        "height": 92,
+        "rect": [
+          965,
+          3,
+          262,
+          184
+        ]
+      },
+      {
+        "id": "passage-w",
+        "x": -52.9,
+        "y": 0,
+        "depth": 32,
+        "left": -68.9,
+        "top": -46,
+        "width": 32,
+        "height": 65,
+        "rect": [
+          1575,
+          3,
+          64,
+          130
+        ]
+      },
+      {
+        "id": "passage-e",
+        "x": 52.9,
+        "y": 0,
+        "depth": 32,
+        "left": 36.9,
+        "top": -46,
+        "width": 32,
+        "height": 65,
+        "rect": [
+          1645,
+          3,
+          64,
+          130
+        ]
+      },
+      {
+        "id": "passage-s",
+        "x": 0,
+        "y": 90.575,
+        "depth": 47,
+        "left": -21,
+        "top": -12.424999999999997,
+        "width": 42,
+        "height": 167,
+        "rect": [
+          265,
+          3,
+          84,
+          334
+        ]
+      },
+      {
+        "id": "hall",
+        "x": 0,
+        "y": 0,
+        "depth": 50,
+        "left": -64,
+        "top": -134,
+        "width": 128,
+        "height": 177,
+        "rect": [
+          3,
+          3,
+          256,
+          354
+        ]
+      },
+      {
+        "id": "south",
+        "x": 0,
+        "y": 166,
+        "depth": 60,
+        "left": -84,
+        "top": 114,
+        "width": 168,
+        "height": 73,
+        "rect": [
+          1233,
+          3,
+          336,
+          146
+        ]
+      }
+    ],
+    "width": 1712,
+    "height": 360,
+    "pixels": 616320,
+    "bytes": 396074,
+    "hash": "f1929cf2e54f0ebb"
+  }
+}
