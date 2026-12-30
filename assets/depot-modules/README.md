@@ -2,6 +2,20 @@
 
 Diese Probe gehört zum Asset-Studio des Spielrepos. Keine Registrierung im Standardatlas. Die zehn Konzeptbögen in browsergame unter docs/graphics/u3b/allianzdepot sind Stil- und Bauvorlage. Die Modelle a bis c bleiben als technische Vergleichsreihe erhalten.
 
+## Speichergasse V · 5g
+
+Im Asset-Studio **Speichergasse V** wählen. Nur für die Sichtprobe der leeren Anlage E mit offenem Hof. Vier Lager und die überbaute Durchfahrt entstehen gemeinsam in Blender 4.3.2 aus `speichergasse/model.py`. Das Modell speichert die Illustration als `speichergasse.png` und die projizierten Maße der Baukörper als `construction.json`. Alle Flügel teilen Kamera, Licht und Materialpalette. Türhöhe 19,5 WE und Geschosshöhe 28 WE beziehen sich auf die Projektion.
+
+Neubau aus dem Spielrepo mit einem benachbarten Checkout von `asset_labor` und der vorhandenen Textur `hof-c/paving.png`:
+
+```sh
+src="$PWD/../asset_labor/assets/depot-modules/speichergasse"
+blender -t 4 -b -noaudio -P "$src/model.py" -- "$src" 3 48
+node tools/asset-studio/scripts/depot-street.mjs ../asset_labor/assets
+```
+
+Zum Ansehen genügen die fertigen Dateien in `5g`. `artwork.webp` enthält die gemeinsame leere Architektur mit Eigenverschattung. `common.webp` enthält den Hofboden und den getrennt schaltbaren Bodenschatten. `layout.json` registriert beide Ebenen und ihre Maße. Waren, Vordergrundmasken und Winterauflagen sind offen. Keine weiteren Stufen oder Änderungen am Spielatlas.
+
 ## Hof C · leere Bildstufe V
 
 Die technische Probe öffnet sich im Studio über **Hof C · Vergleich**. Unter **Grundriss** wechselt die Darstellung zwischen dem nachträglich geteilten Gesamtbild (5e) und den auf denselben Grundriss gesetzten Einzelteilen (5f). **5d** bleibt als früherer Platzhalter verfügbar. Die Einträge sind Laborbilder. Das Spielmanifest erhält keine neuen Sprites.
