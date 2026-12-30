@@ -85,6 +85,7 @@ Voraussetzung: `browsergame` und `asset_labor` liegen nebeneinander im selben Ob
 ```
 
 - **WebGL2 Asset-Studio starten:** Doppelklick auf `START_WINDOWS.bat` (oder `browsergame\tools\asset-studio\START_STUDIO_WINDOWS.bat` bzw. `npm run studio` in `browsergame/`).
+  Der Windows-Starter sucht den Geschwisterordner `browsergame`. Bei einem anderen Speicherort die Umgebungsvariable `VEDRAS_BROWSERGAME_DIR` auf dessen absoluten Pfad setzen. Der Starter meldet getrennt, ob der Ordner oder die Startdatei fehlt. Das Roharchiv stammt aus dem aufgerufenen Labor, sofern `VEDRAS_RAW_ASSETS_DIR` nicht bereits gesetzt ist.
 - **Neue ChatGPT-PNGs importieren:** Bilder in `assets\_inbox\...` ablegen → Doppelklick auf `IMPORT_CHATGPT_INBOX.bat` (baut die WebP-Atlanten direkt nach `browsergame\public\game-assets\`).
 
 ### Hafen I–V · Arbeitsprobe zu [browsergame #399](https://github.com/markusjungblut/browsergame/pull/399)

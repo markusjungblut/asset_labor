@@ -1,21 +1,29 @@
 @echo off
-setlocal enableextensions
+setlocal EnableExtensions DisableDelayedExpansion
 chcp 65001 >nul
 
-set "TARGET=%~dp0..\browsergame\tools\asset-studio\START_STUDIO_WINDOWS.bat"
-if not exist "%TARGET%" (
-  echo =============================================================
-  echo  VEDRAS REICHE - ASSET-STUDIO UMGEZOGEN (OPTION 1)
-  echo =============================================================
-  echo  Das WebGL2 Asset-Studio lebt jetzt zentral im Haupt-Repo:
-  echo    ..\browsergame\tools\asset-studio\START_STUDIO_WINDOWS.bat
-  echo.
-  echo  FEHLER: "%TARGET%" wurde nicht gefunden.
-  echo  Bitte browsergame und asset_labor nebeneinander im selben
-  echo  Oberordner klonen und danach erneut starten.
-  pause
-  exit /b 2
-)
+set "GAME=%~dp0..\browsergame"
+if defined VEDRAS_BROWSERGAME_DIR set "GAME=%VEDRAS_BROWSERGAME_DIR%"
+for %%I in ("%GAME%") do set "GAME=%%~fI"
+set "TARGET=%GAME%\tools\asset-studio\START_STUDIO_WINDOWS.bat"
 
+if exist "%TARGET%" goto startStudio
+if exist "%GAME%\" goto missingFile
+echo FEHLER: Der Spielordner "%GAME%" wurde nicht gefunden.
+echo Pruefe den Ordnernamen und den Speicherort beider Repositories.
+echo Bei einem anderen Pfad VEDRAS_BROWSERGAME_DIR auf den Spielordner setzen.
+goto failed
+
+:missingFile
+echo FEHLER: Der Spielordner existiert, aber der Starter fehlt:
+echo "%TARGET%"
+echo Pruefe den Branch und die Vollstaendigkeit des browsergame-Checkouts.
+
+:failed
+pause
+exit /b 2
+
+:startStudio
+if not defined VEDRAS_RAW_ASSETS_DIR set "VEDRAS_RAW_ASSETS_DIR=%~dp0assets"
 call "%TARGET%" %*
 exit /b %ERRORLEVEL%
