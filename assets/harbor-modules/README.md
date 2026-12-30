@@ -29,3 +29,9 @@ Bei einem Motivwechsel zuerst die Flächen und Höhen in `tools/asset-studio/scr
 Alle fünf `Hafen_N.snow.png` liegen neben dem passenden Original. Im Studio unter **Gebäude → Schnee bearbeiten** lässt sich jede Stufe separat prüfen und ändern. Der normale Modulbau und der WebP-Export lassen diese PNGs unangetastet.
 
 Die Speicher IV und V sind einschließlich Bildrand 86 und 106 WE breit. Die Schneeformen sind auf diese Positionen abgestimmt. Bei geänderten Motiven die Dächer, offenen Ladeluken und Bodenflächen neu prüfen. Für eine Vergleichsfassung im Spielrepo `node tools/asset-studio/scripts/harbor-snow.mjs ../asset_labor/assets <Probeordner>` ausführen. Der Ordner muss existieren. Ohne Zielordner werden alle fünf Schneeauflagen neu geschrieben, auch manuelle Bearbeitungen.
+
+## Gemeinsame Sonne
+
+Die aktualisierten Compiler in browsergame verwenden auf dem Deck dieselbe Richtung wie beim Gebäudeschatten. Stufen I bis III liefern eigene Deckmasken, Stufen IV und V bereits zusammengesetzte PNGs. Die Schatten auf dem Wasser entstehen weiterhin separat.
+
+`receivers.json` enthält die SHA-256-Werte der fünf Originale und drei Deckmasken. Das Labor baut beim Export einer abweichenden Sonne nur passende Originale in einem temporären Verzeichnis neu. Geänderte Zeichnungen bleiben erhalten. Bei einer neuen Fassung nach der Sichtprüfung die Prüfsummen der freigegebenen Motive aktualisieren. Die Schneeauflagen und die Position der Anbauteile bleiben unverändert.
