@@ -2,9 +2,27 @@
 
 Diese Probe gehört zum Asset-Studio des Spielrepos. Keine Registrierung im Standardatlas. Die zehn Konzeptbögen in browsergame unter docs/graphics/u3b/allianzdepot sind Stil- und Bauvorlage. Die Modelle a bis c bleiben als technische Vergleichsreihe erhalten.
 
-## Offene Stufe V · 5d
+## Hof C · leere Bildstufe V
 
-Im Asset-Labor **Depot V · offen** wählen. Nur diese neue Fassung verzichtet auf die äußere Einfassung und nutzt die zusätzliche Breite der Flügel. Die fünf freigestellten KI-Illustrationen in `5d` wurden einzeln für Vedras erzeugt. `hall.png` zeigt die Waage, `north.png` den Speicher, `west.png` das Holzlager, `east.png` den Steinflügel und `south.png` das Eisenmagazin. `passages.png` liefert die zwei Grundmotive für vier gedeckte Verbindungen. `cargo.png` enthält neun Warenmotive für 20 schaltbare Gruppen. Die Flagge stammt aus dem vorhandenen Gebäudeatlas.
+Die technische Probe öffnet sich im Studio über **Hof C · Vergleich**. Unter **Grundriss** wechselt die Darstellung zwischen dem nachträglich geteilten Gesamtbild (5e) und den auf denselben Grundriss gesetzten Einzelteilen (5f). **5d** bleibt als früherer Platzhalter verfügbar. Die Einträge sind Laborbilder. Das Spielmanifest erhält keine neuen Sprites.
+
+Die Quellen unter `hof-c` sind für Vedras erstellte KI-Illustrationen. Die Vorlagen stammen aus dem räumlichen Modell des Spielrepos und der dortigen Studie Hof C. Das Gesamtmotiv `gesamt.png` gibt die Materialfamilie für `sides.png`, `ends.png` und `core.png` vor. Die Tafeln zeigen getrennte Baukörper und die vier eigenen Gangmotive. Die Illustrationen enthalten weder Waren noch Flaggen. `paving.png` liefert die Pflastertextur unter der Verteilung von Laufwegen, Fahrspuren und Ladehöfen.
+
+- `rig.mjs` verzeichnet Bildausschnitte, Position in projizierten Welteinheiten, Faktor WE je Texel und Sortiertiefe. Alle Maskenpunkte und Warenfüße beziehen sich auf das gesamte Quellbild. Werte für Türen und Geschosse sind von Hand abgelesene Bildspalten mit Ober- und Unterkante.
+- Unter `5e` und `5f` beschreibt jeweils `layout.json` die beiden verlustfreien Seiten. `artwork.webp` enthält Architektur und herausgelöste Vordergründe, `common.webp` Hofboden, Schlagschatten, Dachschnee und die 20 einzeln anwählbaren Warenplätze aus den neun Motiven von `5d/cargo.png`. Die Flagge bezieht das Studio aus dem bestehenden Gebäudeatlas.
+- Nach einer Änderung des Grundrisses alle Zieltüren, Buchten, Gänge und Dachmasken neu abgleichen. Nur der Baukörper in der räumlichen Vorlage ist geometrisch konstruiert. Die Illustrationen sind von Hand auf die Anker abgestimmt.
+
+Im Spielrepo nach `npm ci` die Konstruktion und den Export ausführen. Die fertigen Seiten sind hier enthalten. Ein Neubau ist für die Ansicht nicht erforderlich.
+
+```sh
+node tools/asset-studio/scripts/depot-frame.mjs
+node tools/asset-studio/scripts/depot-court.mjs ../asset_labor/assets
+node tools/asset-studio/tests/depot-registration.mjs ../asset_labor/assets
+```
+
+## Platzhalter · 5d
+
+Im Asset-Labor **Depot V · 5d** wählen. Diese frühere Fassung verzichtet auf die äußere Einfassung und nutzt die zusätzliche Breite der Flügel. Die fünf freigestellten KI-Illustrationen in `5d` wurden einzeln für Vedras erzeugt. `hall.png` zeigt die Waage, `north.png` den Speicher, `west.png` das Holzlager, `east.png` den Steinflügel und `south.png` das Eisenmagazin. `passages.png` liefert die zwei Grundmotive für vier gedeckte Verbindungen. `cargo.png` enthält neun Warenmotive für 20 schaltbare Gruppen. Die Flagge stammt aus dem vorhandenen Gebäudeatlas.
 
 Die Datei `anchors.json` legt Position, Maßstab und Tiefensortierung in `at` fest. Die ersten beiden Werte sind die linke obere Ecke in Welteinheiten relativ zur Hofmitte. Der dritte Wert ist die Zahl der Welteinheiten je Quellpixel. Die Listen für Bodenkante, Dachflächen, Warenplätze und Fahnenfuß verwenden lokale Bildpixel. Beim Tausch eines Flügels dessen Anker mitprüfen. Die axialen Gänge verwenden für Dach und Fuß die verlängerte Bildhöhe.
 
