@@ -2,6 +2,16 @@
 
 Dieses Repository ist seit der **P4b-/Option-1-Konsolidierung** das schlanke, reine **Roh-PNG- & Katalog-Archiv** von *Vedras Reiche*.
 
+## Eigenschatten im Asset-Labor
+
+56 Gebäudestufen und acht Zentrumsbilder haben ein eigenes Lichtprofil. Die fünf Stufen der regulären Allianzhalle sind enthalten. Das separate Allianzdepot bleibt außen vor. Keine PNG-Datei muss dafür neu gemalt werden.
+
+1. Beide Repositories aktualisieren und das Asset-Labor starten. Unter **Gebäude · A/B** ein Motiv und seine Bildstufe auswählen.
+2. **Eigenschatten bearbeiten** öffnen. Links bleibt das Rohbild sichtbar. Rechts lassen sich die Schattenseiten einzelner Fassaden, Überstände und geschützte Flächen ändern. **In B ansehen** prüft den Entwurf auf der Karte.
+3. **Profil speichern** schreibt den Abschnitt `selfLight` der zugehörigen `.building.json` in diesen Arbeitsordner. **WebP-Atlanten bauen** und neu laden, um die Änderungen überall zu sehen. Für ein gemeinsames Update die geänderte Profildatei einchecken.
+
+Bei Bildtausch oder neuem Zuschnitt die Flächen am neuen Motiv prüfen. Der Export vergleicht Bildhash und Ausschnitt und lässt ein veraltetes Profil aus. **Ohne Korrektur** und anschließend **Profil speichern** entfernt nur den Abschnitt für das Licht. [Bearbeitung und Beispiele im browsergame-Repository](https://github.com/markusjungblut/browsergame/blob/main/docs/graphics/schatten/EIGENSCHATTEN.md)
+
 ## Schnee auf 51 Gebäudebildern und acht Ortsbildern
 
 Für jede Grafik liegt daneben eine transparente `_Schnee.png` im Originalformat. Eine Winterfassung des jeweiligen Motivs diente als Vorlage. Nur die extrahierte Auflage kommt auf die Karte. Das Hauptbild bestimmt weiterhin Größe, Anker und Schatten. Zentrum und Hauptstadt teilen sich pro Ranggruppe eine Grafik.
