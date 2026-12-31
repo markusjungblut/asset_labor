@@ -1,0 +1,142 @@
+{
+  "width": 1989,
+  "height": 1482,
+  "hash": "e56ca1af35727a2f",
+  "parts": [
+    {
+      "id": "raster-1",
+      "left": -392,
+      "top": -511,
+      "width": 784,
+      "height": 1022,
+      "depth": -440,
+      "lotGrid": true,
+      "rect": [
+        4,
+        4,
+        494,
+        644
+      ]
+    },
+    {
+      "id": "platz-1",
+      "left": -392,
+      "top": -511,
+      "width": 784,
+      "height": 1022,
+      "depth": -450,
+      "ground": true,
+      "rect": [
+        506,
+        4,
+        494,
+        644
+      ]
+    },
+    {
+      "id": "wege-1",
+      "left": -392,
+      "top": -511,
+      "width": 784,
+      "height": 1022,
+      "depth": -450,
+      "ground": true,
+      "rect": [
+        1008,
+        4,
+        494,
+        644
+      ]
+    },
+    {
+      "id": "raster-0",
+      "left": -520,
+      "top": -323,
+      "width": 1040,
+      "height": 646,
+      "depth": -440,
+      "lotGrid": true,
+      "rect": [
+        4,
+        656,
+        655,
+        407
+      ]
+    },
+    {
+      "id": "platz-0",
+      "left": -520,
+      "top": -323,
+      "width": 1040,
+      "height": 646,
+      "depth": -450,
+      "ground": true,
+      "rect": [
+        667,
+        656,
+        655,
+        407
+      ]
+    },
+    {
+      "id": "wege-0",
+      "left": -520,
+      "top": -323,
+      "width": 1040,
+      "height": 646,
+      "depth": -450,
+      "ground": true,
+      "rect": [
+        1330,
+        656,
+        655,
+        407
+      ]
+    },
+    {
+      "id": "raster-2",
+      "left": -520,
+      "top": -323,
+      "width": 1040,
+      "height": 646,
+      "depth": -440,
+      "lotGrid": true,
+      "rect": [
+        4,
+        1071,
+        655,
+        407
+      ]
+    },
+    {
+      "id": "platz-2",
+      "left": -520,
+      "top": -323,
+      "width": 1040,
+      "height": 646,
+      "depth": -450,
+      "ground": true,
+      "rect": [
+        667,
+        1071,
+        655,
+        407
+      ]
+    },
+    {
+      "id": "wege-2",
+      "left": -520,
+      "top": -323,
+      "width": 1040,
+      "height": 646,
+      "depth": -450,
+      "ground": true,
+      "rect": [
+        1330,
+        1071,
+        655,
+        407
+      ]
+    }
+  ]
+}
