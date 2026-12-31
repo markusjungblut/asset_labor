@@ -310,8 +310,12 @@ export const scene = [
   at("schriften", 4, 5, [-139, -136], [-188, -117], [-179, -129], { banner: true }),
   at("schriften", 4, 5, [143, -136], [170, -138], [178, -129]),
   at("schreibstube", 5, 5, [1, -260], [-362, -173], [355, -175]),
-  at("wandelgang-w", 5, 5, [-65, -209], [-319, -96], [57, -242]),
-  at("wandelgang-o", 5, 5, [67, -204], [-67, -241], [318, -100]),
+  // One continuous cloister between the two towers. When the scriptorium
+  // occupies a side plot, a third arcade leads into the neighbouring tower.
+  at("wandelgang-w", 5, 5, [-65, -209], [-72, -191], [-61, -190]),
+  at("wandelgang-o", 5, 5, [67, -204], [52, -186], [63, -185]),
+  at("wandelgang-o", 5, 5, null, [-302, -135], null),
+  at("wandelgang-w", 5, 5, null, null, [292, -153]),
   at("stele", 4, 5, [-192, 119], [-186, 106], [-191, 116]),
   at("stele", 4, 5, [191, 119], [185, 117], [187, 96]),
   at("eulentor", 5, 5, [0, 345], [350, 181], [-350, 180]),
