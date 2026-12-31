@@ -2,6 +2,18 @@
 
 Dieses Repository ist seit der **P4b-/Option-1-Konsolidierung** das schlanke, reine **Roh-PNG- & Katalog-Archiv** von *Vedras Reiche*.
 
+## Tiere auf der Weide
+
+[Auf der Karte ansehen · 8 Sekunden, animiertes WebP](docs/Tiergruppen.webp) · [Fellfarben und Bewegungen im Vergleich](docs/Tierstudien.webp)
+
+Auf der Wiese am Bauernhof V laufen Wildpferde, Hirsche, Stiere, Milchkühe, Schafe, Wildschweine und Hühner. Die Stiere haben freiliegende Hörner und tragen kein Geschirr. Ein Hahn und sieben Hennen machen das Hühnerfeld auch neben den großen Tieren erkennbar. Aus der Zahl der gezeichneten Tiere lässt sich kein Jagdertrag ablesen.
+
+1. Zuerst `browsergame` mit **Studio 0.48.0** oder neuer aktualisieren, anschließend dieses Roharchiv. Im normalen Start den Export abwarten. Im Schnellstart einmal **WebP-Atlanten bauen** und neu laden.
+2. **Werkzeuge → Tiere → Alle sieben am Bauernhof** öffnet die [Vergleichswiese](http://127.0.0.1:8780/studio.html?probe=tiere). Zum freien Platzieren eine Art wählen und auf ein Landhex klicken. Die Art lässt sich für jedes Feld einzeln wechseln.
+3. **Beschriftung und Marker** ausblenden, um die Tiere im Gras zu sehen. Für ein Standbild **Welt & Optik → Schatten → Wind, Wasser und Tiere animieren** ausschalten.
+
+Unter [assets/actors/fauna](assets/actors/fauna/) bilden PNG und gleichnamige `.fauna.json` ein Paar. Die 24 Spalten zeigen Ruhe, Fressen, Umsehen, Schritt und Wende. Zu jedem der 15 Motive gehören zwei beleuchtete Laufrichtungen. Fußpunkt und Schrittweite stehen im Profil. Beim Austausch immer das Profil zusammen mit dem Bild übernehmen. [Modelle und Anleitung zur Erzeugung](https://github.com/markusjungblut/browsergame/tree/main/tools/asset-studio/art/fauna)
+
 ## Eigenschatten im Asset-Labor
 
 56 Gebäudestufen und acht Zentrumsbilder haben ein eigenes Lichtprofil. Die fünf Stufen der regulären Allianzhalle sind enthalten. Das separate Allianzdepot bleibt außen vor. Keine PNG-Datei muss dafür neu gemalt werden.
