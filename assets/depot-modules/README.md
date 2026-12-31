@@ -1,5 +1,32 @@
 # Vier-Hex-Allianzdepot · Labor 0243
 
+## Aktuelle Bildreihe des Speicherhofs
+
+[Studio und Prüfbericht im Spielrepo](https://github.com/markusjungblut/browsergame/pull/405) mit diesem Roharchiv verwenden. Im Studio **Speicherhof I–V** oder `studio.html?probe=depot&art=reihe&fresh` öffnen. **Zwei Anlagen vergleichen** legt die bisherige Ansicht und den weiter ausgebauten Hof auf dieselbe Karte. [Weitere Anlagen](../mehrhex/README.md).
+
+Nach Beschluss 0245 ist die schon gezeigte Variante `5j` das Bild für **IV**. Die beiden bisherigen Tagesatlanten und die ursprüngliche Registrierung bleiben dort liegen. Ihre frühere Versuchsnummer ist kein Spiellevel. Die Reihe ordnet sie beim Laden IV zu. Die ältere Ansicht `&art=steinhof` bleibt ein Vergleich mit der damals als V bezeichneten Einzelprobe.
+
+| Bild | Fertiger Level | Verzeichnis | Entwicklung |
+| --- | ---: | --- | --- |
+| I | 1 | `1k` | Gemeinsames Schleppdach, offenes Eisenlager und Dreibein |
+| II | 5 | `2k` | Zweiter Kornboden, breiterer Schuppen und Handwinde |
+| III | 10 | `3k` | Gedeckter Flügel, Arkaden und geteilte Steinbuchten |
+| IV | 20 | `5j` | Flaggenturm, Tretradkran, Werkzeug und Handkarren |
+| V | 30 | `5k` | Querflügel hinter dem Eisenmagazin, Kranhaus und Werkbank |
+
+Die sechs transparenten PNG-Bögen unter `reihe/` sind für Vedras erarbeitete Bildgenerierungen. `anbau-1` bis `anbau-3` tragen die früheren Speicher, `eisen-12` und `eisen-3` die Eisenlager, `werkhof` die Erweiterungen. `ausbau.mjs` und `registration.mjs` registrieren Ausschnitte, Auflager, Verdeckungen, Ladung und Eigenverschattung. Das frühere Material aus `ladehof`, `speicherhof`, `steinhof` und das Pflaster aus `hof-c` bleiben gemeinsame Quellen. Auch diese Verzeichnisse beim Neubau vorhalten.
+
+Jede Bildstufe hat `layout.json`, `common.webp` und `artwork.webp`. `reihe/auflagen.mjs` beschreibt die Zusatzebenen. Die Laufzeit liest `reihe/details-1.json` bis `details-5.json` und holt `winter-1.webp` bis `winter-5.webp` nur bei Schnee. Die Winterseite liegt über den zugehörigen Pfostenmasken und unter näheren Gebäuden. Füllstände schalten vorhandene Teile zu. Die Flagge stammt aus der Bauteilseite des Studios.
+
+Die Befehle im Spielrepo benötigen Node mit Sharp sowie Python mit Pillow.
+
+```sh
+node tools/asset-studio/scripts/speicherhof.mjs ../asset_labor/assets --reihe
+node tools/asset-studio/tests/speicherreihe.mjs ../asset_labor/assets
+```
+
+Zur reinen Ansicht genügt der fertige Export. Keine Eintragung als Standardgebäude, keine Änderung von Spielwerten oder Spielerbeständen. Die folgenden Einzelentwürfe und ihre damaligen Stufenbezeichnungen sind archiviert.
+
 Diese Probe gehört zum Asset-Studio des Spielrepos. Keine Registrierung im Standardatlas. Die zehn Konzeptbögen in browsergame unter docs/graphics/u3b/allianzdepot sind Stil- und Bauvorlage. Die Modelle a bis c bleiben als technische Vergleichsreihe erhalten.
 
 ## Speicherhof V · Steinbuchten · 5j
