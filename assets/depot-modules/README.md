@@ -2,9 +2,34 @@
 
 Diese Probe gehört zum Asset-Studio des Spielrepos. Keine Registrierung im Standardatlas. Die zehn Konzeptbögen in browsergame unter docs/graphics/u3b/allianzdepot sind Stil- und Bauvorlage. Die Modelle a bis c bleiben als technische Vergleichsreihe erhalten.
 
+## Speicherhof V · Steinbuchten · 5j
+
+Mit [browsergame #405](https://github.com/markusjungblut/browsergame/pull/405) im Asset-Studio **Speicherhof V** wählen. Die Probe öffnet `?probe=depot&art=steinhof&fresh` leer mit Nachbarn und Hexraster. Die Schaltflächen **Nahrung & Holz** und **Stein & Eisen** zeigen je zwei Waren in der höchsten Klasse bei voller gemeinsamer Kapazität. Über **Vergleich mit Podest** ist die frühere Fassung erreichbar. Zum Betrachten genügen `5j/layout.json`, `5j/artwork.webp` und `5j/common.webp`.
+
+### Quellen und Montage
+
+Drei freigestellte, für Vedras bildgenerierte 2D-Bögen in `steinhof/`, jeweils 1536 × 1024 Pixel. Für Turm, Mauern und Stapel wurden Konstruktionsvorlagen mit den beiden Fluchtrichtungen der bestehenden Flügel verwendet. Die Lichtrichtung bleibt rechts oben.
+
+- `turm.png` liefert den Turm mit Schieferdach sowie die beiden Mauerzüge. Die bewegliche Flagge kommt aus den Bauteilen des Labors. Ihr Mast sitzt am Dachknauf bei (362, 29) im Quellbild.
+- `geraet.png` liefert ausschließlich Karren und Werkzeugkiste rechts. Der frontale Turm links wurde wegen seiner abweichenden Perspektive verworfen. Die Registrierung schließt ihn aus.
+- `werke.png` enthält fünf Steinmotive und einen Außenstapel Barren auf Kanthölzern. Weitere Quader sowie die Waren der übrigen Flügel stammen aus den früheren Bögen.
+- `registration.mjs` übernimmt die Flügel, die Winde und die Waren aus `speicherhof/registration.mjs`. Zwei getrennte Schnitte aus `speicherhof/magazin.png` erhalten das Eisenmagazin und nur den Kran mit seinem eigenen Fuß. Für das ebene Pflaster bleibt `hof-c/paving.png` die Quelle. Die gerenderten Buchten haben keine Mauerkanten im Spiel.
+- Von der Warenklasse hängen 24 einzeln registrierte Gruppen ab. Einige Klassen blenden mehrere Gruppen ein. Die beiden WebP-Seiten reichen für alle Kombinationen. Turm, Karren und Werkzeug haben jeweils einen eigenen schaltbaren Schatten.
+
+### Reproduktion im Spielrepo
+
+```sh
+node tools/asset-studio/scripts/speicherhof.mjs ../asset_labor/assets --steinhof
+node tools/asset-studio/tests/ladehof-registration.mjs ../asset_labor/assets --steinhof
+# Bei laufendem Asset-Studio und eingerichtetem Playwright
+node tools/asset-studio/tests/depot-court.mjs .tmp/steinhof --steinhof
+```
+
+Der getrennte Gegenexport ergab für beide Studien identische Dateien zu den jeweiligen abgelegten Fassungen. Die frühere Registrierung und ihre Quellen bleiben unverändert. Nur Laborstufe V. Weitere Kranstufen und die Einbindung ins Spiel warten auf die visuelle Freigabe.
+
 ## Speicherhof V · 5i
 
-Für die Sichtprüfung [browsergame #405](https://github.com/markusjungblut/browsergame/pull/405) und diesen Stand von `asset_labor` zusammen verwenden. Im laufenden Asset-Studio **Speicherhof V** wählen. Das Studio lädt aus `5i` nur `layout.json` sowie die verlustfreien Seiten `artwork.webp` und `common.webp`. **Leer** und **Gemischt** verändern nur die Waren. Der vorherige Ladehof bleibt unter **Ladehof I–V** erreichbar.
+Für die Sichtprüfung [browsergame #405](https://github.com/markusjungblut/browsergame/pull/405) und diesen Stand von `asset_labor` zusammen verwenden. Im laufenden Asset-Studio **Speicherhof V** und dann **Vergleich mit Podest** wählen. Das Studio lädt aus `5i` nur `layout.json` sowie die verlustfreien Seiten `artwork.webp` und `common.webp`. **Leer** und **Gemischt** verändern nur die Waren. Der vorherige Ladehof bleibt unter **Ladehof I–V** erreichbar.
 
 ### Herkunft und Bezugspunkte
 
