@@ -3,6 +3,146 @@
 // projected world units from the centre of a building, e.g. to its gate.
 // S, W and E are softly fading approaches, never game roads.
 export const access = {
+  // The permanent forecourts follow their own buildings. No extra paths into
+  // a neighbouring field and no gate on the bare world-start foundation.
+  forge: {
+    5: {
+      width: 39,
+      paths: [
+        ["Vorplatz", "eisentor", "amboss", "schmiede"],
+        ["Hinterhof", "guss", "kohle", "antrieb", "erz", "eisentor"],
+        ["guss", "meister", "hammer", "stangen", "eisentor"],
+        ["antrieb", "halde", "planwagen", "stangen", "hammer"],
+      ],
+      aprons: [
+        ["kohle", "schmiede", "meister"],
+        ["erz", "amboss", "stangen"],
+      ],
+      court: [
+        ["antrieb", "schmiede", "hammer"],
+        ["schmiede", "amboss", "eisentor"],
+      ],
+    },
+  },
+  hall: {
+    5: {
+      width: 37,
+      paths: [
+        ["Vorplatz", "ehrentor", "pokal", "festhalle"],
+        ["Hinterhof", "muenze", "medaillenturm", "laube-w", "westbeet", "loewe-w", "ehrentor"],
+        ["muenze", "medaillenturm:2", "laube-o", "ostbeet", "loewe-o", "ehrentor"],
+        ["loewe-w", "pokal", "loewe-o"],
+      ],
+      aprons: [
+        ["medaillenturm", "tribuene", "medaillenturm:2"],
+        ["laube-w", "loewe-w", "pokal", "loewe-o", "laube-o"],
+      ],
+      court: [
+        ["laube-w", [-95, 57], [114, 48], "laube-o"],
+        ["festhalle", "pokal", "ehrentor"],
+      ],
+    },
+  },
+  gardens: {
+    5: {
+      width: 26,
+      paths: [
+        ["Vorplatz", "pavillon", ["pavillon", 0, -36], "seerosen", "lebensbaum"],
+        ["Hinterhof", "lilienteich", "schoepfrad", "lavendel", "laube-o", "rosenbank:2", "apfel:2", "pavillon"],
+        ["lilienteich", "gaertner", "rosenweg", "laube-w", "rosenbank", "apfel", "pavillon"],
+        ["gaertner", [-21, -83], "schoepfrad"],
+        ["hain", [-164, 5], "lebensbaum", [151, 17], "hain:2"],
+        ["laube-w", "blumen", "seerosen", "blumen:2", "laube-o"],
+      ],
+      aprons: [
+        ["laube-w", [-76, 71], [71, 66], "laube-o"],
+        [
+          ["pavillon", -22, 5],
+          ["pavillon", 22, 5],
+        ],
+      ],
+    },
+  },
+  lighthouse: {
+    5: {
+      width: 35,
+      paths: [
+        ["Vorplatz", "hafentor", "anker", "stock-5"],
+        ["Hinterhof", "linsenstube", "kartenhaus", "bootsbau", "kutter", "hafentor"],
+        ["linsenstube", "ausguck", "lotsenhaus", "befeuerung", "anker"],
+        ["ausguck", [-20, -95], "kartenhaus"],
+        ["lotsenhaus", [-134, 75], "anker", [135, 75], "bootsbau"],
+      ],
+      aprons: [
+        ["kutter", "faesser", "bootsbau"],
+        ["befeuerung", "anker", "befeuerung:2"],
+        ["ausguck", "stock-5", "kartenhaus"],
+      ],
+      court: [
+        ["lotsenhaus", [-48, 36], [107, 45], "bootsbau"],
+        ["stock-5", "anker", "hafentor"],
+      ],
+    },
+  },
+  library: {
+    5: {
+      width: 31,
+      paths: [
+        ["Vorplatz", "eulentor", "kodex", "kuppel"],
+        ["Hinterhof", "schreibstube", "schriften", "lesegang-w", "stele", "bank", "kodex"],
+        ["schreibstube", "schriften:2", "lesegang-o", "stele:2", "bank:2", "kodex"],
+        ["eulentor", "hain:3", "westbeet", "lesegang-w"],
+        ["eulentor", "hain:4", "ostbeet", "lesegang-o"],
+      ],
+      aprons: [
+        ["stele", "kodex", "stele:2"],
+        ["schriften", "schreibstube", "schriften:2"],
+      ],
+      court: [
+        ["lesegang-w", [-85, 41], [89, 42], "lesegang-o"],
+        ["kuppel", "kodex", "eulentor"],
+      ],
+    },
+  },
+  colossus: {
+    5: {
+      width: 34,
+      paths: [
+        ["Vorplatz", "bogen", "koloss", "baukunst", "Hinterhof"],
+        ["baukunst", "hain", "joch-w", "westbeet", "loewe", "bogen"],
+        ["baukunst", "hain:2", "joch-o", "ostbeet", "loewe:2", "bogen"],
+        ["westbeet", "feuersaeule", "koloss", "feuersaeule:2", "ostbeet"],
+      ],
+      aprons: [
+        ["loewe", "feuersaeule", "feuersaeule:2", "loewe:2"],
+        ["saeulengang", "baukunst"],
+      ],
+      court: [
+        ["joch-w", "koloss", "joch-o"],
+        ["saeulengang", "koloss", "bogen"],
+      ],
+    },
+  },
+  oracle: {
+    5: {
+      width: 28,
+      paths: [
+        ["Vorplatz", "sonnentor", "auge", "orakel"],
+        ["mondturm", "sternenuhr", "mondturm:2"],
+        ["mondturm", "halle-w", "astronomie", "auge", "pilger", "halle-o", "mondturm:2"],
+        ["halle-w", "auge", "halle-o"],
+        ["astronomie", "sonnentor", "pilger"],
+      ],
+      aprons: [
+        ["mondturm", "orakel", "mondturm:2"],
+        ["astronomie", "auge", "pilger"],
+      ],
+      court: [
+        ["halle-w", "orakel", "halle-o"],
+        ["orakel", "auge", "sonnentor"],
+      ],
+    },
+  },
   academy: {
     1: {
       width: 24,

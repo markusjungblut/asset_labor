@@ -48,8 +48,32 @@ export const sites = {
     name: "Grenzfestung",
     kind: "domain",
   },
+  library: {
+    name: "Große Bibliothek",
+    kind: "wonder",
+  },
+  colossus: {
+    name: "Koloss",
+    kind: "wonder",
+  },
+  gardens: {
+    name: "Ewige Gärten",
+    kind: "wonder",
+  },
   lighthouse: {
     name: "Großer Leuchtturm",
+    kind: "wonder",
+  },
+  oracle: {
+    name: "Orakel",
+    kind: "wonder",
+  },
+  hall: {
+    name: "Halle des Ruhms",
+    kind: "wonder",
+  },
+  forge: {
+    name: "Große Schmiede",
     kind: "wonder",
   },
 };

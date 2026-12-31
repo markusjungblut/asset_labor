@@ -1,7 +1,7 @@
 {
   "width": 1989,
   "height": 1482,
-  "hash": "e56ca1af35727a2f",
+  "hash": "84f6249708484ceb",
   "parts": [
     {
       "id": "raster-1",
@@ -136,6 +136,21 @@
         1071,
         655,
         407
+      ]
+    },
+    {
+      "id": "grundstein",
+      "left": -200,
+      "top": -120,
+      "width": 400,
+      "height": 240,
+      "depth": -450,
+      "ground": true,
+      "rect": [
+        1510,
+        4,
+        400,
+        240
       ]
     }
   ]
