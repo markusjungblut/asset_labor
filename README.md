@@ -4,7 +4,7 @@ Dieses Repository ist seit der **P4b-/Option-1-Konsolidierung** das schlanke, re
 
 ## Tiere auf der Weide
 
-[Auf der Karte ansehen · 8 Sekunden, animiertes WebP](docs/Tiergruppen.webp) · [Fellfarben und Bewegungen im Vergleich](docs/Tierstudien.webp)
+[Auf der Karte ansehen · 8 Sekunden, animiertes WebP](docs/Tiergruppen.webp) · [Pferde und Hirsche vorher und nachher](docs/Tiervergleich.webp) · [Fellfarben und Posen](docs/Tierstudien.webp)
 
 Auf der Wiese am Bauernhof V laufen Wildpferde, Hirsche, Stiere, Milchkühe, Schafe, Wildschweine und Hühner. Die Stiere haben freiliegende Hörner und tragen kein Geschirr. Ein Hahn und sieben Hennen machen das Hühnerfeld auch neben den großen Tieren erkennbar. Aus der Zahl der gezeichneten Tiere lässt sich kein Jagdertrag ablesen.
 
