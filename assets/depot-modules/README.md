@@ -2,6 +2,16 @@
 
 Diese Probe gehört zum Asset-Studio des Spielrepos. Keine Registrierung im Standardatlas. Die zehn Konzeptbögen in browsergame unter docs/graphics/u3b/allianzdepot sind Stil- und Bauvorlage. Die Modelle a bis c bleiben als technische Vergleichsreihe erhalten.
 
+## Ladehof I–V · 1h bis 5h
+
+Im [Spielrepo, PR #405](https://github.com/markusjungblut/browsergame/pull/405) mit `npm run studio` **Ladehof I–V** öffnen. Das Studio liest je Bildstufe nur `layout.json`, `artwork.webp` und `common.webp` aus dem jeweiligen Ordner. Der Bestand bleibt eine lokale Sichtprobe.
+
+- Die fünf transparenten Quellbögen `ladehof/1.png` bis `5.png` und der Warenbogen `stock.png` wurden mit Bildgenerierung für Vedras erarbeitet. Grundlage waren die Ladehof-Studien I–V und die Vedras-Vergleichsgebäude. Jede Platte enthält vier leere, eigenständige Motive. Oben links steht der Kornspeicher, rechts Holz, darunter Stein und Eisen. Die Anordnung auf der Karte folgt den Ankern des Spielrepos.
+- `ladehof/registration.mjs` beschreibt pro Motiv den Maßstab, vier Bodenkontakte, gegebenenfalls den Rampenfuß, Vordergrundmasken und fünf Stellplätze. Alle Koordinaten beziehen sich auf die vollständige 1536 × 1024 Pixel große Quelle. Die Warenplätze nutzen Mitte unten, Breite und Höhe. Für die Barren dient das vorhandene `5d/cargo.png`, für den Hof `hof-c/paving.png`.
+- Den Export aus dem Spielrepo mit `node tools/asset-studio/scripts/ladehof.mjs ../asset_labor/assets` erneuern. Der Export baut die beiden verlustfreien WebP-Seiten je Bildstufe samt Schatten, Boden und Raster. Danach `node tools/asset-studio/tests/ladehof-registration.mjs ../asset_labor/assets` und bei laufendem Studio `node tools/asset-studio/tests/depot-court.mjs .tmp/ladehof --yard` ausführen. Die älteren Reihen bleiben erhalten.
+
+Die Bildfreigabe steht aus. Die vier Gebäude haben feste Eigenverschattung. Der separat schaltbare Bodenschatten ist für die Beleuchtung von rechts vorab berechnet. Schneeauflagen, Nachtbeleuchtung und produktive Einbindung sind offen.
+
 ## Speichergasse V · 5g
 
 Im Asset-Studio **Speichergasse V** wählen. Nur für die Sichtprobe der leeren Anlage E mit offenem Hof. Vier Lager und die überbaute Durchfahrt entstehen gemeinsam in Blender 4.3.2 aus `speichergasse/model.py`. Das Modell speichert die Illustration als `speichergasse.png` und die projizierten Maße der Baukörper als `construction.json`. Alle Flügel teilen Kamera, Licht und Materialpalette. Türhöhe 19,5 WE und Geschosshöhe 28 WE beziehen sich auf die Projektion.
