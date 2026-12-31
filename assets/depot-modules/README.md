@@ -2,6 +2,32 @@
 
 Diese Probe gehört zum Asset-Studio des Spielrepos. Keine Registrierung im Standardatlas. Die zehn Konzeptbögen in browsergame unter docs/graphics/u3b/allianzdepot sind Stil- und Bauvorlage. Die Modelle a bis c bleiben als technische Vergleichsreihe erhalten.
 
+## Speicherhof V · 5i
+
+Für die Sichtprüfung [browsergame #405](https://github.com/markusjungblut/browsergame/pull/405) und diesen Stand von `asset_labor` zusammen verwenden. Im laufenden Asset-Studio **Speicherhof V** wählen. Das Studio lädt aus `5i` nur `layout.json` sowie die verlustfreien Seiten `artwork.webp` und `common.webp`. **Leer** und **Gemischt** verändern nur die Waren. Der vorherige Ladehof bleibt unter **Ladehof I–V** erreichbar.
+
+### Herkunft und Bezugspunkte
+
+Die sechs freigestellten 2D-Quellen in `speicherhof/` wurden per Bildgenerierung für Vedras erarbeitet. Vorlagen waren die räumliche Studie Speicherhof V, eine flachere Parallelprojektion beider Flügel, die vorhandenen Vedras-Gebäude und Stellproben der Waren. Alle sechs Quellbilder messen 1536 × 1024 Pixel. Für das Pflaster kommt die vorhandene Textur `hof-c/paving.png` hinzu.
+
+- `speicher.png` vereint die Holzhalle und den Kornspeicher. Die beiden durchgehenden Firste gehören zu den offenen Doppelgiebeln. Die Holzhalle knickt links zum Hof hin ab.
+- `magazin.png` vereint das ebenerdige Eisenmagazin mit dem Steinplatz. Dort liegen der Tretradkran und die einzige Auffahrt. `winde.png` überbrückt die südwestliche Zufahrt.
+- `waren.png`, `faecher.png` und `holz.png` liefern die ausgeschnittenen Vorräte. Für das längere Bauholz verwendet der Export Spalten mit 768 Pixeln und ergänzt die 512 Pixel hohen Zellen oben und unten transparent. Der Maßstab bleibt in beiden Achsen gleich.
+- `registration.mjs` hält je Baukörper Ursprung und Maßstab in projizierten Welteinheiten (WE) relativ zur gemeinsamen Hofmitte. Die Messpunkte für Standflächen, Durchfahrt, Kran, Vorderkanten, Vorräte und Eigenschatten beziehen sich auf die jeweilige Quellplatte. Die Stellplätze sind nach Füllklasse sortiert. Die Geschosshöhe des oberen Kornbodens und die Höhe des Steinplatzes sind eigene Versätze. Bei einem Bildtausch Lichtflächen und Verdeckungen nachmessen, erst dann den SHA-256-Wert des Motivs aktualisieren.
+
+### Reproduktion
+
+Aus dem Spielrepo mit den Abhängigkeiten des Asset-Studios inklusive Python und Pillow ausführen. Für die reine Ansicht genügt der vorhandene Export.
+
+```sh
+node tools/asset-studio/scripts/speicherhof.mjs ../asset_labor/assets
+node tools/asset-studio/tests/ladehof-registration.mjs ../asset_labor/assets --speicherhof
+# Bei laufendem Studio mit Chromium und Playwright
+node tools/asset-studio/tests/depot-court.mjs .tmp/speicherhof --speicherhof
+```
+
+Der Export wendet die Lichtprofile mit dem Gebäudeexporter auf die Quellauflösung an. Bodenschatten und Kranschatten auf der Steinplatte verwenden die Projektion des Hafens. Die Waren tragen eigene Kontaktschatten. Die [Aufnahmen und Prüfergebnisse](https://github.com/markusjungblut/browsergame/pull/405) betreffen nur die Stufe V im Labor. Visuelle Freigabe und Spielanbindung stehen aus.
+
 ## Ladehof I–V · 1h bis 5h
 
 Im [Spielrepo, PR #405](https://github.com/markusjungblut/browsergame/pull/405) mit `npm run studio` **Ladehof I–V** öffnen. Das Studio liest je Bildstufe nur `layout.json`, `artwork.webp` und `common.webp` aus dem jeweiligen Ordner. Der Bestand bleibt eine lokale Sichtprobe.
