@@ -291,7 +291,7 @@ export const scene = [
   core("arkaden", 2, 2),
   core("dachstuhl", 3, 3),
   core("festhalle", 4, 5),
-  core("laube-w", 4, 5, -215, 64),
+  core("laube-w", 4, 5, -215, 39),
   core("laube-o", 4, 5, 222, 21),
   at("medaillenturm", 4, 5, [-158, -125], [-194, -126], [-162, -161], { banner: true }),
   at("medaillenturm", 4, 5, [162, -143], [143, -167], [195, -136]),
