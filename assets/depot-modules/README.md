@@ -31,7 +31,7 @@ Diese Probe gehört zum Asset-Studio des Spielrepos. Keine Registrierung im Stan
 
 ## Speicherhof V · Steinbuchten · 5j
 
-Mit [browsergame #405](https://github.com/markusjungblut/browsergame/pull/405) im Asset-Studio **Speicherhof V** wählen. Die Probe öffnet `?probe=depot&art=steinhof&fresh` leer mit Nachbarn und Hexraster. Die Schaltflächen **Nahrung & Holz** und **Stein & Eisen** zeigen je zwei Waren in der höchsten Klasse bei voller gemeinsamer Kapazität. Über **Vergleich mit Podest** ist die frühere Fassung erreichbar. Zum Betrachten genügen `5j/layout.json`, `5j/artwork.webp` und `5j/common.webp`.
+Mit [browsergame #405](https://github.com/markusjungblut/browsergame/pull/405) im Asset-Studio **Gebäude · A/B → Speicherhof · Stand 5j** wählen. Die Probe öffnet `?probe=depot&art=steinhof&fresh` leer mit Nachbarn und Hexraster. Die Schaltflächen **Nahrung & Holz** und **Stein & Eisen** zeigen je zwei Waren in der höchsten Klasse bei voller gemeinsamer Kapazität. Über **Vergleich mit Podest** ist die frühere Fassung erreichbar. Zum Betrachten genügen `5j/layout.json`, `5j/artwork.webp` und `5j/common.webp`.
 
 ### Quellen und Montage
 

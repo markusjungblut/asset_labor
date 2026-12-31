@@ -213,6 +213,10 @@ export const access = {
           ["haspel", 2, 16],
         ],
         ["S", ["gang", -29, -20], "hunt:3", "hunt:2"],
+        [
+          ["scheidebank", 0, 7],
+          ["pochwerk", 9, 15],
+        ],
       ],
     },
   },

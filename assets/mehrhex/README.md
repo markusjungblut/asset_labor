@@ -15,11 +15,12 @@ Im [zugehörigen Spielrepo](https://github.com/markusjungblut/browsergame/pull/4
 
 ## Rohmaterial und Registrierung
 
-Die 29 PNG-Quellen unter `quellen/` wurden per Bildgenerierung für Vedras ausgearbeitet. Die Module verwenden außerdem die vorhandenen Bäume und Büsche aus `nature`, `buildings/tier5/lumber_camp.png`, `sites/iron_deposit/iron_cuts_02.png`, das vorhandene Pflaster aus `depot-modules/hof-c` sowie die Textur `terrain/badlands_02.png` für Arbeitsflächen. Die verschneite Eiche gehört nur zur Probe. Die Naturregistrierung und das Gelände des Spiels bleiben unverändert.
+Die 30 PNG-Quellen unter `quellen/` wurden per Bildgenerierung für Vedras ausgearbeitet. Die Module verwenden außerdem die vorhandenen Bäume und Büsche aus `nature`, `buildings/tier5/lumber_camp.png`, `sites/iron_deposit/iron_cuts_02.png`, das vorhandene Pflaster aus `depot-modules/hof-c` sowie die Textur `terrain/badlands_02.png` für Arbeitsflächen. Die verschneite Eiche gehört nur zur Probe. Die Naturregistrierung und das Gelände des Spiels bleiben unverändert.
 
 - Die MJS-Datei zum Schlüssel benennt die Quellbögen und deren Prüfsummen, Eigenverschattung, Zuschnitte, Fassaden, Dachflächen, Lichtquellen und Aufstellung. Mehrere Motive teilen beispielsweise Hecken, Marktstände oder Lagergerät.
 - `register.mjs` beschreibt die Fußpunkte in Bildpixeln und die Übertragung in projizierte Welteinheiten. `at` führt zuerst die aufrechte Raute und dann die beiden schrägen Lagen. Eine Gegenrichtung ändert den Anker. Sie dreht oder spiegelt kein Bild. Die Sonne bleibt rechts.
 - `zufahrten.mjs` führt unbefestigte Wege von der jeweiligen Einfahrt zu aktiven Bauteilen. Die Position eines Tores ist damit auch bei geändertem Grundriss das Ziel. `natur.mjs` registriert Sommer- und Winterbäume an derselben Wurzel.
+- Auf IV und V der Eisenmine ersetzt das Pochwerk die zweite offene Sortierbank. Der Quellbogen `pochwerk.png` hält die beiden Achsen des Stollens ein. Auflager, Eigenverschattung und Schnee auf den Holzschindeln sind in `iron.mjs` registriert.
 
 ## Export
 
