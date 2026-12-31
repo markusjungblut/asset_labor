@@ -1,5 +1,5 @@
 {
-  "layout": "herd-v1",
+  "layout": "herd-v2",
   "coats": 2,
   "baseline": 0.707,
   "strideX": 0.262106,

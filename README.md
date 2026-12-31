@@ -4,15 +4,15 @@ Dieses Repository ist seit der **P4b-/Option-1-Konsolidierung** das schlanke, re
 
 ## Tiere auf der Weide
 
-[Auf der Karte ansehen · 8 Sekunden, animiertes WebP](docs/Tiergruppen.webp) · [Pferde und Hirsche vorher und nachher](docs/Tiervergleich.webp) · [Fellfarben und Posen](docs/Tierstudien.webp)
+[Auf der Karte ansehen](docs/Tiergruppen.webp) · [Wenden im Originaltempo](docs/Tierwende.webp) · [Stand und Schritt vorher und nachher](docs/Tiervergleich.webp) · [Fellfarben und Posen](docs/Tierstudien.webp)
 
-Auf der Wiese am Bauernhof V laufen Wildpferde, Hirsche, Stiere, Milchkühe, Schafe, Wildschweine und Hühner. Die Stiere haben freiliegende Hörner und tragen kein Geschirr. Ein Hahn und sieben Hennen machen das Hühnerfeld auch neben den großen Tieren erkennbar. Aus der Zahl der gezeichneten Tiere lässt sich kein Jagdertrag ablesen.
+Auf der Wiese am Bauernhof V laufen Wildpferde, Hirsche, Stiere, Milchkühe, Schafe, Wildschweine und Hühner. Die Tiere gehen nach dem Fressen oft erst einmal weiter. Beim Wenden setzen sie die Füße nacheinander um. Pferde, Stiere, Milchkühe und Schafe haben kräftigere Beine. Die Stiere haben freiliegende Hörner und tragen kein Geschirr. Ein Hahn und sieben Hennen machen das Hühnerfeld auch neben den großen Tieren erkennbar. Aus der Zahl der gezeichneten Tiere lässt sich kein Jagdertrag ablesen.
 
-1. Zuerst `browsergame` mit **Studio 0.48.0** oder neuer aktualisieren, anschließend dieses Roharchiv. Im normalen Start den Export abwarten. Im Schnellstart einmal **WebP-Atlanten bauen** und neu laden.
+1. Zuerst `browsergame` mit **Studio 0.48.1** oder neuer aktualisieren, anschließend dieses Roharchiv. Im normalen Start den Export abwarten. Im Schnellstart einmal **WebP-Atlanten bauen** wählen. Die Tierauswahl aktualisiert sich automatisch.
 2. **Werkzeuge → Tiere → Alle sieben am Bauernhof** öffnet die [Vergleichswiese](http://127.0.0.1:8780/studio.html?probe=tiere). Zum freien Platzieren eine Art wählen und auf ein Landhex klicken. Die Art lässt sich für jedes Feld einzeln wechseln.
 3. **Beschriftung und Marker** ausblenden, um die Tiere im Gras zu sehen. Für ein Standbild **Welt & Optik → Schatten → Wind, Wasser und Tiere animieren** ausschalten.
 
-Unter [assets/actors/fauna](assets/actors/fauna/) bilden PNG und gleichnamige `.fauna.json` ein Paar. Die 24 Spalten zeigen Ruhe, Fressen, Umsehen, Schritt und Wende. Zu jedem der 15 Motive gehören zwei beleuchtete Laufrichtungen. Fußpunkt und Schrittweite stehen im Profil. Beim Austausch immer das Profil zusammen mit dem Bild übernehmen. [Modelle und Anleitung zur Erzeugung](https://github.com/markusjungblut/browsergame/tree/main/tools/asset-studio/art/fauna)
+Unter [assets/actors/fauna](assets/actors/fauna/) bilden PNG und gleichnamige `.fauna.json` ein Paar. Die 50 Spalten von `herd-v2` zeigen Ruhe, Fressen, Umsehen, Schritt, Wende und die Übergänge zum Stand. Die beiden Richtungen teilen sich die Vorderansicht. Damit hat eine Wende 32 Winkelschritte. Zu jedem der 15 Motive gehören zwei beleuchtete Laufrichtungen. Fußpunkt und Schrittweite stehen im Profil. Beim Austausch immer das Profil zusammen mit dem Bild übernehmen. [Modelle und Anleitung zur Erzeugung](https://github.com/markusjungblut/browsergame/tree/main/tools/asset-studio/art/fauna)
 
 ## Eigenschatten im Asset-Labor
 
