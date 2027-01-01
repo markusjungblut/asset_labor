@@ -2,6 +2,16 @@
 
 Dieses Repository ist seit der **P4b-/Option-1-Konsolidierung** das schlanke, reine **Roh-PNG- & Katalog-Archiv** von *Vedras Reiche*.
 
+## Figuren am Bauernhof
+
+Ab Studio 0.52.0 zeigt [Werkzeuge → Figuren](http://127.0.0.1:8780/studio.html?probe=figuren) einen Größenvergleich mit Bauernhof, Ritter, Truppe und Gegnern. Die PNGs sind für Vedras generierte Illustrationen.
+
+- [Drei Truppenarten](assets/adventures/formation/figures.png) in Leserichtung. Die vierte Skizze ist verworfen. Für den [Ritter](assets/adventures/formation/knight.png) gilt das Einzelbild mit einer Schnalle und freiem Schild. Das Schildzeichen entsteht erst in der Probe.
+- [Harpyie im Kampf](assets/adventures/portraits/M29-M32.png) und [auf der Karte](assets/adventures/figures/M29-M32.png) stehen jeweils links oben. Die anderen drei Höhenjäger bleiben erhalten.
+- Der Totengräber M27 behält Figur, Porträt und Fund. Der gleichnamige Bezug zum Heldenblut-Charakter entfällt.
+
+In `browsergame` die Studiofiguren mit `npm run assets:formation` und die Abenteuerbilder mit `npm run assets:adventures` exportieren. Die bebilderte Maßprobe sowie die getrennt gezeichneten Standbewegungen bleiben im Labor. Der Spieleatlas lädt dafür keine zusätzlichen Seiten.
+
 ## Abenteuer und Weltfiguren
 
 **[Werkzeuge → Abenteuerprobe](http://127.0.0.1:8780/adventures/)** im zugehörigen Browsergame-Studio ab 0.50.0 öffnen. Die mitgelieferte Probe braucht keine Installation über npm. Unter **Geländeprobe** lassen sich die 32 Gegner auf vier Böden vergleichen. Ein Klick führt zum Porträt und zum Probekampf. Für die spätere Verwendung im Questlabor **Grafikbedarf → Bildarchiv → Bestand → Abenteuer** wählen. Einzelmotive und Bildbögen sind dort nach Namen durchsuchbar.
