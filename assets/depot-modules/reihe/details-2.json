@@ -1,37 +1,99 @@
 {
   "winter": {
-    "width": 1086,
-    "height": 269,
-    "hash": "63bea84441038f30",
+    "width": 1826,
+    "height": 457,
+    "hash": "da1569dec25dee21",
     "parts": [
       {
         "id": "speicher-winter",
-        "left": -180.256,
-        "top": -208.016,
-        "width": 287.664,
-        "height": 121.472,
-        "depth": -15.8,
+        "left": -180.672,
+        "top": -209.472,
+        "width": 289.952,
+        "height": 148.512,
+        "depth": -23.8,
         "snow": true,
         "rect": [
           4,
           4,
-          619,
-          261
+          624,
+          320
         ]
       },
       {
         "id": "magazin-winter",
-        "left": -104.576,
-        "top": 56.548,
-        "width": 209.585,
-        "height": 82.328,
-        "depth": 194.2,
+        "left": -105.078,
+        "top": 54.53999999999999,
+        "width": 210.84,
+        "height": 111.69500000000001,
+        "depth": 186.2,
         "snow": true,
         "rect": [
-          631,
+          636,
           4,
-          451,
-          177
+          454,
+          241
+        ]
+      },
+      {
+        "id": "speicher-front-winter",
+        "left": -134.288,
+        "top": -140.624,
+        "width": 241.072,
+        "height": 81.952,
+        "depth": -15.8,
+        "snow": true,
+        "front": true,
+        "rect": [
+          1098,
+          4,
+          519,
+          176
+        ]
+      },
+      {
+        "id": "handcrank-winter",
+        "left": 116.08600000000001,
+        "top": -101.37799999999999,
+        "width": 91.326,
+        "height": 65.472,
+        "depth": 9.2,
+        "snow": true,
+        "rect": [
+          1625,
+          4,
+          197,
+          141
+        ]
+      },
+      {
+        "id": "magazin-front-winter",
+        "left": -102.56799999999998,
+        "top": 111.768,
+        "width": 147.086,
+        "height": 55.973,
+        "depth": 194.2,
+        "snow": true,
+        "front": true,
+        "rect": [
+          4,
+          332,
+          317,
+          121
+        ]
+      },
+      {
+        "id": "back-winter",
+        "left": 86.271,
+        "top": -39.711,
+        "width": 115.911,
+        "height": 44.52,
+        "depth": 11.2,
+        "snow": true,
+        "rect": [
+          329,
+          332,
+          250,
+          96
         ]
       }
     ]

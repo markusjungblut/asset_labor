@@ -1,37 +1,99 @@
 {
   "winter": {
-    "width": 936,
-    "height": 226,
-    "hash": "7a4add9d38cd692d",
+    "width": 1880,
+    "height": 383,
+    "hash": "b48d06ed320b3ff5",
     "parts": [
       {
         "id": "speicher-winter",
-        "left": -143.59799999999998,
-        "top": -192.286,
-        "width": 256.438,
-        "height": 101.374,
-        "depth": -15.8,
+        "left": -145.236,
+        "top": -192.83200000000002,
+        "width": 258.804,
+        "height": 125.398,
+        "depth": -23.8,
         "snow": true,
         "rect": [
           4,
           4,
-          552,
-          218
+          557,
+          270
         ]
       },
       {
         "id": "magazin-winter",
-        "left": -79.88499999999999,
-        "top": 67.53,
-        "width": 171.01,
-        "height": 69.09,
-        "depth": 194.2,
+        "left": -80.13,
+        "top": 65.815,
+        "width": 173.46,
+        "height": 97.265,
+        "depth": 186.2,
         "snow": true,
         "rect": [
-          564,
+          569,
           4,
-          368,
-          149
+          373,
+          209
+        ]
+      },
+      {
+        "id": "crib-winter",
+        "left": 50.492000000000004,
+        "top": -17.44999999999999,
+        "width": 142.00199999999998,
+        "height": 66.447,
+        "depth": 10.2,
+        "snow": true,
+        "rect": [
+          950,
+          4,
+          306,
+          143
+        ]
+      },
+      {
+        "id": "speicher-front-winter",
+        "left": -108.10799999999998,
+        "top": -126.40200000000002,
+        "width": 218.76399999999998,
+        "height": 60.788,
+        "depth": -15.8,
+        "snow": true,
+        "front": true,
+        "rect": [
+          1264,
+          4,
+          471,
+          131
+        ]
+      },
+      {
+        "id": "tripod-winter",
+        "left": 111.524,
+        "top": -80.664,
+        "width": 61.403999999999996,
+        "height": 53.836,
+        "depth": 9.2,
+        "snow": true,
+        "rect": [
+          1743,
+          4,
+          133,
+          117
+        ]
+      },
+      {
+        "id": "magazin-front-winter",
+        "left": -77.67999999999999,
+        "top": 119.715,
+        "width": 118.335,
+        "height": 44.835,
+        "depth": 194.2,
+        "snow": true,
+        "front": true,
+        "rect": [
+          4,
+          282,
+          255,
+          97
         ]
       }
     ]

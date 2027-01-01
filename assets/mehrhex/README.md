@@ -1,10 +1,10 @@
 # Gemeinschaftsbauten, Domänen und Weltwunder im Asset-Labor
 
-Im [zugehörigen Spielrepo](https://github.com/markusjungblut/browsergame/pull/405) das Studio mit diesem Roharchiv öffnen und **Mehrhex-Anlagen** wählen. Unter **Gebäude · A/B → Weltwunder · 9 Hexe** öffnet sich die Große Bibliothek. Mit **Zwei Anlagen vergleichen** stehen vier oder neun Hexe pro Seite zur Wahl. [Der Speicherhof](../depot-modules/README.md) hat eigene belegbare Lager. Alle Ansichten sind Laborproben.
+Im [zugehörigen Spielrepo](https://github.com/markusjungblut/browsergame) das Studio mit diesem Roharchiv öffnen und **Mehrhex-Anlagen** wählen. Unter **Gebäude · A/B → Weltwunder · 9 Hexe** öffnet sich die Große Bibliothek. Mit **Zwei Anlagen vergleichen** stehen vier oder neun Hexe pro Seite zur Wahl. [Der Speicherhof](../depot-modules/README.md) hat eigene belegbare Lager. Alle Ansichten sind Laborproben.
 
 ## Bestand
 
-`katalog.json` enthält die S5-Schlüssel und Namen. Die vier Gemeinschaftsbauten und acht Domänen besitzen je fünf Bildstufen. Alle sieben Weltwunder haben je ein neutrales Fundament und die fünf Bauphasen I–V. Der [Bildvergleich](https://github.com/markusjungblut/browsergame/blob/fix/u3b-speichergasse-v/docs/graphics/u3b/WELTWUNDER.md) zeigt sie im Spielmaßstab.
+`katalog.json` enthält die S5-Schlüssel und Namen. Die vier Gemeinschaftsbauten und acht Domänen besitzen je fünf Bildstufen. Alle sieben Weltwunder haben je ein neutrales Fundament und die fünf Bauphasen I–V. Der [Bildvergleich](https://github.com/markusjungblut/browsergame/blob/main/docs/graphics/u3b/WELTWUNDER.md) zeigt sie im Spielmaßstab.
 
 | Gruppe          | Verzeichnisse                                                             |
 | --------------- | ------------------------------------------------------------------------- |
@@ -15,12 +15,19 @@ Im [zugehörigen Spielrepo](https://github.com/markusjungblut/browsergame/pull/4
 
 ## Rohmaterial und Registrierung
 
-Die 62 PNG-Quellen unter `quellen/` wurden per Bildgenerierung für Vedras ausgearbeitet. Die 32 neuen Bögen ergänzen die sechs neuen Wunder, die Bauformen und den Hof des Leuchtturms. Die Module verwenden außerdem die vorhandenen Bäume und Büsche aus `nature`, `buildings/tier5/lumber_camp.png`, `sites/iron_deposit/iron_cuts_02.png`, das vorhandene Pflaster aus `depot-modules/hof-c` sowie die Textur `terrain/badlands_02.png` für Arbeitsflächen. Die verschneite Eiche gehört nur zur Probe. Die Naturregistrierung und das Gelände des Spiels bleiben unverändert.
+Die 70 PNG-Quellen unter `quellen/` wurden per Bildgenerierung für Vedras ausgearbeitet. Die Module verwenden außerdem die vorhandenen Bäume und Büsche aus `nature`, `buildings/tier5/lumber_camp.png`, `sites/iron_deposit/iron_cuts_02.png`, das vorhandene Pflaster aus `depot-modules/hof-c` sowie die Textur `terrain/badlands_02.png` für Arbeitsflächen. Die verschneite Eiche gehört nur zur Probe. Die Naturregistrierung und das Gelände des Spiels bleiben unverändert.
 
 - Die MJS-Datei zum Schlüssel benennt die Quellbögen und deren Prüfsummen, Eigenverschattung, Zuschnitte, Fassaden, Dachflächen, Lichtquellen und Aufstellung. Mehrere Motive teilen beispielsweise Hecken, Marktstände oder Lagergerät.
 - `register.mjs` beschreibt die Fußpunkte in Bildpixeln und die Übertragung in projizierte Welteinheiten. `at` führt zuerst die aufrechte Raute und dann die beiden schrägen Lagen. Eine Gegenrichtung ändert den Anker. Sie dreht oder spiegelt kein Bild. Die Sonne bleibt rechts.
 - `zufahrten.mjs` führt unbefestigte Wege von der jeweiligen Einfahrt zu aktiven Bauteilen. Die Position eines Tores ist damit auch bei geändertem Grundriss das Ziel. `natur.mjs` registriert Sommer- und Winterbäume an derselben Wurzel.
-- Auf IV und V der Eisenmine ersetzt das Pochwerk die zweite offene Sortierbank. Der Quellbogen `pochwerk.png` hält die beiden Achsen des Stollens ein. Auflager, Eigenverschattung und Schnee auf den Holzschindeln sind in `iron.mjs` registriert.
+- Die Eisenmine hat einen eigenen Förderturm mit offener Leiterseite. Auf IV und V steht das offene Erzlager neben der Sortierbank. Die Große Schmiede verwendet ab IV das Beschlaglager aus `beschlag.png`. Von `hammerwerk.png` bleiben Antrieb, Kohlelager und Meisterhaus im Atlas. Das frühere offene Hammergebäude entfällt in beiden Jahreszeiten.
+- Handelszentrum, Versorgungslager und Handelsmetropole verwenden denselben Kistenstapel aus `fracht.png`. Die neue Holzwarte gehört zum Königlichen Forst. Beim Austausch des Holzwerks V auch den Hackklotz, Sägebock und die übrigen wiederverwendeten Ausschnitte prüfen.
+
+## Schnee und Wasser
+
+Die 206 festen, anhand der tatsächlichen Bildausschnitte ausgearbeiteten PNGs unter [winter](winter/) bedienen auch mehrfach verwendete Teile. Der Dateiname besteht aus Quellname, linker und oberer Schnittkante in Bildpixeln. Bei abgedeckten Bauzuständen kommt die Bauteil-ID dazu. Die Auflage hat vor dem Beschnitt dieselbe Größe wie der Sommerausschnitt. Der Export verwirft leere Auflagen und Schnee außerhalb seiner Alphakontur. Winterpflanzen behalten ihre eigenen Bilder und Fußpunkte.
+
+Die Eigenschaft `water` begrenzt die bewegte Wasseroberfläche auf einen Ausschnitt der sichtbaren Grafik. Die vier Werte sind linke, obere, rechte und untere Kante zwischen 0 und 1 nach Beschnitt. Besonders kleine Flächen wie den Ziehbrunnen nach jedem Motivwechsel im Labor prüfen. Schnee, Schatten und die Erinnerung an einen früheren Sichtstand erhalten keinen eigenen Welleneffekt.
 
 ## Neun Hexe
 

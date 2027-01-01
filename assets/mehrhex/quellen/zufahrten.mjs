@@ -11,15 +11,15 @@ export const access = {
       paths: [
         ["Vorplatz", "eisentor", "amboss", "schmiede"],
         ["Hinterhof", "guss", "kohle", "antrieb", "erz", "eisentor"],
-        ["guss", "meister", "hammer", "stangen", "eisentor"],
-        ["antrieb", "halde", "planwagen", "stangen", "hammer"],
+        ["guss", "meister", "beschlag", "stangen", "eisentor"],
+        ["antrieb", "halde", "planwagen", "stangen", "beschlag"],
       ],
       aprons: [
         ["kohle", "schmiede", "meister"],
         ["erz", "amboss", "stangen"],
       ],
       court: [
-        ["antrieb", "schmiede", "hammer"],
+        ["antrieb", "schmiede", "beschlag"],
         ["schmiede", "amboss", "eisentor"],
       ],
     },
@@ -355,7 +355,7 @@ export const access = {
         ["S", ["gang", -29, -20], "hunt:3", "hunt:2"],
         [
           ["scheidebank", 0, 7],
-          ["pochwerk", 9, 15],
+          ["erzlager", 9, 15],
         ],
       ],
     },

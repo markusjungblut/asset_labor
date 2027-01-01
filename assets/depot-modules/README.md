@@ -16,7 +16,7 @@ Nach Beschluss 0245 ist die schon gezeigte Variante `5j` das Bild für **IV**. D
 
 Die sechs transparenten PNG-Bögen unter `reihe/` sind für Vedras erarbeitete Bildgenerierungen. `anbau-1` bis `anbau-3` tragen die früheren Speicher, `eisen-12` und `eisen-3` die Eisenlager, `werkhof` die Erweiterungen. `ausbau.mjs` und `registration.mjs` registrieren Ausschnitte, Auflager, Verdeckungen, Ladung und Eigenverschattung. Das frühere Material aus `ladehof`, `speicherhof`, `steinhof` und das Pflaster aus `hof-c` bleiben gemeinsame Quellen. Auch diese Verzeichnisse beim Neubau vorhalten.
 
-Jede Bildstufe hat `layout.json`, `common.webp` und `artwork.webp`. `reihe/auflagen.mjs` beschreibt die Zusatzebenen. Die Laufzeit liest `reihe/details-1.json` bis `details-5.json` und holt `winter-1.webp` bis `winter-5.webp` nur bei Schnee. Die Winterseite liegt über den zugehörigen Pfostenmasken und unter näheren Gebäuden. Füllstände schalten vorhandene Teile zu. Die Flagge stammt aus der Bauteilseite des Studios.
+Jede Bildstufe hat `layout.json`, `common.webp` und `artwork.webp`. `reihe/auflagen.mjs` beschreibt die Leuchten. Die 23 bildbasierten Schneeauflagen in [reihe/winter](reihe/winter/) folgen dem jeweiligen Zuschnitt. Der Export teilt sie mit den vorhandenen Vordergrundmasken. So überdecken Waren den Schnee am Boden, während Schnee an vorderen Dachkanten und Pfosten sichtbar bleibt. Die Laufzeit liest `reihe/details-1.json` bis `details-5.json` und holt `winter-1.webp` bis `winter-5.webp` nur bei Schnee. Füllstände schalten vorhandene Teile zu. Die Flagge stammt aus der Bauteilseite des Studios.
 
 Die Befehle im Spielrepo benötigen Node mit Sharp sowie Python mit Pillow.
 
