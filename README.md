@@ -2,6 +2,28 @@
 
 Dieses Repository ist seit der **P4b-/Option-1-Konsolidierung** das schlanke, reine **Roh-PNG- & Katalog-Archiv** von *Vedras Reiche*.
 
+## Fischerboot und Küste
+
+[Ausfahrt auf der Karte](docs/Fischerei.webp) · [Netz und Riemen vergrößert](docs/Fischerboot.webp) · [Vorher und nachher](docs/Fischerei-Vergleich.webp)
+
+Im direkten Vergleich steht links die ältere Darstellung mit Spielmarken und rechts das Bootsbild. Der nächtliche Lichtfleck auf dem Steg gehört zur älteren Fassung. [Alle fünf Hafenlichter am Tag und bei Nacht](docs/Fischerei-Hafenlicht.webp) und [beide Liegeplätze in allen sechs Stegrichtungen](docs/Fischerei-Stegrichtungen.webp) zeigen die Passung zu den vorhandenen Kaimauern.
+
+Am Hafen liegen zwei leere Boote. Vor der Küste holt der Fischer sein Netz ein. Der zweite Fischer pausiert. Am Abend sieht man die Laternen am Bug der besetzten Boote und an den fünf Hafenstufen.
+
+1. Zuerst `browsergame` mit **Studio 0.50.0** oder neuer holen, dann dieses Roharchiv. Das Labor neu starten und den normalen Export abwarten. Bei einem älteren Paket im Schnellstart einmal **WebP-Atlanten bauen**.
+2. [Küste mit Fischerbooten](http://127.0.0.1:8780/studio.html?probe=fischerei) öffnen und **Ausfahrt vorführen** wählen. Eigene Szenen lassen sich unter **Werkzeuge → Fischerboote** setzen. Im Grafikbestand nach „Fischerboot“ suchen, um die Quelle und den verwendeten Ausschnitt zu prüfen.
+3. [Bildbogen](assets/actors/fishing_boat.png) und [Bewegungsprofil](assets/actors/fishing_boat.boat.json) zusammen ändern. Reihenfolge und Wasserlinie müssen für die 258 Ansichten und ihre 258 Wasserbilder übereinstimmen. Die Filme und Vergleichstafeln unter `docs/` dienen der Prüfung. Das Spiel lädt sie nicht.
+
+## Menschen an Gebäuden
+
+[Bei der Arbeit und auf Wache](docs/Gebaeudealltag.webp) · [Alle 13 Bewegungen vergrößert](docs/Figuren.webp)
+
+Am Holzwerk holt der Arbeiter mit der Axt aus, am Hafen setzt der Fassbinder den Schlägel an. Die Torwache wendet mit kleinen Schritten. Der Ausguck bleibt hinter der Brüstung. Nachts bleiben nur die Wachen. Die Figuren sind rein dekorativ.
+
+1. Zuerst `browsergame` mit **Studio 0.49.0** oder neuer aktualisieren, dann dieses Roharchiv. Das Labor neu starten und den normalen Export abwarten. Im Schnellstart einmal **WebP-Atlanten bauen** wählen.
+2. Unter **Werkzeuge → Gebäude** den Schalter **Menschen an Gebäuden** und die drei Szenen ausprobieren. [Arbeit & Wachen](http://127.0.0.1:8780/studio.html?probe=alltag), [Markt & Stadt](http://127.0.0.1:8780/studio.html?probe=markt) und [Am Kai](http://127.0.0.1:8780/studio.html?probe=kai) öffnen jeweils eine eigene Karte.
+3. [Bildbogen](assets/actors/village.png) und [Bewegungsprofil](assets/actors/village.motion.json) immer zusammen austauschen. Ein Bildindex im Profil bezieht sich auf den gesamten Bogen. [Figuren und Bewegungen erzeugen](https://github.com/markusjungblut/browsergame/tree/main/tools/asset-studio/art/people)
+
 ## Tiere auf der Weide
 
 [Auf der Karte ansehen](docs/Tiergruppen.webp) · [Wenden im Originaltempo](docs/Tierwende.webp) · [Stand und Schritt vorher und nachher](docs/Tiervergleich.webp) · [Fellfarben und Posen](docs/Tierstudien.webp)
@@ -10,7 +32,7 @@ Auf der Wiese am Bauernhof V laufen Wildpferde, Hirsche, Stiere, Milchkühe, Sch
 
 1. Zuerst `browsergame` mit **Studio 0.48.1** oder neuer aktualisieren, anschließend dieses Roharchiv. Im normalen Start den Export abwarten. Im Schnellstart einmal **WebP-Atlanten bauen** wählen. Die Tierauswahl aktualisiert sich automatisch.
 2. **Werkzeuge → Tiere → Alle sieben am Bauernhof** öffnet die [Vergleichswiese](http://127.0.0.1:8780/studio.html?probe=tiere). Zum freien Platzieren eine Art wählen und auf ein Landhex klicken. Die Art lässt sich für jedes Feld einzeln wechseln.
-3. **Beschriftung und Marker** ausblenden, um die Tiere im Gras zu sehen. Für ein Standbild **Welt & Optik → Schatten → Wind, Wasser und Tiere animieren** ausschalten.
+3. **Beschriftung und Marker** ausblenden, um die Tiere im Gras zu sehen. Für ein Standbild **Welt & Optik → Schatten → Wind, Wasser, Tiere und Menschen animieren** ausschalten.
 
 Unter [assets/actors/fauna](assets/actors/fauna/) bilden PNG und gleichnamige `.fauna.json` ein Paar. Die 50 Spalten von `herd-v2` zeigen Ruhe, Fressen, Umsehen, Schritt, Wende und die Übergänge zum Stand. Die beiden Richtungen teilen sich die Vorderansicht. Damit hat eine Wende 32 Winkelschritte. Zu jedem der 15 Motive gehören zwei beleuchtete Laufrichtungen. Fußpunkt und Schrittweite stehen im Profil. Beim Austausch immer das Profil zusammen mit dem Bild übernehmen. [Modelle und Anleitung zur Erzeugung](https://github.com/markusjungblut/browsergame/tree/main/tools/asset-studio/art/fauna)
 

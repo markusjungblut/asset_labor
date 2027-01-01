@@ -12,7 +12,17 @@
     "length": 0.5,
     "contact": 0.25
   },
-  "parts": [],
+  "parts": [
+    {
+      "kind": "hanging",
+      "x": 0.273,
+      "y": 0.337,
+      "size": 0.061,
+      "floor": 0.46,
+      "ground": 0.54,
+      "radius": 0.294
+    }
+  ],
   "harborLighting": 2,
   "selfLight": {
     "version": 1,
