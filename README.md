@@ -14,6 +14,10 @@ Auf der Wiese am Bauernhof V laufen Wildpferde, Hirsche, Stiere, Milchkühe, Sch
 
 Unter [assets/actors/fauna](assets/actors/fauna/) bilden PNG und gleichnamige `.fauna.json` ein Paar. Die 50 Spalten von `herd-v2` zeigen Ruhe, Fressen, Umsehen, Schritt, Wende und die Übergänge zum Stand. Die beiden Richtungen teilen sich die Vorderansicht. Damit hat eine Wende 32 Winkelschritte. Zu jedem der 15 Motive gehören zwei beleuchtete Laufrichtungen. Fußpunkt und Schrittweite stehen im Profil. Beim Austausch immer das Profil zusammen mit dem Bild übernehmen. [Modelle und Anleitung zur Erzeugung](https://github.com/markusjungblut/browsergame/tree/main/tools/asset-studio/art/fauna)
 
+## M22 und Questorte
+
+[40 Orte in 56 Einzelbildern](assets/questorte/README.md) für das Asset-Studio und das Questlabor. Im passenden Studio unter **Werkzeuge → Fundort → M22 & Questorte vergleichen** öffnen. Die neuen Ruinen, Bauzustände und Zugänge sind Entwürfe. Der normale Fundortkatalog verwendet weiterhin seine bisherigen Bilder.
+
 ## Eigenschatten im Asset-Labor
 
 56 Gebäudestufen und acht Zentrumsbilder haben ein eigenes Lichtprofil. Die fünf Stufen der regulären Allianzhalle sind enthalten. Das separate Allianzdepot bleibt außen vor. Keine PNG-Datei muss dafür neu gemalt werden.
