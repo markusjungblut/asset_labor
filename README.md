@@ -19,6 +19,14 @@ Die [Abenteuerbilder](assets/adventures/) dienen dem Folianten und der lokalen B
 
 Die beiden Repositories nebeneinander ablegen. In `browsergame` erzeugt `npm run assets:adventures` die WebP-Fassungen für die Oberfläche. `npm run s6:probe` baut die spielbare Offline-Datei aus diesen WebPs. Die drei Szenarien bleiben Entwürfe. [Einbau und Prüfung](https://github.com/markusjungblut/browsergame/blob/main/docs/graphics/S6_ABENTEUER.md)
 
+## Händler und Packpferd
+
+[Beladene Fahrt und leerer Rückweg](docs/Handelsweg.webp) · [Handelsweg im Labor](http://127.0.0.1:8780/studio.html?probe=handelsweg)
+
+Zuerst `browsergame` mit Studio 0.51.0 oder neuer holen, dann dieses Archiv. Im Schnellstart die WebP-Atlanten einmal neu bauen. Unter **Straße** einen eigenen Weg zeichnen und **Beladen los** oder **Leer zurück** wählen.
+
+`assets/actors/caravan.png` enthält den Händler und beide Ausstattungen des Pferdes in sechs Richtungen mit Übergängen. Den Bogen im Schwesterprojekt unter `tools/asset-studio/art/caravan` erzeugen. Das Spiel lädt nur die gepackten Bilder.
+
 ## Fischerboot und Küste
 
 [Ausfahrt auf der Karte](docs/Fischerei.webp) · [Netz und Riemen vergrößert](docs/Fischerboot.webp) · [Vorher und nachher](docs/Fischerei-Vergleich.webp)
