@@ -1,0 +1,97 @@
+{
+  "width": 1992,
+  "height": 1118,
+  "hash": "c2392c40022857bb",
+  "parts": [
+    {
+      "id": "raster-1",
+      "left": -264,
+      "top": -323,
+      "width": 528,
+      "height": 646,
+      "depth": -440,
+      "lotGrid": true,
+      "rect": [
+        4,
+        4,
+        528,
+        646
+      ]
+    },
+    {
+      "id": "platz-1",
+      "left": -264,
+      "top": -323,
+      "width": 528,
+      "height": 646,
+      "depth": -450,
+      "ground": true,
+      "rect": [
+        540,
+        4,
+        528,
+        646
+      ]
+    },
+    {
+      "id": "raster-0",
+      "left": -328,
+      "top": -228,
+      "width": 656,
+      "height": 456,
+      "depth": -440,
+      "lotGrid": true,
+      "rect": [
+        1076,
+        4,
+        656,
+        456
+      ]
+    },
+    {
+      "id": "platz-0",
+      "left": -328,
+      "top": -228,
+      "width": 656,
+      "height": 456,
+      "depth": -450,
+      "ground": true,
+      "rect": [
+        4,
+        658,
+        656,
+        456
+      ]
+    },
+    {
+      "id": "raster-2",
+      "left": -328,
+      "top": -228,
+      "width": 656,
+      "height": 456,
+      "depth": -440,
+      "lotGrid": true,
+      "rect": [
+        668,
+        658,
+        656,
+        456
+      ]
+    },
+    {
+      "id": "platz-2",
+      "left": -328,
+      "top": -228,
+      "width": 656,
+      "height": 456,
+      "depth": -450,
+      "ground": true,
+      "rect": [
+        1332,
+        658,
+        656,
+        456
+      ]
+    }
+  ]
+}
