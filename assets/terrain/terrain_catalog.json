@@ -694,6 +694,178 @@
     "terrain/wald_03.png": {
       "terrainTypeId": "forest_floor",
       "variantFamilyId": "forest_floor_base"
+    },
+    "terrain/tundra_base_05.png": {
+      "terrainTypeId": "tundra",
+      "variantFamilyId": "tundra_base",
+      "exportPriority": 2
+    },
+    "terrain/frozen_tundra_base_05.png": {
+      "terrainTypeId": "frozen_tundra",
+      "variantFamilyId": "frozen_tundra_base",
+      "exportPriority": 2
+    },
+    "terrain/schneefeld_05.png": {
+      "terrainTypeId": "snowfields",
+      "variantFamilyId": "snowfields_base",
+      "exportPriority": 2
+    },
+    "terrain/wueste_05.png": {
+      "terrainTypeId": "desert",
+      "variantFamilyId": "desert_base",
+      "exportPriority": 2
+    },
+    "terrain/sandige_steinige_wueste_05.png": {
+      "terrainTypeId": "sandy_rocky_desert",
+      "variantFamilyId": "sandy_rocky_desert_base",
+      "exportPriority": 2
+    },
+    "terrain/steinige_wueste_05.png": {
+      "terrainTypeId": "rocky_desert",
+      "variantFamilyId": "rocky_desert_base",
+      "exportPriority": 2
+    },
+    "terrain/tundra_base_06.png": {
+      "terrainTypeId": "tundra",
+      "variantFamilyId": "tundra_base",
+      "exportPriority": 1
+    },
+    "terrain/frozen_tundra_base_06.png": {
+      "terrainTypeId": "frozen_tundra",
+      "variantFamilyId": "frozen_tundra_base",
+      "exportPriority": 1
+    },
+    "terrain/schneefeld_06.png": {
+      "terrainTypeId": "snowfields",
+      "variantFamilyId": "snowfields_base",
+      "exportPriority": 1
+    },
+    "terrain/wueste_06.png": {
+      "terrainTypeId": "desert",
+      "variantFamilyId": "desert_base",
+      "exportPriority": 1
+    },
+    "terrain/sandige_steinige_wueste_06.png": {
+      "terrainTypeId": "sandy_rocky_desert",
+      "variantFamilyId": "sandy_rocky_desert_base",
+      "exportPriority": 1
+    },
+    "terrain/sandy_badlands_05.png": {
+      "terrainTypeId": "sandy_badlands",
+      "variantFamilyId": "sandy_badlands_base",
+      "exportPriority": 2
+    },
+    "terrain/sandy_badlands_06.png": {
+      "terrainTypeId": "sandy_badlands",
+      "variantFamilyId": "sandy_badlands_base",
+      "exportPriority": 1
+    },
+    "terrain/steinige_wueste_06.png": {
+      "terrainTypeId": "rocky_desert",
+      "variantFamilyId": "rocky_desert_base",
+      "exportPriority": 1
+    },
+    "terrain/icy_ocean_05.png": {
+      "terrainTypeId": "icy_ocean",
+      "variantFamilyId": "icy_ocean_base",
+      "exportPriority": 2,
+      "iceCover": "drift"
+    },
+    "terrain/icy_ocean_06.png": {
+      "terrainTypeId": "icy_ocean",
+      "variantFamilyId": "icy_ocean_base",
+      "exportPriority": 1,
+      "iceCover": "pack"
+    },
+    "terrain/coastal_water_05.png": {
+      "terrainTypeId": "coastal_water",
+      "variantFamilyId": "coastal_water_base",
+      "exportPriority": 2
+    },
+    "terrain/coastal_water_06.png": {
+      "terrainTypeId": "coastal_water",
+      "variantFamilyId": "coastal_water_base",
+      "exportPriority": 1
+    },
+    "terrain/ocean_05.png": {
+      "terrainTypeId": "ocean",
+      "variantFamilyId": "ocean_base",
+      "exportPriority": 2
+    },
+    "terrain/ocean_06.png": {
+      "terrainTypeId": "ocean",
+      "variantFamilyId": "ocean_base",
+      "exportPriority": 1
+    },
+    "terrain/grassland_05.png": {
+      "terrainTypeId": "grassland",
+      "variantFamilyId": "grassland_base",
+      "exportPriority": 2
+    },
+    "terrain/grassland_06.png": {
+      "terrainTypeId": "grassland",
+      "variantFamilyId": "grassland_base",
+      "exportPriority": 1
+    },
+    "terrain/halbwueste_05.png": {
+      "terrainTypeId": "semi_desert",
+      "variantFamilyId": "semi_desert_base",
+      "exportPriority": 2
+    },
+    "terrain/halbwueste_06.png": {
+      "terrainTypeId": "semi_desert",
+      "variantFamilyId": "semi_desert_base",
+      "exportPriority": 1
+    },
+    "terrain/sumpf_05.png": {
+      "terrainTypeId": "swamp",
+      "variantFamilyId": "swamp_base",
+      "exportPriority": 2
+    },
+    "terrain/sumpf_06.png": {
+      "terrainTypeId": "swamp",
+      "variantFamilyId": "swamp_base",
+      "exportPriority": 1
+    },
+    "terrain/marshland_05.png": {
+      "terrainTypeId": "marshland",
+      "variantFamilyId": "marshland_base",
+      "exportPriority": 2
+    },
+    "terrain/marshland_06.png": {
+      "terrainTypeId": "marshland",
+      "variantFamilyId": "marshland_base",
+      "exportPriority": 1
+    },
+    "terrain/hochland_05.png": {
+      "terrainTypeId": "highland",
+      "variantFamilyId": "highland_base",
+      "exportPriority": 2
+    },
+    "terrain/hochland_06.png": {
+      "terrainTypeId": "highland",
+      "variantFamilyId": "highland_base",
+      "exportPriority": 1
+    },
+    "terrain/stormy_ocean_09.png": {
+      "terrainTypeId": "stormy_ocean",
+      "variantFamilyId": "stormy_ocean_base",
+      "exportPriority": 2
+    },
+    "terrain/stormy_ocean_10.png": {
+      "terrainTypeId": "stormy_ocean",
+      "variantFamilyId": "stormy_ocean_base",
+      "exportPriority": 1
+    },
+    "terrain/frost_weave_01.png": {
+      "terrainTypeId": "frozen_tundra",
+      "variantFamilyId": "frozen_tundra_base",
+      "surfaceDetail": "wedge"
+    },
+    "terrain/frost_wind_01.png": {
+      "terrainTypeId": "frozen_tundra",
+      "variantFamilyId": "frozen_tundra_base",
+      "surfaceDetail": "wind"
     }
   }
 }
