@@ -29,6 +29,18 @@ Die [Abenteuerbilder](assets/adventures/) dienen dem Folianten und der lokalen B
 
 Die beiden Repositories nebeneinander ablegen. In `browsergame` erzeugt `npm run assets:adventures` die WebP-Fassungen für die Oberfläche. `npm run s6:probe` baut die spielbare Offline-Datei aus diesen WebPs. Die drei Szenarien bleiben Entwürfe. [Einbau und Prüfung](https://github.com/markusjungblut/browsergame/blob/main/docs/graphics/S6_ABENTEUER.md)
 
+## Pferdefuhrwerke und Zeitraffer
+
+[Fuhrwerk in Bewegung](docs/Fuhrwerk.webp) · [Reichweite](docs/Reichweite.webp) · [Entwurf mit Wegpunkt](docs/Reiseentwurf.webp) · [Laufende Reise](docs/Reiseplanung.webp) · [Zeitraffer auf der Karte](docs/Reiseanimation.webp) · [Im Labor öffnen](http://127.0.0.1:8780/studio.html?probe=fuhrwerk)
+
+![Vergleich auf einer gepflasterten Straße. Von links Holz, Proviant, Stein und Eisen.](docs/Fuhrwerk-Ladungen.webp)
+
+Zuerst `browsergame` mit Studio 0.52.2 oder neuer holen, dann dieses Archiv. Labor neu starten und beim Schnellstart mit einem älteren Paket einmal **WebP-Atlanten bauen** wählen. Der [Rohbogen](assets/actors/wagon.png) enthält 864 Posen für Wagen, Kutscher und Ladung sowie 432 für das angespannt laufende oder ruhende Pferd. Er entsteht in `browsergame/tools/asset-studio/art/caravan/wagon.cpp`.
+
+Unter **Straße → Transportprobe** während der Fahrt die Ladung wechseln oder **60 Minuten · Langfahrt** wählen. **Fahrt ansehen** zeigt den gewählten Transport einmal beschleunigt. Der türkise Punkt folgt der echten Position. **Zur Echtzeit** beendet die Vorschau. Im [Bootsbeispiel](http://127.0.0.1:8780/studio.html?probe=fischerei) erst **Ausfahrt vorführen**, dann **Letzte Fahrt ansehen** wählen.
+
+Im Spiel **Kartenebenen → Reisezeit** öffnen. Bei Händler oder Versorgung ein erreichbares Ziel anklicken oder eine **laufende Reise** auswählen. Für einen konkreten Entwurf in der Händler- oder Bootsplanung **Route auf der Karte ansehen** wählen. **Zurück** führt zu den Eingaben. Die Vorschaubilder stammen von der Spielkarte mit kontrollierten Testdaten.
+
 ## Händler und Packpferd
 
 [Beladene Fahrt und leerer Rückweg](docs/Handelsweg.webp) · [Handelsweg im Labor](http://127.0.0.1:8780/studio.html?probe=handelsweg)
