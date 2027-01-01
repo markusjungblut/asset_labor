@@ -12,6 +12,16 @@ Ab Studio 0.52.0 zeigt [Werkzeuge → Figuren](http://127.0.0.1:8780/studio.html
 
 In `browsergame` die Studiofiguren mit `npm run assets:formation` und die Abenteuerbilder mit `npm run assets:adventures` exportieren. Die bebilderte Maßprobe sowie die getrennt gezeichneten Standbewegungen bleiben im Labor. Der Spieleatlas lädt dafür keine zusätzlichen Seiten.
 
+## Landschaft und Farbabgleich im Asset-Studio 0.51.1
+
+`browsergame` und `asset_labor` gemeinsam aktualisieren. [START_WINDOWS.bat](START_WINDOWS.bat) und [START_MAC_LINUX.sh](START_MAC_LINUX.sh) öffnen das reguläre Studio in `browsergame/tools/asset-studio`. Die Version steht links oben. Bei einem älteren Schnellstartpaket einmal **WebP-Atlanten bauen** wählen.
+
+- **Werkzeuge → Landschaft** öffnet die Gruppen für Küsten, Tundra, Bewuchs und Bodenformen. **Finden** zeigt eine echte Fundstelle. Im laufenden Studio auf dem Standardport führt [dieser Link](http://127.0.0.1:8780/studio.html?probe=landschaft) direkt dorthin.
+- **Werkzeuge → Farbabgleich** stimmt Bodenmotive, Gestein und Bewuchs für alle Biome oder das Biom in der Kartenmitte ab. **Katalog speichern** sichert alle Änderungen am [Naturkatalog](assets/nature/nature_catalog.json). Danach für die Spielkarte **WebP-Atlanten bauen** wählen.
+- Im [Grafikbestand](http://127.0.0.1:8780/u3a/) unter **Natur** führt die Detailansicht zum Sprite-Katalog. Dort ein Motiv auswählen und **Auf der Karte finden** wählen. Die vier alten Steine `boulder_41` bis `boulder_44` bleiben im **Archiv**. Die aktiven Bilder der Höfe, Stadtzentren und Tiere stammen aus den aktuellen Gebäude- und Figurenordnern.
+
+[Bedienung mit Bildschirmbildern](docs/Asset-Studio-Landschaft.webp) · [Fünf Kartenausschnitte vor und nach der Anpassung](docs/Kuesten-und-Farbabgleich.webp)
+
 ## Abenteuer und Weltfiguren
 
 **[Werkzeuge → Abenteuerprobe](http://127.0.0.1:8780/adventures/)** im zugehörigen Browsergame-Studio ab 0.50.0 öffnen. Die mitgelieferte Probe braucht keine Installation über npm. Unter **Geländeprobe** lassen sich die 32 Gegner auf vier Böden vergleichen. Ein Klick führt zum Porträt und zum Probekampf. Für die spätere Verwendung im Questlabor **Grafikbedarf → Bildarchiv → Bestand → Abenteuer** wählen. Einzelmotive und Bildbögen sind dort nach Namen durchsuchbar.
@@ -28,6 +38,18 @@ Die [Abenteuerbilder](assets/adventures/) dienen dem Folianten und der lokalen B
 | [scenes](assets/adventures/scenes/) | Je drei Panoramen von oben nach unten. Aufbruch mit Expedition, Dungeon und Allianz. Räume mit Abzweig, Händler und Rast. Entdeckungen mit Ereignis, Schatz und Reise. Heimkehr mit Sieg, Niederlage und Rückkehr. Begegnungen mit Fähre, Archiv und Pass. |
 
 Die beiden Repositories nebeneinander ablegen. In `browsergame` erzeugt `npm run assets:adventures` die WebP-Fassungen für die Oberfläche. `npm run s6:probe` baut die spielbare Offline-Datei aus diesen WebPs. Die drei Szenarien bleiben Entwürfe. [Einbau und Prüfung](https://github.com/markusjungblut/browsergame/blob/main/docs/graphics/S6_ABENTEUER.md)
+
+## Pferdefuhrwerke und Zeitraffer
+
+[Fuhrwerk in Bewegung](docs/Fuhrwerk.webp) · [Reichweite](docs/Reichweite.webp) · [Entwurf mit Wegpunkt](docs/Reiseentwurf.webp) · [Laufende Reise](docs/Reiseplanung.webp) · [Zeitraffer auf der Karte](docs/Reiseanimation.webp) · [Im Labor öffnen](http://127.0.0.1:8780/studio.html?probe=fuhrwerk)
+
+![Vergleich auf einer gepflasterten Straße. Von links Holz, Proviant, Stein und Eisen.](docs/Fuhrwerk-Ladungen.webp)
+
+Zuerst `browsergame` mit Studio 0.52.2 oder neuer holen, dann dieses Archiv. Labor neu starten und beim Schnellstart mit einem älteren Paket einmal **WebP-Atlanten bauen** wählen. Der [Rohbogen](assets/actors/wagon.png) enthält 864 Posen für Wagen, Kutscher und Ladung sowie 432 für das angespannt laufende oder ruhende Pferd. Er entsteht in `browsergame/tools/asset-studio/art/caravan/wagon.cpp`.
+
+Unter **Straße → Transportprobe** während der Fahrt die Ladung wechseln oder **60 Minuten · Langfahrt** wählen. **Fahrt ansehen** zeigt den gewählten Transport einmal beschleunigt. Der türkise Punkt folgt der echten Position. **Zur Echtzeit** beendet die Vorschau. Im [Bootsbeispiel](http://127.0.0.1:8780/studio.html?probe=fischerei) erst **Ausfahrt vorführen**, dann **Letzte Fahrt ansehen** wählen.
+
+Im Spiel **Kartenebenen → Reisezeit** öffnen. Bei Händler oder Versorgung ein erreichbares Ziel anklicken oder eine **laufende Reise** auswählen. Für einen konkreten Entwurf in der Händler- oder Bootsplanung **Route auf der Karte ansehen** wählen. **Zurück** führt zu den Eingaben. Die Vorschaubilder stammen von der Spielkarte mit kontrollierten Testdaten.
 
 ## Händler und Packpferd
 

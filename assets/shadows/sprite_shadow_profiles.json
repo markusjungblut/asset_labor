@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 0,
+  "revision": 2,
   "global": {
     "angle": 142,
     "opacity": 0.69,
@@ -27048,44 +27048,93 @@
     },
     "assets/nature/fern_01.png": {
       "softness": 2,
-      "opacity": 0.75
+      "opacity": 0.75,
+      "offsetX": 0.022,
+      "offsetY": -0.02,
+      "contact": 0.24,
+      "length": 0.42,
+      "width": 0.82
     },
     "assets/nature/fern_02.png": {
       "opacity": 0.75,
-      "softness": 1
+      "softness": 1,
+      "offsetX": 0.022,
+      "offsetY": -0.02,
+      "contact": 0.24,
+      "length": 0.42,
+      "width": 0.82
     },
     "assets/nature/fern_03.png": {
       "softness": 2.5,
-      "opacity": 0.75
+      "opacity": 0.75,
+      "offsetX": 0.022,
+      "offsetY": -0.02,
+      "contact": 0.24,
+      "length": 0.42,
+      "width": 0.82
     },
     "assets/nature/fern_04.png": {
       "opacity": 0.75,
-      "softness": 1.5
+      "softness": 1.5,
+      "offsetX": 0.022,
+      "offsetY": -0.02,
+      "contact": 0.24,
+      "length": 0.42,
+      "width": 0.82
     },
     "assets/nature/fern_05.png": {
       "opacity": 0.75,
       "softness": 2,
-      "offsetY": -0.07
+      "offsetY": -0.02,
+      "offsetX": 0.022,
+      "contact": 0.24,
+      "length": 0.42,
+      "width": 0.82
     },
     "assets/nature/fern_06.png": {
       "opacity": 0.75,
-      "softness": 2
+      "softness": 2,
+      "offsetX": 0.022,
+      "offsetY": -0.02,
+      "contact": 0.24,
+      "length": 0.42,
+      "width": 0.82
     },
     "assets/nature/fern_07.png": {
       "opacity": 0.75,
-      "softness": 2
+      "softness": 2,
+      "offsetX": 0.022,
+      "offsetY": -0.02,
+      "contact": 0.24,
+      "length": 0.42,
+      "width": 0.82
     },
     "assets/nature/fern_08.png": {
       "opacity": 0.75,
-      "softness": 1.5
+      "softness": 1.5,
+      "offsetX": 0.022,
+      "offsetY": -0.02,
+      "contact": 0.24,
+      "length": 0.42,
+      "width": 0.82
     },
     "assets/nature/fern_09.png": {
       "opacity": 0.75,
-      "softness": 1.5
+      "softness": 1.5,
+      "offsetX": 0.022,
+      "offsetY": -0.02,
+      "contact": 0.24,
+      "length": 0.42,
+      "width": 0.82
     },
     "assets/nature/fern_10.png": {
       "opacity": 0.75,
-      "softness": 2.5
+      "softness": 2.5,
+      "offsetX": 0.022,
+      "offsetY": -0.02,
+      "contact": 0.24,
+      "length": 0.42,
+      "width": 0.82
     },
     "assets/nature/ginster1.png": {
       "opacity": 0.74,
@@ -28218,16 +28267,25 @@
     },
     "assets/nature/palme_08.png": {
       "length": 1,
-      "width": 1.06
+      "width": 1.06,
+      "offsetX": -0.008,
+      "offsetY": -0.023,
+      "contact": 0.28
     },
     "assets/nature/palme_09.png": {
-      "offsetX": -0.21
+      "offsetX": -0.008,
+      "offsetY": -0.023,
+      "contact": 0.28
     },
     "assets/nature/palme_10.png": {
-      "offsetX": -0.16
+      "offsetX": -0.008,
+      "offsetY": -0.023,
+      "contact": 0.28
     },
     "assets/nature/palme_11.png": {
-      "offsetX": -0.14
+      "offsetX": -0.008,
+      "offsetY": -0.023,
+      "contact": 0.28
     },
     "assets/nature/schilf1.png": {
       "length": 0.93
@@ -37169,6 +37227,305 @@
           ]
         ]
       }
+    },
+    "assets/nature/wind_birch_01.png": {
+      "offsetX": 0,
+      "offsetY": -0.023,
+      "length": 0.67,
+      "width": 0.9,
+      "softness": 4.5,
+      "contact": 0.02
+    },
+    "assets/nature/wind_birch_02.png": {
+      "offsetX": 0,
+      "offsetY": -0.023,
+      "length": 0.62,
+      "width": 0.9,
+      "softness": 4.5,
+      "contact": 0.02
+    },
+    "assets/nature/wind_birch_03.png": {
+      "offsetX": 0,
+      "offsetY": -0.023,
+      "length": 0.65,
+      "width": 0.9,
+      "softness": 4.5,
+      "contact": 0.02
+    },
+    "assets/nature/wind_birch_04.png": {
+      "offsetX": 0,
+      "offsetY": -0.023,
+      "length": 0.76,
+      "width": 1.04,
+      "softness": 4.5,
+      "contact": 0.02
+    },
+    "assets/nature/wind_birch_05.png": {
+      "offsetX": 0,
+      "offsetY": -0.023,
+      "length": 0.59,
+      "width": 1.04,
+      "softness": 4.5,
+      "contact": 0.02
+    },
+    "assets/nature/wind_birch_06.png": {
+      "offsetX": 0,
+      "offsetY": -0.023,
+      "length": 0.7,
+      "width": 1.04,
+      "softness": 4.5,
+      "contact": 0.02
+    },
+    "assets/nature/wind_pine_01.png": {
+      "offsetX": 0,
+      "offsetY": -0.023,
+      "length": 0.58,
+      "width": 0.9,
+      "softness": 4.1,
+      "contact": 0.045
+    },
+    "assets/nature/wind_pine_02.png": {
+      "offsetX": 0,
+      "offsetY": -0.023,
+      "length": 0.62,
+      "width": 0.9,
+      "softness": 4.1,
+      "contact": 0.045
+    },
+    "assets/nature/wind_pine_03.png": {
+      "offsetX": 0,
+      "offsetY": -0.023,
+      "length": 0.58,
+      "width": 0.9,
+      "softness": 4.1,
+      "contact": 0.045
+    },
+    "assets/nature/wind_pine_04.png": {
+      "offsetX": 0,
+      "offsetY": -0.023,
+      "length": 0.59,
+      "width": 1.04,
+      "softness": 4.1,
+      "contact": 0.045
+    },
+    "assets/nature/wind_pine_05.png": {
+      "offsetX": 0,
+      "offsetY": -0.023,
+      "length": 0.74,
+      "width": 1.04,
+      "softness": 4.1,
+      "contact": 0.045
+    },
+    "assets/nature/wind_pine_06.png": {
+      "offsetX": 0,
+      "offsetY": -0.023,
+      "length": 0.75,
+      "width": 1.04,
+      "softness": 4.1,
+      "contact": 0.045
+    },
+    "assets/nature/wind_spruce_01.png": {
+      "offsetX": 0,
+      "offsetY": -0.023,
+      "length": 0.58,
+      "width": 0.9,
+      "softness": 4.7,
+      "contact": 0.045
+    },
+    "assets/nature/wind_spruce_02.png": {
+      "offsetX": 0,
+      "offsetY": -0.023,
+      "length": 0.61,
+      "width": 0.9,
+      "softness": 4.7,
+      "contact": 0.045
+    },
+    "assets/nature/wind_spruce_03.png": {
+      "offsetX": 0,
+      "offsetY": -0.023,
+      "length": 0.58,
+      "width": 0.9,
+      "softness": 4.7,
+      "contact": 0.045
+    },
+    "assets/nature/wind_spruce_04.png": {
+      "offsetX": 0,
+      "offsetY": -0.023,
+      "length": 0.59,
+      "width": 1.04,
+      "softness": 4.7,
+      "contact": 0.045
+    },
+    "assets/nature/wind_spruce_05.png": {
+      "offsetX": 0,
+      "offsetY": -0.023,
+      "length": 0.64,
+      "width": 1.04,
+      "softness": 4.7,
+      "contact": 0.045
+    },
+    "assets/nature/wind_spruce_06.png": {
+      "offsetX": 0,
+      "offsetY": -0.023,
+      "length": 0.74,
+      "width": 1.04,
+      "softness": 4.7,
+      "contact": 0.045
+    },
+    "assets/nature/wind_willow_01.png": {
+      "offsetX": 0,
+      "offsetY": -0.023,
+      "length": 0.58,
+      "width": 0.9,
+      "softness": 4.5,
+      "contact": 0.02
+    },
+    "assets/nature/wind_willow_02.png": {
+      "offsetX": 0,
+      "offsetY": -0.023,
+      "length": 0.58,
+      "width": 0.9,
+      "softness": 4.5,
+      "contact": 0.02
+    },
+    "assets/nature/wind_willow_03.png": {
+      "offsetX": 0,
+      "offsetY": -0.023,
+      "length": 0.74,
+      "width": 0.9,
+      "softness": 4.5,
+      "contact": 0.02
+    },
+    "assets/nature/wind_willow_04.png": {
+      "offsetX": 0,
+      "offsetY": -0.023,
+      "length": 0.66,
+      "width": 1.04,
+      "softness": 4.5,
+      "contact": 0.02
+    },
+    "assets/nature/wind_willow_05.png": {
+      "offsetX": 0,
+      "offsetY": -0.023,
+      "length": 0.58,
+      "width": 1.04,
+      "softness": 4.5,
+      "contact": 0.02
+    },
+    "assets/nature/wind_willow_06.png": {
+      "offsetX": 0,
+      "offsetY": -0.023,
+      "length": 0.6,
+      "width": 1.04,
+      "softness": 4.5,
+      "contact": 0.02
+    },
+    "assets/nature/polar_snag_01.png": {
+      "offsetX": 0,
+      "offsetY": -0.023,
+      "length": 0.67,
+      "width": 0.72,
+      "softness": 5,
+      "contact": 0.02
+    },
+    "assets/nature/polar_snag_02.png": {
+      "offsetX": 0,
+      "offsetY": -0.023,
+      "length": 0.76,
+      "width": 0.69,
+      "softness": 5,
+      "contact": 0.02
+    },
+    "assets/nature/polar_snag_03.png": {
+      "offsetX": 0,
+      "offsetY": -0.023,
+      "length": 0.62,
+      "width": 0.8,
+      "softness": 5,
+      "contact": 0.02
+    },
+    "assets/nature/polar_snag_04.png": {
+      "offsetX": 0,
+      "offsetY": -0.023,
+      "length": 0.58,
+      "width": 0.58,
+      "softness": 5,
+      "contact": 0.02
+    },
+    "assets/nature/polar_snag_05.png": {
+      "offsetX": 0,
+      "offsetY": -0.023,
+      "length": 0.61,
+      "width": 0.7,
+      "softness": 5,
+      "contact": 0.02
+    },
+    "assets/nature/polar_snag_06.png": {
+      "offsetX": 0,
+      "offsetY": -0.023,
+      "length": 0.59,
+      "width": 0.61,
+      "softness": 5,
+      "contact": 0.02
+    },
+    "assets/nature/polar_snag_07.png": {
+      "offsetX": 0,
+      "offsetY": -0.023,
+      "length": 0.63,
+      "width": 0.71,
+      "softness": 5,
+      "contact": 0.02
+    },
+    "assets/nature/polar_snag_08.png": {
+      "offsetX": 0,
+      "offsetY": -0.023,
+      "length": 0.66,
+      "width": 0.64,
+      "softness": 5,
+      "contact": 0.02
+    },
+    "assets/nature/polar_snag_09.png": {
+      "offsetX": 0,
+      "offsetY": -0.023,
+      "length": 0.58,
+      "width": 0.59,
+      "softness": 5,
+      "contact": 0.02
+    },
+    "assets/nature/palme_01.png": {
+      "offsetX": -0.008,
+      "offsetY": -0.023,
+      "contact": 0.28
+    },
+    "assets/nature/palme_02.png": {
+      "offsetX": -0.008,
+      "offsetY": -0.023,
+      "contact": 0.28
+    },
+    "assets/nature/palme_03.png": {
+      "offsetX": -0.008,
+      "offsetY": -0.023,
+      "contact": 0.28
+    },
+    "assets/nature/palme_04.png": {
+      "offsetX": -0.008,
+      "offsetY": -0.023,
+      "contact": 0.28
+    },
+    "assets/nature/palme_05.png": {
+      "offsetX": -0.008,
+      "offsetY": -0.023,
+      "contact": 0.28
+    },
+    "assets/nature/palme_06.png": {
+      "offsetX": -0.008,
+      "offsetY": -0.023,
+      "contact": 0.28
+    },
+    "assets/nature/palme_07.png": {
+      "offsetX": -0.008,
+      "offsetY": -0.023,
+      "contact": 0.28
     }
   }
 }
