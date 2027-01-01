@@ -21,13 +21,13 @@ Die beiden Repositories nebeneinander ablegen. In `browsergame` erzeugt `npm run
 
 ## Pferdefuhrwerke und Zeitraffer
 
-[Fuhrwerk in Bewegung](docs/Fuhrwerk.webp) · [Karte und Zeitraffer](docs/Reisefilm.webp) · [Hinweg, Rückfahrt und Boot im Spielmenü](docs/Reisefilm-Buchungen.webp) · [Im Labor öffnen](http://127.0.0.1:8780/studio.html?probe=fuhrwerk)
+[Fuhrwerk in Bewegung](docs/Fuhrwerk.webp) · [Kartenebenen im Spiel](docs/Kartenebenen.webp) · [Zeitraffer auf der Karte](docs/Reiseanimation.webp) · [Im Labor öffnen](http://127.0.0.1:8780/studio.html?probe=fuhrwerk)
 
 ![Vergleich auf einer gepflasterten Straße. Von links Holz, Proviant, Stein und Eisen.](docs/Fuhrwerk-Ladungen.webp)
 
-Zuerst `browsergame` mit Studio 0.52.0 oder neuer holen, dann dieses Archiv. Labor neu starten und beim Schnellstart mit einem älteren Paket einmal **WebP-Atlanten bauen** wählen. Der [Rohbogen](assets/actors/wagon.png) enthält 864 Posen für Wagen, Kutscher und Ladung sowie 432 für das angespannt laufende oder ruhende Pferd. Er entsteht in `browsergame/tools/asset-studio/art/caravan/wagon.cpp`.
+Zuerst `browsergame` mit Studio 0.52.1 oder neuer holen, dann dieses Archiv. Labor neu starten und beim Schnellstart mit einem älteren Paket einmal **WebP-Atlanten bauen** wählen. Der [Rohbogen](assets/actors/wagon.png) enthält 864 Posen für Wagen, Kutscher und Ladung sowie 432 für das angespannt laufende oder ruhende Pferd. Er entsteht in `browsergame/tools/asset-studio/art/caravan/wagon.cpp`.
 
-Unter **Straße → Transportprobe** während der Fahrt die Ladung wechseln oder **60 Minuten · Langfahrt** wählen. Die Position bleibt erhalten. Der Zeitraffer spielt den Weg einmal bis zum Ziel. **Jetzt** springt im Film zum türkisen Kartenpunkt. Im [Bootsbeispiel](http://127.0.0.1:8780/studio.html?probe=fischerei) erst **Ausfahrt vorführen**, dann **Boot im Zeitraffer** wählen. Der Film verändert keine Buchungen.
+Unter **Straße → Transportprobe** während der Fahrt die Ladung wechseln oder **60 Minuten · Langfahrt** wählen. Oben neben **Hex-Raster** auf **Reiseanimation** klicken. Die Figuren fahren einmal beschleunigt auf der Karte. Der türkise Punkt zeigt die echte Position. **Zur Echtzeit** schaltet zurück. Im [Bootsbeispiel](http://127.0.0.1:8780/studio.html?probe=fischerei) erst **Ausfahrt vorführen**, dann dieselbe Kartenoption wählen. Im Spiel steht sie unter **Kartenebenen** neben **Reisezeit**.
 
 ## Händler und Packpferd
 
