@@ -1,143 +1,207 @@
 {
   "winter": {
-    "width": 1935,
-    "height": 523,
-    "hash": "01a7222cb560bcb4",
+    "width": 2038,
+    "height": 856,
+    "hash": "fdc753c95e97666f",
     "parts": [
       {
         "id": "speicher-winter",
-        "left": -237.92,
-        "top": -244.055,
-        "width": 360.93,
-        "height": 192.125,
-        "depth": -15.8,
+        "left": -238.185,
+        "top": -246.97,
+        "width": 364.90500000000003,
+        "height": 219.685,
+        "depth": -23.8,
         "snow": true,
         "rect": [
           4,
           4,
-          776,
-          413
+          785,
+          473
         ]
       },
       {
         "id": "magazin-winter",
-        "left": -133.676,
-        "top": 24.459999999999994,
-        "width": 253.512,
-        "height": 119.7,
-        "depth": 194.2,
+        "left": -136.952,
+        "top": 19.42,
+        "width": 260.064,
+        "height": 149.688,
+        "depth": 186.2,
         "snow": true,
         "rect": [
-          788,
+          797,
           4,
-          546,
-          258
+          560,
+          322
+        ]
+      },
+      {
+        "id": "speicher-front-winter",
+        "left": -237.655,
+        "top": -167.47,
+        "width": 359.87,
+        "height": 143.1,
+        "depth": -15.8,
+        "snow": true,
+        "front": true,
+        "rect": [
+          4,
+          485,
+          774,
+          308
+        ]
+      },
+      {
+        "id": "tower-winter",
+        "left": -95.61,
+        "top": -324.258,
+        "width": 74.638,
+        "height": 129.578,
+        "depth": -169.8,
+        "snow": true,
+        "option": "tower",
+        "rect": [
+          1365,
+          4,
+          161,
+          280
+        ]
+      },
+      {
+        "id": "winde-winter",
+        "left": -176.699,
+        "top": -53.718,
+        "width": 138.278,
+        "height": 98.889,
+        "depth": 44.2,
+        "snow": true,
+        "rect": [
+          1534,
+          4,
+          298,
+          213
+        ]
+      },
+      {
+        "id": "magazin-front-winter",
+        "left": -133.928,
+        "top": 74.356,
+        "width": 118.188,
+        "height": 91.224,
+        "depth": 194.2,
+        "snow": true,
+        "front": true,
+        "rect": [
+          786,
+          485,
+          255,
+          197
+        ]
+      },
+      {
+        "id": "crane-winter",
+        "left": 95.43199999999999,
+        "top": -94.332,
+        "width": 140.793,
+        "height": 72.846,
+        "depth": 9.2,
+        "snow": true,
+        "rect": [
+          1049,
+          485,
+          303,
+          157
         ]
       },
       {
         "id": "back-winter",
-        "left": 108.63600000000002,
+        "left": 108.81800000000001,
         "top": -44.654,
         "width": 132.678,
-        "height": 51.141999999999996,
+        "height": 50.96,
         "depth": 11.2,
         "snow": true,
         "rect": [
-          1342,
-          4,
+          1360,
+          485,
           286,
           110
         ]
       },
       {
-        "id": "winde-winter",
-        "left": -176.461,
-        "top": -53.718,
-        "width": 137.207,
-        "height": 49.385,
-        "depth": 44.2,
+        "id": "cart-winter",
+        "left": 28.336,
+        "top": 181.864,
+        "width": 51.767999999999994,
+        "height": 26.927999999999997,
+        "depth": 209.2,
         "snow": true,
+        "option": "cart",
         "rect": [
-          1636,
+          1840,
           4,
-          295,
-          106
-        ]
-      },
-      {
-        "id": "tower-winter",
-        "left": -93.868,
-        "top": -320.104,
-        "width": 71.556,
-        "height": 43.818000000000005,
-        "depth": -169.8,
-        "snow": true,
-        "option": "tower",
-        "rect": [
-          4,
-          425,
-          154,
-          94
+          112,
+          58
         ]
       },
       {
         "id": "left-winter",
-        "left": 24.840000000000003,
-        "top": -39.44,
-        "width": 86.28,
-        "height": 24.48,
+        "left": 24.72,
+        "top": -39.55999999999999,
+        "width": 86.39999999999999,
+        "height": 23.759999999999998,
         "depth": 13.2,
         "snow": true,
         "rect": [
-          166,
-          425,
+          1654,
+          485,
           186,
-          53
+          51
         ]
       },
       {
         "id": "partition-winter",
-        "left": 86.84,
-        "top": -16.439999999999998,
-        "width": 86.28,
-        "height": 24.48,
+        "left": 86.72,
+        "top": -16.559999999999988,
+        "width": 86.39999999999999,
+        "height": 23.759999999999998,
         "depth": 19.2,
         "snow": true,
         "rect": [
-          360,
-          425,
+          1848,
+          485,
           186,
-          53
+          51
         ]
       },
       {
         "id": "right-winter",
-        "left": 148.84,
-        "top": 6.560000000000002,
-        "width": 86.28,
-        "height": 24.48,
+        "left": 148.72,
+        "top": 6.440000000000012,
+        "width": 86.39999999999999,
+        "height": 23.759999999999998,
         "depth": 25.2,
         "snow": true,
         "rect": [
-          554,
-          425,
+          4,
+          801,
           186,
-          53
+          51
         ]
       },
       {
-        "id": "crane-winter",
-        "left": 100.33099999999999,
-        "top": -84.53399999999999,
-        "width": 111.399,
-        "height": 4.899,
-        "depth": 9.2,
+        "id": "tools-winter",
+        "left": -113.445,
+        "top": 164.07999999999998,
+        "width": 22.490000000000002,
+        "height": 20.28,
+        "depth": 201.2,
         "snow": true,
+        "option": "tools",
         "rect": [
-          748,
-          425,
-          240,
-          11
+          1960,
+          4,
+          49,
+          44
         ]
       }
     ]

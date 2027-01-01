@@ -28,7 +28,7 @@ Bei einem Motivwechsel zuerst die Flächen und Höhen in `tools/asset-studio/scr
 
 Alle fünf `Hafen_N.snow.png` liegen neben dem passenden Original. Im Studio unter **Gebäude → Schnee bearbeiten** lässt sich jede Stufe separat prüfen und ändern. Der normale Modulbau und der WebP-Export lassen diese PNGs unangetastet.
 
-Die Speicher IV und V sind einschließlich Bildrand 86 und 106 WE breit. Die Schneeformen sind auf diese Positionen abgestimmt. Bei geänderten Motiven die Dächer, offenen Ladeluken und Bodenflächen neu prüfen. Für eine Vergleichsfassung im Spielrepo `node tools/asset-studio/scripts/harbor-snow.mjs ../asset_labor/assets <Probeordner>` ausführen. Der Ordner muss existieren. Ohne Zielordner werden alle fünf Schneeauflagen neu geschrieben, auch manuelle Bearbeitungen.
+Die Speicher IV und V sind einschließlich Bildrand 86 und 106 WE breit. Die bildbasierten Schneeauflagen folgen dem fertigen Hafenbild. Bei geänderten Motiven Dächer, Ladeluken und Kaikanten neu prüfen. Im Spielrepo gleicht `node tools/asset-studio/scripts/harbor-snow.mjs ../asset_labor/assets` alle fünf Auflagen mit Größe und Silhouette ab. Ein optionaler Zielordner erhält Kopien der geprüften Auflagen. Die Originale bleiben auch bei einem erneuten Lauf unverändert.
 
 ## Gemeinsame Sonne
 

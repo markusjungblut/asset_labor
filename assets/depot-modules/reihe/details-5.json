@@ -1,158 +1,237 @@
 {
   "winter": {
-    "width": 2020,
-    "height": 535,
-    "hash": "85bfb022ef5fc05a",
+    "width": 2037,
+    "height": 858,
+    "hash": "f23bbcba17736495",
     "parts": [
       {
         "id": "speicher-winter",
-        "left": -237.92,
-        "top": -244.055,
-        "width": 360.93,
-        "height": 192.125,
-        "depth": -15.8,
+        "left": -238.185,
+        "top": -246.97,
+        "width": 364.90500000000003,
+        "height": 219.685,
+        "depth": -23.8,
         "snow": true,
         "rect": [
           4,
           4,
-          776,
-          413
+          785,
+          473
         ]
       },
       {
         "id": "magazin-winter",
-        "left": -133.676,
-        "top": 24.459999999999994,
-        "width": 253.512,
-        "height": 119.7,
-        "depth": 194.2,
+        "left": -136.952,
+        "top": 19.42,
+        "width": 260.064,
+        "height": 149.688,
+        "depth": 186.2,
         "snow": true,
         "rect": [
-          788,
+          797,
           4,
-          546,
-          258
+          560,
+          322
+        ]
+      },
+      {
+        "id": "speicher-front-winter",
+        "left": -237.655,
+        "top": -167.47,
+        "width": 359.87,
+        "height": 143.1,
+        "depth": -15.8,
+        "snow": true,
+        "front": true,
+        "rect": [
+          4,
+          485,
+          774,
+          308
+        ]
+      },
+      {
+        "id": "tower-winter",
+        "left": -95.61,
+        "top": -324.258,
+        "width": 74.638,
+        "height": 129.578,
+        "depth": -169.8,
+        "snow": true,
+        "option": "tower",
+        "rect": [
+          1365,
+          4,
+          161,
+          280
+        ]
+      },
+      {
+        "id": "wheelhouse-winter",
+        "left": 100.20000000000002,
+        "top": -126.39999999999999,
+        "width": 140.8,
+        "height": 110.2,
+        "depth": 9.2,
+        "snow": true,
+        "rect": [
+          1534,
+          4,
+          303,
+          237
         ]
       },
       {
         "id": "crosswing-winter",
-        "left": -115.084,
-        "top": 4.64800000000001,
-        "width": 176.418,
-        "height": 68.728,
+        "left": -114.842,
+        "top": 1.9860000000000113,
+        "width": 178.596,
+        "height": 108.658,
         "depth": 140.2,
         "snow": true,
         "rect": [
-          1342,
-          4,
-          380,
-          148
+          786,
+          485,
+          384,
+          234
+        ]
+      },
+      {
+        "id": "winde-winter",
+        "left": -176.699,
+        "top": -53.718,
+        "width": 138.278,
+        "height": 98.889,
+        "depth": 44.2,
+        "snow": true,
+        "rect": [
+          1178,
+          485,
+          298,
+          213
+        ]
+      },
+      {
+        "id": "magazin-front-winter",
+        "left": -133.928,
+        "top": 74.356,
+        "width": 118.188,
+        "height": 91.224,
+        "depth": 194.2,
+        "snow": true,
+        "front": true,
+        "rect": [
+          1484,
+          485,
+          255,
+          197
         ]
       },
       {
         "id": "back-winter",
-        "left": 108.63600000000002,
+        "left": 108.81800000000001,
         "top": -44.654,
         "width": 132.678,
-        "height": 51.141999999999996,
+        "height": 50.96,
         "depth": 11.2,
         "snow": true,
         "rect": [
-          1730,
-          4,
+          1747,
+          485,
           286,
           110
         ]
       },
       {
-        "id": "winde-winter",
-        "left": -176.461,
-        "top": -53.718,
-        "width": 137.207,
-        "height": 49.385,
-        "depth": 44.2,
+        "id": "cart-winter",
+        "left": 28.336,
+        "top": 181.864,
+        "width": 51.767999999999994,
+        "height": 26.927999999999997,
+        "depth": 209.2,
+        "snow": true,
+        "option": "cart",
+        "rect": [
+          1845,
+          4,
+          112,
+          58
+        ]
+      },
+      {
+        "id": "workbench-winter",
+        "left": 176.658,
+        "top": 48.548,
+        "width": 53.631,
+        "height": 24.341,
+        "depth": 38.2,
         "snow": true,
         "rect": [
           4,
-          425,
-          295,
-          106
-        ]
-      },
-      {
-        "id": "wheelhouse-winter",
-        "left": 106.4,
-        "top": -124.6,
-        "width": 133.8,
-        "height": 45.800000000000004,
-        "depth": 9.2,
-        "snow": true,
-        "rect": [
-          307,
-          425,
-          288,
-          99
-        ]
-      },
-      {
-        "id": "tower-winter",
-        "left": -93.868,
-        "top": -320.104,
-        "width": 71.556,
-        "height": 43.818000000000005,
-        "depth": -169.8,
-        "snow": true,
-        "option": "tower",
-        "rect": [
-          603,
-          425,
-          154,
-          94
+          801,
+          116,
+          53
         ]
       },
       {
         "id": "left-winter",
-        "left": 24.840000000000003,
-        "top": -39.44,
-        "width": 86.28,
-        "height": 24.48,
+        "left": 24.72,
+        "top": -39.55999999999999,
+        "width": 86.39999999999999,
+        "height": 23.759999999999998,
         "depth": 13.2,
         "snow": true,
         "rect": [
-          765,
-          425,
+          128,
+          801,
           186,
-          53
+          51
         ]
       },
       {
         "id": "partition-winter",
-        "left": 86.84,
-        "top": -16.439999999999998,
-        "width": 86.28,
-        "height": 24.48,
+        "left": 86.72,
+        "top": -16.559999999999988,
+        "width": 86.39999999999999,
+        "height": 23.759999999999998,
         "depth": 19.2,
         "snow": true,
         "rect": [
-          959,
-          425,
+          322,
+          801,
           186,
-          53
+          51
         ]
       },
       {
         "id": "right-winter",
-        "left": 148.84,
-        "top": 6.560000000000002,
-        "width": 86.28,
-        "height": 24.48,
+        "left": 148.72,
+        "top": 6.440000000000012,
+        "width": 86.39999999999999,
+        "height": 23.759999999999998,
         "depth": 25.2,
         "snow": true,
         "rect": [
-          1153,
-          425,
+          516,
+          801,
           186,
-          53
+          51
+        ]
+      },
+      {
+        "id": "tools-winter",
+        "left": -113.445,
+        "top": 164.07999999999998,
+        "width": 22.490000000000002,
+        "height": 20.28,
+        "depth": 201.2,
+        "snow": true,
+        "option": "tools",
+        "rect": [
+          1965,
+          4,
+          49,
+          44
         ]
       }
     ]

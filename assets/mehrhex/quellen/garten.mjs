@@ -11,6 +11,7 @@ const plant = plate(
   -0.165,
 );
 export const fountain = part("becken", plant, [0, 0, 842, 486], 0.205, [409, 471, 41, 390, 781, 390], {
+  water: [0.04, 0.22, 0.96, 0.83],
   corners: [
     [255, 470],
     [41, 394],
