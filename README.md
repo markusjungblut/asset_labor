@@ -2,6 +2,16 @@
 
 Dieses Repository ist seit der **P4b-/Option-1-Konsolidierung** das schlanke, reine **Roh-PNG- & Katalog-Archiv** von *Vedras Reiche*.
 
+## Figuren am Bauernhof
+
+Ab Studio 0.52.0 zeigt [Werkzeuge → Figuren](http://127.0.0.1:8780/studio.html?probe=figuren) einen Größenvergleich mit Bauernhof, Ritter, Truppe und Gegnern. Die PNGs sind für Vedras generierte Illustrationen.
+
+- [Drei Truppenarten](assets/adventures/formation/figures.png) in Leserichtung. Die vierte Skizze ist verworfen. Für den [Ritter](assets/adventures/formation/knight.png) gilt das Einzelbild mit einer Schnalle und freiem Schild. Das Schildzeichen entsteht erst in der Probe.
+- [Harpyie im Kampf](assets/adventures/portraits/M29-M32.png) und [auf der Karte](assets/adventures/figures/M29-M32.png) stehen jeweils links oben. Die anderen drei Höhenjäger bleiben erhalten.
+- Der Totengräber M27 behält Figur, Porträt und Fund. Der gleichnamige Bezug zum Heldenblut-Charakter entfällt.
+
+In `browsergame` die Studiofiguren mit `npm run assets:formation` und die Abenteuerbilder mit `npm run assets:adventures` exportieren. Die bebilderte Maßprobe sowie die getrennt gezeichneten Standbewegungen bleiben im Labor. Der Spieleatlas lädt dafür keine zusätzlichen Seiten.
+
 ## Landschaft und Farbabgleich im Asset-Studio 0.51.1
 
 `browsergame` und `asset_labor` gemeinsam aktualisieren. [START_WINDOWS.bat](START_WINDOWS.bat) und [START_MAC_LINUX.sh](START_MAC_LINUX.sh) öffnen das reguläre Studio in `browsergame/tools/asset-studio`. Die Version steht links oben. Bei einem älteren Schnellstartpaket einmal **WebP-Atlanten bauen** wählen.
