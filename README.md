@@ -19,6 +19,16 @@ Die [Abenteuerbilder](assets/adventures/) dienen dem Folianten und der lokalen B
 
 Die beiden Repositories nebeneinander ablegen. In `browsergame` erzeugt `npm run assets:adventures` die WebP-Fassungen für die Oberfläche. `npm run s6:probe` baut die spielbare Offline-Datei aus diesen WebPs. Die drei Szenarien bleiben Entwürfe. [Einbau und Prüfung](https://github.com/markusjungblut/browsergame/blob/main/docs/graphics/S6_ABENTEUER.md)
 
+## Pferdefuhrwerke und Zeitraffer
+
+[Fuhrwerk in Bewegung](docs/Fuhrwerk.webp) · [Karte und Zeitraffer](docs/Reisefilm.webp) · [Hinweg, Rückfahrt und Boot im Spielmenü](docs/Reisefilm-Buchungen.webp) · [Im Labor öffnen](http://127.0.0.1:8780/studio.html?probe=fuhrwerk)
+
+![Vergleich auf einer gepflasterten Straße. Von links Holz, Proviant, Stein und Eisen.](docs/Fuhrwerk-Ladungen.webp)
+
+Zuerst `browsergame` mit Studio 0.52.0 oder neuer holen, dann dieses Archiv. Labor neu starten und beim Schnellstart mit einem älteren Paket einmal **WebP-Atlanten bauen** wählen. Der [Rohbogen](assets/actors/wagon.png) enthält 864 Posen für Wagen, Kutscher und Ladung sowie 432 für das angespannt laufende oder ruhende Pferd. Er entsteht in `browsergame/tools/asset-studio/art/caravan/wagon.cpp`.
+
+Unter **Straße → Transportprobe** während der Fahrt die Ladung wechseln oder **60 Minuten · Langfahrt** wählen. Die Position bleibt erhalten. Der Zeitraffer spielt den Weg einmal bis zum Ziel. **Jetzt** springt im Film zum türkisen Kartenpunkt. Im [Bootsbeispiel](http://127.0.0.1:8780/studio.html?probe=fischerei) erst **Ausfahrt vorführen**, dann **Boot im Zeitraffer** wählen. Der Film verändert keine Buchungen.
+
 ## Händler und Packpferd
 
 [Beladene Fahrt und leerer Rückweg](docs/Handelsweg.webp) · [Handelsweg im Labor](http://127.0.0.1:8780/studio.html?probe=handelsweg)
