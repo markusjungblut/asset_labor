@@ -2,6 +2,20 @@
 
 Dieses Repository ist seit der **P4b-/Option-1-Konsolidierung** das schlanke, reine **Roh-PNG- & Katalog-Archiv** von *Vedras Reiche*.
 
+## Abenteuer und Weltfiguren
+
+Vier [Dungeonzugänge](assets/sites/) und fünf [wandernde Rollen](assets/actors/world/) ergänzen die Kartenatlanten. Im aktualisierten Asset-Labor einmal **WebP-Atlanten bauen** wählen. Die Wachturmruine bleibt ein eigener Fundort. Auf der Karte trägt ein wanderndes Monster ein allgemeines Motiv, bis das Spiel eine konkrete Art kennt.
+
+Die [Abenteuerbilder](assets/adventures/) dienen dem Folianten und der lokalen Begegnungsprobe in `browsergame`. Die PNGs sind Originalillustrationen für Vedras, mit Bildgenerierung erstellt. Beschriftung, Rahmen, Status, Kartenlicht und Schatten erzeugt das Spiel.
+
+| Verzeichnis | Reihenfolge |
+| --- | --- |
+| [portraits](assets/adventures/portraits/) und [figures](assets/adventures/figures/) | Je Vierergruppe von M01 bis M32 oben links, oben rechts, unten links, unten rechts. Zwei normale Gegner, Elite und Boss. Freigestellte Figuren für den erkundeten Weg, Porträts für Kampf und Bestiarium. |
+| portraits/welt und portraits/begegnungen | Monster, Banditen, Wanderhändler, Reisender. Danach Weltfigur, Fährmann, Archivarin und Mühlenbauerin. Zu den drei Begegnungen gehören einzelne Figuren. |
+| [scenes](assets/adventures/scenes/) | Je drei Panoramen von oben nach unten. Aufbruch mit Expedition, Dungeon und Allianz. Räume mit Abzweig, Händler und Rast. Entdeckungen mit Ereignis, Schatz und Reise. Heimkehr mit Sieg, Niederlage und Rückkehr. Begegnungen mit Fähre, Archiv und Pass. |
+
+Die beiden Repositories nebeneinander ablegen. In `browsergame` erzeugt `npm run assets:adventures` die WebP-Fassungen für die Oberfläche. `npm run s6:probe` baut die spielbare Offline-Datei aus diesen WebPs. Die drei Szenarien bleiben Entwürfe. [Einbau und Prüfung](https://github.com/markusjungblut/browsergame/blob/main/docs/graphics/S6_ABENTEUER.md)
+
 ## Tiere auf der Weide
 
 [Auf der Karte ansehen](docs/Tiergruppen.webp) · [Wenden im Originaltempo](docs/Tierwende.webp) · [Stand und Schritt vorher und nachher](docs/Tiervergleich.webp) · [Fellfarben und Posen](docs/Tierstudien.webp)
