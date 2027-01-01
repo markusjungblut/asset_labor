@@ -2,6 +2,16 @@
 
 Dieses Repository ist seit der **P4b-/Option-1-Konsolidierung** das schlanke, reine **Roh-PNG- & Katalog-Archiv** von *Vedras Reiche*.
 
+## Landschaft und Farbabgleich im Asset-Studio 0.51.1
+
+`browsergame` und `asset_labor` gemeinsam aktualisieren. [START_WINDOWS.bat](START_WINDOWS.bat) und [START_MAC_LINUX.sh](START_MAC_LINUX.sh) öffnen das reguläre Studio in `browsergame/tools/asset-studio`. Die Version steht links oben. Bei einem älteren Schnellstartpaket einmal **WebP-Atlanten bauen** wählen.
+
+- **Werkzeuge → Landschaft** öffnet die Gruppen für Küsten, Tundra, Bewuchs und Bodenformen. **Finden** zeigt eine echte Fundstelle. Im laufenden Studio auf dem Standardport führt [dieser Link](http://127.0.0.1:8780/studio.html?probe=landschaft) direkt dorthin.
+- **Werkzeuge → Farbabgleich** stimmt Bodenmotive, Gestein und Bewuchs für alle Biome oder das Biom in der Kartenmitte ab. **Katalog speichern** sichert alle Änderungen am [Naturkatalog](assets/nature/nature_catalog.json). Danach für die Spielkarte **WebP-Atlanten bauen** wählen.
+- Im [Grafikbestand](http://127.0.0.1:8780/u3a/) unter **Natur** führt die Detailansicht zum Sprite-Katalog. Dort ein Motiv auswählen und **Auf der Karte finden** wählen. Die vier alten Steine `boulder_41` bis `boulder_44` bleiben im **Archiv**. Die aktiven Bilder der Höfe, Stadtzentren und Tiere stammen aus den aktuellen Gebäude- und Figurenordnern.
+
+[Bedienung mit Bildschirmbildern](docs/Asset-Studio-Landschaft.webp) · [Fünf Kartenausschnitte vor und nach der Anpassung](docs/Kuesten-und-Farbabgleich.webp)
+
 ## Abenteuer und Weltfiguren
 
 **[Werkzeuge → Abenteuerprobe](http://127.0.0.1:8780/adventures/)** im zugehörigen Browsergame-Studio ab 0.50.0 öffnen. Die mitgelieferte Probe braucht keine Installation über npm. Unter **Geländeprobe** lassen sich die 32 Gegner auf vier Böden vergleichen. Ein Klick führt zum Porträt und zum Probekampf. Für die spätere Verwendung im Questlabor **Grafikbedarf → Bildarchiv → Bestand → Abenteuer** wählen. Einzelmotive und Bildbögen sind dort nach Namen durchsuchbar.
