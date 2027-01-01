@@ -4,6 +4,8 @@ Dieses Repository ist seit der **P4b-/Option-1-Konsolidierung** das schlanke, re
 
 ## Abenteuer und Weltfiguren
 
+**[Werkzeuge → Abenteuerprobe](http://127.0.0.1:8780/adventures/)** im zugehörigen Browsergame-Studio 0.49.0 öffnen. Die mitgelieferte Probe braucht keine Installation über npm. Unter **Geländeprobe** lassen sich die 32 Gegner auf vier Böden vergleichen. Ein Klick führt zum Porträt und zum Probekampf. Für die spätere Verwendung im Questlabor **Grafikbedarf → Bildarchiv → Bestand → Abenteuer** wählen. Einzelmotive und Bildbögen sind dort nach Namen durchsuchbar.
+
 Vier [Dungeonzugänge](assets/sites/) und fünf [wandernde Rollen](assets/actors/world/) ergänzen die Kartenatlanten. Im aktualisierten Asset-Labor einmal **WebP-Atlanten bauen** wählen. Die Wachturmruine bleibt ein eigener Fundort. Auf der Karte trägt ein wanderndes Monster ein allgemeines Motiv, bis das Spiel eine konkrete Art kennt.
 
 Die [Abenteuerbilder](assets/adventures/) dienen dem Folianten und der lokalen Begegnungsprobe in `browsergame`. Die PNGs sind Originalillustrationen für Vedras, mit Bildgenerierung erstellt. Beschriftung, Rahmen, Status, Kartenlicht und Schatten erzeugt das Spiel.
