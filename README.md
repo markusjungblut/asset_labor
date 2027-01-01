@@ -21,13 +21,15 @@ Die beiden Repositories nebeneinander ablegen. In `browsergame` erzeugt `npm run
 
 ## Pferdefuhrwerke und Zeitraffer
 
-[Fuhrwerk in Bewegung](docs/Fuhrwerk.webp) · [Kartenebenen im Spiel](docs/Kartenebenen.webp) · [Zeitraffer auf der Karte](docs/Reiseanimation.webp) · [Im Labor öffnen](http://127.0.0.1:8780/studio.html?probe=fuhrwerk)
+[Fuhrwerk in Bewegung](docs/Fuhrwerk.webp) · [Reichweite](docs/Reichweite.webp) · [Entwurf mit Wegpunkt](docs/Reiseentwurf.webp) · [Laufende Reise](docs/Reiseplanung.webp) · [Zeitraffer auf der Karte](docs/Reiseanimation.webp) · [Im Labor öffnen](http://127.0.0.1:8780/studio.html?probe=fuhrwerk)
 
 ![Vergleich auf einer gepflasterten Straße. Von links Holz, Proviant, Stein und Eisen.](docs/Fuhrwerk-Ladungen.webp)
 
-Zuerst `browsergame` mit Studio 0.52.1 oder neuer holen, dann dieses Archiv. Labor neu starten und beim Schnellstart mit einem älteren Paket einmal **WebP-Atlanten bauen** wählen. Der [Rohbogen](assets/actors/wagon.png) enthält 864 Posen für Wagen, Kutscher und Ladung sowie 432 für das angespannt laufende oder ruhende Pferd. Er entsteht in `browsergame/tools/asset-studio/art/caravan/wagon.cpp`.
+Zuerst `browsergame` mit Studio 0.52.2 oder neuer holen, dann dieses Archiv. Labor neu starten und beim Schnellstart mit einem älteren Paket einmal **WebP-Atlanten bauen** wählen. Der [Rohbogen](assets/actors/wagon.png) enthält 864 Posen für Wagen, Kutscher und Ladung sowie 432 für das angespannt laufende oder ruhende Pferd. Er entsteht in `browsergame/tools/asset-studio/art/caravan/wagon.cpp`.
 
-Unter **Straße → Transportprobe** während der Fahrt die Ladung wechseln oder **60 Minuten · Langfahrt** wählen. Oben neben **Hex-Raster** auf **Reiseanimation** klicken. Die Figuren fahren einmal beschleunigt auf der Karte. Der türkise Punkt zeigt die echte Position. **Zur Echtzeit** schaltet zurück. Im [Bootsbeispiel](http://127.0.0.1:8780/studio.html?probe=fischerei) erst **Ausfahrt vorführen**, dann dieselbe Kartenoption wählen. Im Spiel steht sie unter **Kartenebenen** neben **Reisezeit**.
+Unter **Straße → Transportprobe** während der Fahrt die Ladung wechseln oder **60 Minuten · Langfahrt** wählen. **Fahrt ansehen** zeigt den gewählten Transport einmal beschleunigt. Der türkise Punkt folgt der echten Position. **Zur Echtzeit** beendet die Vorschau. Im [Bootsbeispiel](http://127.0.0.1:8780/studio.html?probe=fischerei) erst **Ausfahrt vorführen**, dann **Letzte Fahrt ansehen** wählen.
+
+Im Spiel **Kartenebenen → Reisezeit** öffnen. Bei Händler oder Versorgung ein erreichbares Ziel anklicken oder eine **laufende Reise** auswählen. Für einen konkreten Entwurf in der Händler- oder Bootsplanung **Route auf der Karte ansehen** wählen. **Zurück** führt zu den Eingaben. Die Vorschaubilder stammen von der Spielkarte mit kontrollierten Testdaten.
 
 ## Händler und Packpferd
 
