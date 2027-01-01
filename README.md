@@ -2,6 +2,18 @@
 
 Dieses Repository ist seit der **P4b-/Option-1-Konsolidierung** das schlanke, reine **Roh-PNG- & Katalog-Archiv** von *Vedras Reiche*.
 
+## Fischerboot und Küste
+
+[Ausfahrt auf der Karte](docs/Fischerei.webp) · [Netz und Riemen vergrößert](docs/Fischerboot.webp) · [Vorher und nachher](docs/Fischerei-Vergleich.webp)
+
+Im direkten Vergleich steht links die ältere Darstellung mit Spielmarken und rechts das Bootsbild. Der nächtliche Lichtfleck auf dem Steg gehört zur älteren Fassung. [Alle fünf Hafenlichter am Tag und bei Nacht](docs/Fischerei-Hafenlicht.webp) und [beide Liegeplätze in allen sechs Stegrichtungen](docs/Fischerei-Stegrichtungen.webp) zeigen die Passung zu den vorhandenen Kaimauern.
+
+Am Hafen liegen zwei leere Boote. Vor der Küste holt der Fischer sein Netz ein. Der zweite Fischer pausiert. Am Abend sieht man die Laternen am Bug der besetzten Boote und an den fünf Hafenstufen.
+
+1. Zuerst `browsergame` mit **Studio 0.50.0** oder neuer holen, dann dieses Roharchiv. Das Labor neu starten und den normalen Export abwarten. Bei einem älteren Paket im Schnellstart einmal **WebP-Atlanten bauen**.
+2. [Küste mit Fischerbooten](http://127.0.0.1:8780/studio.html?probe=fischerei) öffnen und **Ausfahrt vorführen** wählen. Eigene Szenen lassen sich unter **Werkzeuge → Fischerboote** setzen. Im Grafikbestand nach „Fischerboot“ suchen, um die Quelle und den verwendeten Ausschnitt zu prüfen.
+3. [Bildbogen](assets/actors/fishing_boat.png) und [Bewegungsprofil](assets/actors/fishing_boat.boat.json) zusammen ändern. Reihenfolge und Wasserlinie müssen für die 258 Ansichten und ihre 258 Wasserbilder übereinstimmen. Die Filme und Vergleichstafeln unter `docs/` dienen der Prüfung. Das Spiel lädt sie nicht.
+
 ## Menschen an Gebäuden
 
 [Bei der Arbeit und auf Wache](docs/Gebaeudealltag.webp) · [Alle 13 Bewegungen vergrößert](docs/Figuren.webp)
