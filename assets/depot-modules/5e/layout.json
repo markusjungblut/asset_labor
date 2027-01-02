@@ -265,6 +265,7 @@
         "height": 750,
         "depth": -240,
         "cast": true,
+        "castCoverage": 0.34,
         "rect": [
           1132,
           4,
