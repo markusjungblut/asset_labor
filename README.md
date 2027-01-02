@@ -2,6 +2,17 @@
 
 Dieses Repository ist seit der **P4b-/Option-1-Konsolidierung** das schlanke, reine **Roh-PNG- & Katalog-Archiv** von *Vedras Reiche*.
 
+## Licht und Verkehrswege ab Studio 0.55.0
+
+Nach dem Aktualisieren beider Repositories das Studio neu starten und den WebP-Export abwarten. Die [Schattenprüfung](http://127.0.0.1:8780/studio.html?probe=schatten) liegt unter **Kartenprobe → Szenarien**. Grenzfeste 3 und Zentrum 2 bei Mittag und Abend vergleichen. Der Haken für Bodenschatten schaltet die Projektion ab. Für Fassaden gibt es weiterhin den [Editor für Eigenschatten](#eigenschatten-im-asset-labor).
+
+- [Grundflächen](assets/shadows/ground_footprints.json) beschreiben 468 Teile von 59 Gebäudebildern und 397 Teile von 58 Ortsbildern. Die Werte beziehen sich auf das beschnittene Bild. `base` enthält abwechselnd x und y in Prozent der Bildbreite und -höhe. `rise` ist die Traufhöhe in Prozent der Bildhöhe. `ridge` enthält bei Bedarf Tripel aus x, y am Boden und Firsthöhe. `clearance` hebt die Unterkante an, etwa bei einer Durchfahrt. Offene Höfe brauchen mehrere konvexe Teile. Den Bildhash `art` und das Seitenverhältnis `aspect` erst nach einer Prüfung am neuen Motiv ändern. Der Export ignoriert veraltete Grundflächen.
+- Unter [harbor-modules/light](assets/harbor-modules/light) liegen die freigestellten Schatten auf den Kais für beide Sonnenstände. Die Holzhäfen nutzen mittags weiter die ursprünglichen Deckmasken. Die Steinkais haben zusätzlich eine Grundfassung ohne Schatten der Aufbauten. `sources.json` bindet diese Dateien an die beim Erzeugen geprüften Originale aus `receivers.json`. So bleibt die Zuordnung auch beim Austausch einzelner Rohbilder eindeutig.
+- Die sechs Torböden in `assets/walls/{stone,palisade}/gates/v1` gehören jeweils zu einer Wegachse mit zwei Blickrichtungen. Die Dateien `sill_axis*.webp` sind Bodenauflagen und werden vor dem Schatten der Mauer gezeichnet. Die vorhandenen Torbilder bleiben erhalten.
+- Im Naturkatalog 37 verwenden die 42 Bergmotive eine gemeinsame Ausgangsstärke von 54 %. In den Studien für Speicherhof 5e und 5f gibt `castCoverage` die bereits enthaltene Deckung von 34 % an.
+
+[Bilder, Export und Prüfungen im Spielrepo](https://github.com/markusjungblut/browsergame/blob/main/docs/graphics/schatten/README.md)
+
 ## Figuren am Bauernhof
 
 Ab Studio 0.52.0 zeigt [Werkzeuge → Figuren](http://127.0.0.1:8780/studio.html?probe=figuren) einen Größenvergleich mit Bauernhof, Ritter, Truppe und Gegnern. Die PNGs sind für Vedras generierte Illustrationen.

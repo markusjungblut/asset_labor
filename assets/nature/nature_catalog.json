@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 36,
+  "revision": 37,
   "entries": {
     "nature/affenbrotbaum1.png": {
       "id": "existing_affenbrotbaum1",
@@ -299,7 +299,7 @@
       "mountain": {
         "radius": 1,
         "coreRadius": 0,
-        "shadowOpacity": 0.23,
+        "shadowOpacity": 0.54,
         "flatten": true
       },
       "artStatus": "candidate",
@@ -353,7 +353,7 @@
       "mountain": {
         "radius": 1,
         "coreRadius": 0,
-        "shadowOpacity": 0.23,
+        "shadowOpacity": 0.54,
         "flatten": true
       },
       "artStatus": "candidate",
@@ -407,7 +407,7 @@
       "mountain": {
         "radius": 1,
         "coreRadius": 0,
-        "shadowOpacity": 0.23,
+        "shadowOpacity": 0.54,
         "flatten": true
       },
       "artStatus": "candidate",
@@ -461,7 +461,7 @@
       "mountain": {
         "radius": 1,
         "coreRadius": 0,
-        "shadowOpacity": 0.23,
+        "shadowOpacity": 0.54,
         "flatten": true
       },
       "artStatus": "candidate",
@@ -14184,7 +14184,7 @@
       "mountain": {
         "radius": 1,
         "coreRadius": 0,
-        "shadowOpacity": 0.23,
+        "shadowOpacity": 0.54,
         "flatten": true
       },
       "artStatus": "candidate",
@@ -14246,7 +14246,7 @@
       "mountain": {
         "radius": 1,
         "coreRadius": 0,
-        "shadowOpacity": 0.23,
+        "shadowOpacity": 0.54,
         "flatten": true
       },
       "artStatus": "candidate",
@@ -14308,7 +14308,7 @@
       "mountain": {
         "radius": 1,
         "coreRadius": 0,
-        "shadowOpacity": 0.23,
+        "shadowOpacity": 0.54,
         "flatten": true
       },
       "artStatus": "candidate",
@@ -14370,7 +14370,7 @@
       "mountain": {
         "radius": 1,
         "coreRadius": 0,
-        "shadowOpacity": 0.23,
+        "shadowOpacity": 0.54,
         "flatten": true
       },
       "artStatus": "candidate",
@@ -14432,7 +14432,7 @@
       "mountain": {
         "radius": 1,
         "coreRadius": 0,
-        "shadowOpacity": 0.23,
+        "shadowOpacity": 0.54,
         "flatten": true
       },
       "artStatus": "candidate",
@@ -14494,7 +14494,7 @@
       "mountain": {
         "radius": 1,
         "coreRadius": 0,
-        "shadowOpacity": 0.23,
+        "shadowOpacity": 0.54,
         "flatten": true
       },
       "artStatus": "candidate",
@@ -14556,7 +14556,7 @@
       "mountain": {
         "radius": 1,
         "coreRadius": 0,
-        "shadowOpacity": 0.23,
+        "shadowOpacity": 0.54,
         "flatten": true
       },
       "artStatus": "candidate",
@@ -14618,7 +14618,7 @@
       "mountain": {
         "radius": 1,
         "coreRadius": 0,
-        "shadowOpacity": 0.23,
+        "shadowOpacity": 0.54,
         "flatten": true
       },
       "artStatus": "candidate",
@@ -14680,7 +14680,7 @@
       "mountain": {
         "radius": 1,
         "coreRadius": 0,
-        "shadowOpacity": 0.23,
+        "shadowOpacity": 0.54,
         "flatten": true
       },
       "artStatus": "candidate",
@@ -17161,7 +17161,7 @@
       "mountain": {
         "radius": 1,
         "coreRadius": 0,
-        "shadowOpacity": 0.23,
+        "shadowOpacity": 0.54,
         "flatten": true
       },
       "artStatus": "candidate",
@@ -17216,7 +17216,7 @@
       "mountain": {
         "radius": 1,
         "coreRadius": 0,
-        "shadowOpacity": 0.23,
+        "shadowOpacity": 0.54,
         "flatten": true
       },
       "artStatus": "candidate",
@@ -17271,7 +17271,7 @@
       "mountain": {
         "radius": 1,
         "coreRadius": 0,
-        "shadowOpacity": 0.23,
+        "shadowOpacity": 0.54,
         "flatten": true
       },
       "artStatus": "candidate",
@@ -17346,7 +17346,7 @@
       "mountain": {
         "radius": 1,
         "coreRadius": 0,
-        "shadowOpacity": 0.23,
+        "shadowOpacity": 0.54,
         "flatten": true
       },
       "artStatus": "candidate",
@@ -17421,7 +17421,7 @@
       "mountain": {
         "radius": 1,
         "coreRadius": 0,
-        "shadowOpacity": 0.23,
+        "shadowOpacity": 0.54,
         "flatten": true
       },
       "artStatus": "candidate",
@@ -17496,7 +17496,7 @@
       "mountain": {
         "radius": 1,
         "coreRadius": 0,
-        "shadowOpacity": 0.23,
+        "shadowOpacity": 0.54,
         "flatten": true
       },
       "artStatus": "candidate",
@@ -17571,7 +17571,7 @@
       "mountain": {
         "radius": 1,
         "coreRadius": 0,
-        "shadowOpacity": 0.23,
+        "shadowOpacity": 0.54,
         "flatten": true
       },
       "artStatus": "candidate",
@@ -18734,7 +18734,7 @@
       "mountain": {
         "radius": 1,
         "coreRadius": 0,
-        "shadowOpacity": 0.23,
+        "shadowOpacity": 0.54,
         "flatten": true
       },
       "artStatus": "candidate",
@@ -23040,7 +23040,7 @@
       "mountain": {
         "radius": 1,
         "coreRadius": 0,
-        "shadowOpacity": 0.44,
+        "shadowOpacity": 0.54,
         "flatten": false
       },
       "terrainPresetId": "",
@@ -23090,7 +23090,7 @@
       "mountain": {
         "radius": 1,
         "coreRadius": 0,
-        "shadowOpacity": 0.44,
+        "shadowOpacity": 0.54,
         "flatten": false
       },
       "terrainPresetId": "",
@@ -23140,7 +23140,7 @@
       "mountain": {
         "radius": 1,
         "coreRadius": 0,
-        "shadowOpacity": 0.44,
+        "shadowOpacity": 0.54,
         "flatten": false
       },
       "terrainPresetId": "",
@@ -23226,7 +23226,7 @@
       "mountain": {
         "radius": 1,
         "coreRadius": 0,
-        "shadowOpacity": 0.4,
+        "shadowOpacity": 0.54,
         "flatten": false
       }
     },
@@ -23251,7 +23251,7 @@
       "mountain": {
         "radius": 1,
         "coreRadius": 0,
-        "shadowOpacity": 0.42,
+        "shadowOpacity": 0.54,
         "flatten": false
       },
       "terrainPresetId": "",
@@ -23313,7 +23313,7 @@
       "mountain": {
         "radius": 1,
         "coreRadius": 0,
-        "shadowOpacity": 0.42,
+        "shadowOpacity": 0.54,
         "flatten": false
       },
       "terrainPresetId": "",
@@ -23411,7 +23411,7 @@
       "mountain": {
         "radius": 1,
         "coreRadius": 0,
-        "shadowOpacity": 0.4,
+        "shadowOpacity": 0.54,
         "flatten": false
       }
     },
@@ -23472,7 +23472,7 @@
       "mountain": {
         "radius": 1,
         "coreRadius": 0,
-        "shadowOpacity": 0.4,
+        "shadowOpacity": 0.54,
         "flatten": false
       }
     },
@@ -23533,7 +23533,7 @@
       "mountain": {
         "radius": 1,
         "coreRadius": 0,
-        "shadowOpacity": 0.4,
+        "shadowOpacity": 0.54,
         "flatten": false
       }
     },
@@ -23594,7 +23594,7 @@
       "mountain": {
         "radius": 1,
         "coreRadius": 0,
-        "shadowOpacity": 0.4,
+        "shadowOpacity": 0.54,
         "flatten": false
       }
     },
@@ -23655,7 +23655,7 @@
       "mountain": {
         "radius": 1,
         "coreRadius": 0,
-        "shadowOpacity": 0.4,
+        "shadowOpacity": 0.54,
         "flatten": false
       }
     },
@@ -23716,7 +23716,7 @@
       "mountain": {
         "radius": 1,
         "coreRadius": 0,
-        "shadowOpacity": 0.4,
+        "shadowOpacity": 0.54,
         "flatten": false
       }
     },
@@ -23777,7 +23777,7 @@
       "mountain": {
         "radius": 1,
         "coreRadius": 0,
-        "shadowOpacity": 0.4,
+        "shadowOpacity": 0.54,
         "flatten": false
       }
     },
@@ -23845,7 +23845,7 @@
       "mountain": {
         "radius": 1,
         "coreRadius": 0,
-        "shadowOpacity": 0.33,
+        "shadowOpacity": 0.54,
         "flatten": false
       }
     },
@@ -23913,7 +23913,7 @@
       "mountain": {
         "radius": 1,
         "coreRadius": 0,
-        "shadowOpacity": 0.33,
+        "shadowOpacity": 0.54,
         "flatten": false
       }
     },
@@ -23981,7 +23981,7 @@
       "mountain": {
         "radius": 1,
         "coreRadius": 0,
-        "shadowOpacity": 0.33,
+        "shadowOpacity": 0.54,
         "flatten": false
       }
     },
@@ -24049,7 +24049,7 @@
       "mountain": {
         "radius": 1,
         "coreRadius": 0,
-        "shadowOpacity": 0.33,
+        "shadowOpacity": 0.54,
         "flatten": false
       }
     },
@@ -24116,7 +24116,7 @@
       "mountain": {
         "radius": 1,
         "coreRadius": 0,
-        "shadowOpacity": 0.33,
+        "shadowOpacity": 0.54,
         "flatten": false
       }
     },
@@ -24184,7 +24184,7 @@
       "mountain": {
         "radius": 1,
         "coreRadius": 0,
-        "shadowOpacity": 0.33,
+        "shadowOpacity": 0.54,
         "flatten": false
       }
     },
@@ -24252,7 +24252,7 @@
       "mountain": {
         "radius": 1,
         "coreRadius": 0,
-        "shadowOpacity": 0.33,
+        "shadowOpacity": 0.54,
         "flatten": false
       }
     },
@@ -24320,7 +24320,7 @@
       "mountain": {
         "radius": 1,
         "coreRadius": 0,
-        "shadowOpacity": 0.33,
+        "shadowOpacity": 0.54,
         "flatten": false
       }
     },
